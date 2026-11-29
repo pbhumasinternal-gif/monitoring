@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29 21:01 WIB",
+  "last_updated": "2026-11-29 21:31 WIB",
   "days_analyzed": 30,
-  "total_checked": 2285,
-  "dominant_topic": "Dana Desa (852 berita), Kemendesa PDT (507 berita), BUM Desa (481 berita), Daerah Tertinggal (445 berita)",
+  "total_checked": 2283,
+  "dominant_topic": "Dana Desa (850 berita), Kemendesa PDT (507 berita), BUM Desa (480 berita), Daerah Tertinggal (446 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -16,7 +16,7 @@
         "title": "Dana Desa Dipangkas 65 Persen, Bupati Satria Minta 22 Perbekel Klungkung Berinovasi-Gali Potensi - Pos Merdeka",
         "source": "Pos Merdeka",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_issue": "Dana Desa Dipangkas 65 Persen, Bupati Satria Minta 22 Perbekel Klungkung Berinovasi-Gali Potensi&nbsp;&nbsp;Pos Merdeka..."
       },
       {
         "title": "Jalan Rusak Parah dan Minim Infrastruktur Dasar, Desa Sukaraharja Cianjur Masih Berstatus Desa Tertinggal - detik suara rakyat",
@@ -52,13 +52,13 @@
         "title": "18 Sengketa Dana Desa Masuk KIA, Sejumlah Geuchik Tak Hadiri Persidangan - PORTALNUSA.com",
         "source": "PORTALNUSA.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_issue": "18 Sengketa Dana Desa Masuk KIA, Sejumlah Geuchik Tak Hadiri Persidangan&nbsp;&nbsp;PORTALNUSA.com..."
       },
       {
         "title": "Kejari Ambon Kembali Periksa Mantan Bendahara Hative Besar Terkait Dugaan Penyelewengan PAD dan Dana Desa - Babeto.id",
         "source": "Babeto.id",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_issue": "Kejari Ambon Kembali Periksa Mantan Bendahara Hative Besar Terkait Dugaan Penyelewengan PAD dan Dana Desa&nbsp;&nbsp;Babeto.id..."
       }
     ]
   },
@@ -105,7 +105,7 @@
         "title": "Garda Terdepan Pendidikan di Wilayah 3T, Dedikasi Guru Perbatasan Karimun Tuai Apresiasi Tinggi - HarianHaluanKepri.com",
         "source": "HarianHaluanKepri.com",
         "topic": "Daerah Tertinggal",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_achieve": "Garda Terdepan Pendidikan di Wilayah 3T, Dedikasi Guru Perbatasan Karimun Tuai Apresiasi Tinggi&nbsp;&nbsp;HarianHaluanKepri.com..."
       },
       {
         "title": "Ketika Bumdes dan Ayunan Berhasil Menghidupkan Telaga Cicerem",
@@ -117,7 +117,7 @@
         "title": "Peluang BUMDes Banyumas Garap Potensi Pertanian hingga Ketahanan Pangan - Tribunbanyumas.com",
         "source": "Tribunbanyumas.com",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_achieve": "Peluang BUMDes Banyumas Garap Potensi Pertanian hingga Ketahanan Pangan&nbsp;&nbsp;Tribunbanyumas.com..."
       }
     ]
   }
