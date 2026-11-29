@@ -112671,6 +112671,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "8a45b15fd899",
+    "title": "Kemendes & BPJS Kesehatan Kolaborasi Kebut Kepesertaan JKN di Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOG9yWUx4bFAxR2luNUtTZGNtMnVacE1ObjM0NEpVLXFSSno4VzMwM2liQTJKazlNY3ZrTi03Qi1UcnZSTFRDRzZrV1lFYmN4bDNMNnFidjIxUXRUQ2o4ajRaUkhfdkpqY3dySkRySzV4NUNhUWZPNF84Z3F2OGdKWExjQWZ1NDlPeFhadkRUR3RFcEstQXNoQ2RfX1RzcG1nd29oV2llTdIBrAFBVV95cUxQMHdCRjVZbnVWUEZjajFadGJsNUtHUWlYTkJOYVFDSy04UzJDYzdZQjdGdDk2RUNLMXhDVVFiUjRCSEprSVdHRW9qV3RTQk02djJuM2xoc1M3MGdVdmlFT1ZGVk5maEJiZ0Y5TXEtaE1hUFl3OWxhc0dHWkN0MndBeEkzUlpvQUprazVwLWNiRE1KSGZLZEdDaEFuT2g2UW1vZm51MndZNU9hbDFQ",
+    "source": "detikNews",
+    "pub_date": "2023-08-30T14:00:00+07:00",
+    "desc": "Kemendes & BPJS Kesehatan Kolaborasi Kebut Kepesertaan JKN di Desa&nbsp;&nbsp;detikNews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "976ff0204d6a",
     "title": "Unesa Raih Rekor MURI, Kali Ini Perjanjian Terbanyak BUMDes/BUMDesma Jatim - detikcom",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWljdnVWcjhmVVBmY2JFTkpoSE4tUTR1Z1JVSm8zQ0hLdmRyaER0a2RKeEtodkVaUXAzbENqT2wxMi1UOTB4LS1FVlRUQWpmRnFtMk9DeGVnUFlWSDlva2RycXl1Y0llQnFXY3p5dENNRzAzb1VYR1A0c04yVEdDUWZjdHBXS3ZUTlFzenBmVzhFcHNZUUlHNndLYTdpTVdzQi1KRTE1Y084SlBmOHNrYVJQOG1sLVlMRHZiQVRFTW1ZUdIBxwFBVV95cUxQLXFDRWxMaXJtN0ktZlp1eGdfRkJkcFF6V1hlRThIdURkVGZVYVItdHNHNzRTVEtqRFYzSHlRMXZHY2N5Rkt0LUstWTB2Y1FUZmVmbWtSQzFCZkVESnRhX2VpY3RrdElrV2kxaHMxbkM5OUtuUFNtOG1xbko2X29ZUko1b2k4LURaa1NOenVzazM3WjlWa2tRTTBaVXBEMVVvOTdWU0dvbTFVb0V1QjVLOVpLbi1wWVo2bjc1d1loWnI2QmFySC1z",
@@ -115334,6 +115347,19 @@
     "sentiment": "netral",
     "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "7f1278c956ad",
+    "title": "KPK Sebut Korupsi Dana Desa Masuk 3 Kasus Terbanyak dalam Korupsi Pengelolaan Keuangan - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2VoeGVFVmoyczVPUjNlYkN4d0x2ak1MT2haWVkwaFBXa0NOV2dhZ2FDd0Vac0VqVGhzTjVBYVRqVG1GZ09pOHdGbWtRLXpiX19QZkpmNkRUbFVVZWhHUFVkM1BOcGRWMDZnSGJmVVU2VWYwWm5mT0t4N3NSMXRoMS1wRzBtM0pwS0M4Z0FBRlJ3cGpjU1A1c3V3YTM2TUN3VHlIMks2RkVXMy02MktzZVVRa0FTcXFsalRN",
+    "source": "Kompas.com",
+    "pub_date": "2022-09-28T14:00:00+07:00",
+    "desc": "KPK Sebut Korupsi Dana Desa Masuk 3 Kasus Terbanyak dalam Korupsi Pengelolaan Keuangan&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -10,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "6865cb36ab11",
