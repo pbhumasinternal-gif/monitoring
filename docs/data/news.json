@@ -1,11 +1,37 @@
 [
   {
+    "id": "e9adc52cd1dc",
+    "title": "Kodim selesaikan pembangunan tujuh KDMP di Nabire",
+    "link": "https://www.antaranews.com/berita/5886071/kodim-selesaikan-pembangunan-tujuh-kdmp-di-nabire",
+    "source": "ANTARA News",
+    "pub_date": "2026-11-29T11:47:33+07:00",
+    "desc": "Kodim 1705/Nabire telah menyelesaikan pembangunan tujuh bangunan Koperasi Desa/Kelurahan Merah Putih (KDMP) di ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "21df588b758a",
     "title": "Kemendes Buka Rekrutmen Pendamping Desa 2027, Pendaftaran Hanya Empat Hari - Bengkulutoday",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNi1hUk5KZHZTUHVrYnBPb0NsajZtUUdUakdTNHpRV0xJYXFhOUtwV2t6TjJ0Q3ZiNEQxMW5xTXBPNDJRTEJCdy0wc2w2Y2xxbHA4QzZvaTFNNFpmZWNMY1V5cjR6NE91b2hUZHpMekNYcUZSMERNdHdUY1NzRF9UUGtncjhnNzl5TTVJQnFTd2Y1eUJEYkcxamRsYThoWXpvcHcwWFpn",
     "source": "Bengkulutoday",
     "pub_date": "2026-11-29T11:15:14+07:00",
     "desc": "Kemendes Buka Rekrutmen Pendamping Desa 2027, Pendaftaran Hanya Empat Hari&nbsp;&nbsp;Bengkulutoday",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9e91bb30168d",
+    "title": "Yandri Susanto Sampaikan Pesan Kapolri kepada 12.000 Pendekar TTKKBI, Ajak Perangi Narkoba hingga Desa - Kabar Banten",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNVFIaUs3anRuRVJNX2JxdFZWOE44eElheG43a0pITjZxZDdsR2gySGNHaDFFSlRvcmVMVVBvcm5BNUtRaTZoMGswbTd0UlFGYnRUQVlDLTJGalB5cV9vU2VWbnI1Y2hnM3RNZlJZNWRhMF9MQmJLV3JkelZRMFA0TGdCUVdYRldBNE9OMmpHM253ZmptN0UxUkpHWlZ0S0paZnJjVkVJM29OZnNpMUpVQ3Zaa0lDR2xrX1g2VnJYZmR1SGN0RVpsQm5TLWV6ZnJCZlAzYlAwamJpQTNXbGtiX1ZqanJjdEN5Sjd0MlZXUXlQbF85bUYtM0NjWWE",
+    "source": "Kabar Banten",
+    "pub_date": "2026-11-29T10:50:00+07:00",
+    "desc": "Yandri Susanto Sampaikan Pesan Kapolri kepada 12.000 Pendekar TTKKBI, Ajak Perangi Narkoba hingga Desa&nbsp;&nbsp;Kabar Banten",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
@@ -167,6 +193,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8ef0f30c7ad3",
+    "title": "Warga Desa Uso Siapkan Demo Besar, Pertanyakan Kepastian Kasus BUMDes Rp800 Juta",
+    "link": "https://www.kilasbanggai.com/banggai/warga-desa-uso-siapkan-demo-besar-pertanyakan-kepastian-kasus-bumdes-rp800-juta",
+    "source": "kilasbanggai.com",
+    "pub_date": "2026-11-28T23:00:00+07:00",
+    "desc": "KILASBANGGAI.COM, BATUI– Kekecewaan masyarakat Desa Uso, Kecamatan Batui, Kabupaten Banggai, terhadap penanganan dugaan penyimpangan dana Badan Usaha ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -4,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "15cfb6664186",
@@ -5926,6 +5965,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "023092caa3b3",
+    "title": "Pembangunan Kantor Bumdes Karya Muda Krandegan Dimulai, Disiapkan Jadi Bagian Sentra Ekonomi Desa - Desa Krandegan",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcU1ZN2xoN05uQTJ5WEhpaDFqSVJIWjNyWWZ4amk2Vk5ndkJkX1Z5TzRDOUxNWGlPMi1jLTIzNlozOXdiMGF1Und5b3Y1YklzOWFMYnVHV0NMekY3YUd0cEVJVDNUejRrOE1pSzIwLVZyXzNkcDNMSjdEbVlyaERreklXZGhzRlNTQU1oc2tPTW5RLWlSOWp2T1VVZUpRV0YteFJRbzA3dnpiUGhmR3Fpb2dYYnF0YkNlMEllQTZ2cDBuV0JBMEx3NmtaRHhhYjltekRmTW9oa1c1Sms",
+    "source": "Desa Krandegan",
+    "pub_date": "2026-11-24T14:17:55+07:00",
+    "desc": "Pembangunan Kantor Bumdes Karya Muda Krandegan Dimulai, Disiapkan Jadi Bagian Sentra Ekonomi Desa&nbsp;&nbsp;Desa Krandegan",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7ad021f4e7de",
