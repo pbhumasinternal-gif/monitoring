@@ -1,5 +1,31 @@
 [
   {
+    "id": "ecfb6608d56c",
+    "title": "Kejari Gorontalo Utara dalami dua dugaan korupsi dana desa dan BKAD - ANTARA News Gorontalo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQam8xS3Z3bEhlcUUtMGVkb2RYUlc4STExcDdmYXVsc3RMZGZacnFLbFNqU0RLT0sxRlluZXpERTN6VGk5aWVIb0tFbU1EZ3JfY0g0dWhyYVNKSm9sSVVMWWRyQzRGc3NzWVhJalNCeEpQaGIzQm1BSlFtNWM2Z0JHbWdoYW1DOGpQUnpKRVVRNDR2S3pOWnNCY0Qxa29YLXE2LWZyaDJZLTRsVC1xQTZlZVNQSljSAboBQVVfeXFMTnZDMFNRb25mX1BOZEFlckpBLU1hWWFjOFBSX2dIS2dRbTJUYldhejBZamtMbm5ZQnVyZklhb3dFQ1N2eVdTUWRCamExTjZaRVUwcEYyU3pEblVVcXQ4UW1SQjFXX0laT1FXSUQyMnRRa0tSVlJCU3JWT1dERXNpSmxZSkpPMW5yb3N1MGVyVHVGeDRudU9ERThVUmpZMldySEpJUUtUdm9qUWhlazZadTFocWVkU0ZDUl9n",
+    "source": "ANTARA News Gorontalo",
+    "pub_date": "2026-11-29T14:09:20+07:00",
+    "desc": "Kejari Gorontalo Utara dalami dua dugaan korupsi dana desa dan BKAD&nbsp;&nbsp;ANTARA News Gorontalo",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "0c952b3378ad",
+    "title": "Kejari Pandeglang Pulihkan Rp393,4 Juta Anggaran Desa Sidamukti yang Dikorupsi - Satelit News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGU4ZUcxeDh1ZnZHR0ZKSFpocUViYmVCT3h4Z29FeDI5bW43MERjcFpaZXRBSHVTeXctd04wUkprUVpIYm0xX1dTSGVScDdIWWRWS1NYWE5KMU42enJTQmIzcmpGV29fZnEwLXdBWHNZbjRyTDdBb0lCNzN1ZktNaENzRVYxUHV6ZEIwLTFLWlBxbU1qX0hZLS02OWlMQlRULTdEZkJYS1kwOW14TC01QWtQVQ",
+    "source": "Satelit News",
+    "pub_date": "2026-11-29T14:00:00+07:00",
+    "desc": "Kejari Pandeglang Pulihkan Rp393,4 Juta Anggaran Desa Sidamukti yang Dikorupsi&nbsp;&nbsp;Satelit News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "81378f90c19e",
     "title": "Insentif Berbasis Jumlah Porsi Tidak Gerus Cuan SPPG, Ekonomi Wilayah 3T Semakin Menggeliat - NTVNews.id",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUNMNUtWeHhuU0lZZzVGVUdTV0tmbFE0Q25pQWR2MnJDT0tYTlJHWWNQR291Z1V3azZ3SXVSd085X2VoVzN0ck0xMGhFWFRXcGhLY1hINGVNTlFKUmN4Yi1ZWmZxZnF4dHBIWlpMSG5iM1owMENlOHI5WUdrWWdWUkxxVWF4amFxMllzblpadldBTk16V3hRUGhZbkJ6YTZfUmJ6bkxEcHRMUjJRaG1hRGhoWlFBQ1FXaU9iS3pjQTFLTWplOVE",
@@ -258,6 +284,19 @@
     "sentiment": "negatif",
     "sentiment_score": -4,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "d49fcab8b739",
+    "title": "Unik! Fun Game BUMDes se-Kepung Kediri Hadiahkan Kambing hingga Telur Satu Truk",
+    "link": "https://mataraman.tribunnews.com/kediri/73767/unik-fun-game-bumdes-se-kepung-kediri-hadiahkan-kambing-hingga-telur-satu-truk",
+    "source": "Tribun Mataraman",
+    "pub_date": "2026-11-28T23:00:00+07:00",
+    "desc": "Semangat pemuda Indonesia untuk terus bergerak, berkarya, dan memberikan kontribusi bagi masyarakat tidak harus diwujudkan melalui langkah-langkah ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "15cfb6664186",
