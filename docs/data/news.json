@@ -1,5 +1,18 @@
 [
   {
+    "id": "d00b706c195a",
+    "title": "PIM perkuat sinergi pemberdayaan perempuan hingga wilayah 3T - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdk51a3d6SnNpNExlZW04Y092eGJKSTlYX3FEeFlqVkpWTE15Z3ZPN3JOVkQ0QXlHaEUyN0VKdHZyb3N4ODg1bC0xSVMwOEZKaEJEa3gxZ2RKaWxQamNhNWRBcjBFNXVnT1plNVZ0SDVtMmRYZ0lFUnZOUm45SWVob0l0UTJadXU0SDhjeFpUNVZHaFUyUGxKeGE2VzA4cXpVWnhrUw",
+    "source": "ANTARA News",
+    "pub_date": "2026-11-29T23:04:25+07:00",
+    "desc": "PIM perkuat sinergi pemberdayaan perempuan hingga wilayah 3T&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7cb58efeb429",
     "title": "Koperasi pesantren dan masjid diintegrasikan ke Kopdes Merah Putih",
     "link": "https://www.antaranews.com/berita/5886855/koperasi-pesantren-dan-masjid-diintegrasikan-ke-kopdes-merah-putih",
@@ -411,6 +424,19 @@
     "desc": "Peserta seleksi KDKMP dan KNMP berpeluang dapat tambahan nilai 10% dalam seleksi CPNS 2026.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "cf9933c9545f",
+    "title": "BGN Genjot BUMDes, Koperasi, dan UMKM Lokal Jadi Pemasok Dapur MBG - Harian Terbit - Harian Terbit",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3M1b2UtcUxVamUwZ29QLVhKNjJmT2NVTW9fdlVjdEdoY2RhckMzb2ZpX3lNMGxac3pRZDNPVHl2Ym1tUDlCWU5yS3pLN1hMVkdxQ0FxaWROQkpZZUxIMFpQQUtHMGtRc0pyTFI2Q0pVakJiYWFRNU9WOHZqaDN1bW5NQ0ZEU0I3MXlxOWdNY3NwNU1vWGNHc3VHMElzLVAwZ2JGNHRmUUNpaTd6cXpvMUw1clpMUlZn0gG-AUFVX3lxTE5DcVBOcXM4RkZvcmNjOVBhbkxJaHphWFpGTUhTcUxiYnNhRWZPQlVPMHBPNmdSdDJGcHAtczdQY1VrMXVKVVRDMmxwcUd1emxtc0RHNnluOERhLURSQWtLSHNKdTU5Q3p1RUhzcnlBclUwX29QU1ZJZ3dabzJFdUZBWXlXcV9ZTnVlenluSnZQOHRMYkZRdE9UU0x3T1ktZW1NdWFucFNId1g4aktnUlJjNlpQU0RCbmRzUndIZFE",
+    "source": "Harian Terbit",
+    "pub_date": "2026-11-29T09:23:00+07:00",
+    "desc": "BGN Genjot BUMDes, Koperasi, dan UMKM Lokal Jadi Pemasok Dapur MBG - Harian Terbit&nbsp;&nbsp;Harian Terbit",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -57525,6 +57551,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "12372dc49a28",
+    "title": "Dana Desa 2027 Naik Jadi Rp77 Triliun, Dua Pertiganya untuk Koperasi Desa - Desa Krandegan",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUxTM3dUTDEwQ3RRcDhnZ0NDUkZTa0V2cVJUVHVrNG9uYW9WME92YnFDY1RUOHUtNHdWMVA0dVdOdVFXY21WVGRQVWxVUk4tNHZZTTN0cU5TSjlLcFdjdTRlRFpwSXUzTDJwTHVYYTk5RE42OHZickd4NzN6NnM2MlZkVmxHd3N6UEhfOGdJNDFVOGZfLWNsbXpvc3FtTkF1OG9JS1Q0RmRFdDdITU85cmkzdzh4UV91R1Aw",
+    "source": "Desa Krandegan",
+    "pub_date": "2026-09-20T14:00:00+07:00",
+    "desc": "Dana Desa 2027 Naik Jadi Rp77 Triliun, Dua Pertiganya untuk Koperasi Desa&nbsp;&nbsp;Desa Krandegan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "9bf8c30bd02b",
     "title": "Jalan Usaha Tani Rusak, Ketahanan Pangan Ikut Dipertanyakan: Warga Soroti Pengelolaan Dana Desa Tanah Abang - Selidik Kasus",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRjYzclA1ejBpQUpYVGEtQnVvRG9lUFJGM1hPUzVEai1tVzl1QkpGanJEakdBTXN6OG5TU0had1ZDb2w4QTVPMF8xbThGaTFKSFUtckFnRHBaZVdMOW9IRVp0Tl9BdnNkRE9SeDg0RDcxRE1tME4xMFFxU3FLYkRsZU1XYUh2SkpYV3JlQl92QU4tN00zM3VDTVFXc1FLSjRzT0NlU1dDOWl2UFV0SEhwSjBfY0pfYUo5ZFZBQTAxNGNfcC1wTzdSRnpfd3FBVy1qdGQtMWxQU2tNZw",
@@ -99099,6 +99138,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "4b012c013a92",
+    "title": "Regulasi Dana Desa Belum Diterbitkan, Desa Kesulitan Menyusun Perencanaan - Desa Krandegan",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1JSemtaUnN2M05PcGhPWTZPTFVSTjVURnNEOS13UnlibjNsaEpRVU1fSWpnODBjNDdaUmdlWTI2dF9IYU1XUzk0akZrLWZ4Y1otdXpQWUlBaks4T0Z2MFhfRDNfRnpBOGFzYk5fT0RWdm1weFFsTW9RQlg1alNTTWRlOW5JX2VHeno2RzNhUWJMQ1FIcnRxaXBlUHNwbGJfeHdzWjA0MVpsSlBzSnVtS3l3",
+    "source": "Desa Krandegan",
+    "pub_date": "2025-12-22T15:00:00+07:00",
+    "desc": "Regulasi Dana Desa Belum Diterbitkan, Desa Kesulitan Menyusun Perencanaan&nbsp;&nbsp;Desa Krandegan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b89172f2eed4",
     "title": "Kemendes PDT Minta TPP Laporkan Realisasi Penggunaan Dana Desa 2025 Paling Lambat 20 Desember - pendamping-desa.com",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZndDZWV3ZWVJOHJOWlQtMTk5ZS1MMnMzNEdlYWF6Y2tEa3g4ZGRBc25Td20ybkpGczRIY2l4MDU5dm56cXZQdl9lSE5hLWdyVDRmTzYxNk4xaXJ0UERsOWxxanM5YTBCUGxCWDVhdUd4WVRmcnI1dklBck1iZFEyV3J3",
@@ -99122,6 +99174,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e3977d5d3c12",
+    "title": "Dana Desa Tahap Kedua Tidak Cair Bukan karena APBN Defisit, tetapi karena Hal Ini - krandegan.id",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3FvMmFaaFBCUk14dS1WTFIzcUZ2UmJsd2Q3WWxyWEdKWjlMX3ltaGRIRWl0NmlTQ2ZSLXV5ZjFBRml5SVZjRHlHWFpheVJvUTNGS2M3WVl2RGpvVUJKYmk4NE5xLTJwNzRzZ29nYjBzUTYtb3hnclFmd1BfWlp2TC0xcDZ4RHhpN0RMWVRsQUxOZHI5QW1LNGRsRVFSZEJaLWJ4Z1JSb3hyR1E4OE5mOUhmalpCbnVqNnR1cw",
+    "source": "krandegan.id",
+    "pub_date": "2025-12-21T15:00:00+07:00",
+    "desc": "Dana Desa Tahap Kedua Tidak Cair Bukan karena APBN Defisit, tetapi karena Hal Ini&nbsp;&nbsp;krandegan.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
