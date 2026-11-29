@@ -1,5 +1,44 @@
 [
   {
+    "id": "429cbb97c78f",
+    "title": "PLTS Namu, asa warga di daerah 3T untuk nikmati energi listrik",
+    "link": "https://www.antaranews.com/video/5886603/plts-namu-asa-warga-di-daerah-3t-untuk-nikmati-energi-listrik",
+    "source": "ANTARA News",
+    "pub_date": "2026-11-29T18:56:28+07:00",
+    "desc": "ANTARA -&nbsp;Pembangkit Listrik Tenaga Surya (PLTS) di Desa Namu menjadi harapan bagi masyarakat di wilayah terpencil ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "60f8c27ea60f",
+    "title": "Pemkab Mahulu Perkuat Sinergi Pembangunan Bersama Kemendes PDT - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUt6NXc2VkRBaXNwZ292a0wtZDlZYjVhSl9JekxELU9WMFBYSkhPRXFkX3BFTjJwY1NZMlRjR0pnU2RhMTlZOU1ERlM4X0plOGg5blJlTU9oTnRBaGJ3RDVOaGM3WWY4ZjA4VFMtS0t2SmVTSzJjSkoxX093WldVRnBQeUxJNDVncXFJZ0g2YlpROFlGcFlHcHA5S0FobFRCM09yRzFqUm9za28",
+    "source": "RRI.co.id",
+    "pub_date": "2026-11-29T18:38:00+07:00",
+    "desc": "Pemkab Mahulu Perkuat Sinergi Pembangunan Bersama Kemendes PDT&nbsp;&nbsp;RRI.co.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "094e900844a6",
+    "title": "Pemkab Mahulu Bahas Pembangunan Kampung pada Audiensi dengan Mendes PDT - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeFhpYUtoZHR3ZjZYbzhaR0tpTnF1UVc0SFMxSkVaTG1JbXphZzR6U3RlVDlmeUNSYWluSThPTW1zUXpOUFNSSTFBSGxWZU5Jc19BTmVlREszS2xwcmJndEFWUkhxSkJ6WkVaUGdXSjBtZTZKSEJHRzI5MExUSXA5ZnkyWXRuUGZtcjRMbklLOTY1VG5YVXJXYjkzUGZHQnVhbGN0SldsMkswMUYweWF6dnhJZHFaUQ",
+    "source": "RRI.co.id",
+    "pub_date": "2026-11-29T18:37:00+07:00",
+    "desc": "Pemkab Mahulu Bahas Pembangunan Kampung pada Audiensi dengan Mendes PDT&nbsp;&nbsp;RRI.co.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "76acbd027a65",
     "title": "Kemenkop buka akses pembiayaan dan pendampingan bagi KDKMP potensial",
     "link": "https://www.antaranews.com/berita/5886555/kemenkop-buka-akses-pembiayaan-dan-pendampingan-bagi-kdkmp-potensial",
@@ -125577,6 +125616,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a20ab6da54d7",
+    "title": "Desa Karangwuluh dapat dana desa Rp29 juta - ANTARA News Yogyakarta",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOFVZdWhIQkhvSFY1b3dqR1F3WmxmWGdEbWd4SlV6VEV4TWtWcHlrUG1DLTBhR05iTi1FY0RoV1NDT1AwWTJUdGNMOGZhUzhxNWpFd0diVmhpTTV1VGYyTHJJejk2ZWhOOHBOQ0swT3h5S01vOFZkR3VaV0JLdkpqOXVxWkVYOXcxMVZuLXRR",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2015-02-10T15:00:00+07:00",
+    "desc": "Desa Karangwuluh dapat dana desa Rp29 juta&nbsp;&nbsp;ANTARA News Yogyakarta",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
