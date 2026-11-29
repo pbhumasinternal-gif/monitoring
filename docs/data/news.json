@@ -58201,6 +58201,19 @@
     "sentiment_tag": "Pemberdayaan Masyarakat"
   },
   {
+    "id": "d999a82b9231",
+    "title": "Putusan MK Terbaru: Dana Desa Tak Bisa Sekadar Jadi Alat Kebijakan Pusat - Desa Krandegan",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDktOVlQTXZZSHRIdHktVEFULV9yYXRtVktNQ1ByTmFtTzNuZW5mX3lONzRZM3g3UXd3bEFsVjRUY21rRVhZYi1tczN1aFp1Ukl6d0pMVVZKajI2Uk15VV9XZW1vVGRzYmtMMTZBUFgyb0FrZFBIYkIwczh1SGtCa1hKUDl0aWs1ckhWd196OEd2WVIwRnpjQUNhLWdIbEVQUmlVU3FvczB5azhhY3Q5TEU2RWhFV3VWdnc",
+    "source": "Desa Krandegan",
+    "pub_date": "2026-09-18T14:00:00+07:00",
+    "desc": "Putusan MK Terbaru: Dana Desa Tak Bisa Sekadar Jadi Alat Kebijakan Pusat&nbsp;&nbsp;Desa Krandegan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "2bb8cedbcc0f",
     "title": "Mendes PDT dukung perluasan perlindungan bagi pekerja rentan di desa - ANTARA News Jateng",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmNURGdUTnFDOXlCdjVQbkcxYXdDTXpyMnM1TDZNQ3ZWWEU4d3Fndm1RTGVxUnVrU0ZHN3dXUWxSM3NTYi1nNElnM24zRkk1b2FxRktIdmhXakNJMFEzenN2eFIzOTNmWHR1WWhKNWcwVEprVGdNcHk5QTFyOXZlNlJDMmNvRWNkbFRpRmw5MGpaYlNoSmZNM3NsbHlKZl94SjdtS1ZjcmxzXzhKTGRST2tn",
@@ -123064,6 +123077,19 @@
     "source": "detikNews",
     "pub_date": "2019-03-08T15:00:00+07:00",
     "desc": "Bumdes di Banyuwangi Mampu Raup Rp 10 Juta dari Pengelolaan Sampah&nbsp;&nbsp;detikNews",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9ca9a673f725",
+    "title": "Adaro Gandeng Bumdes Maburai Pengolahan Minyak Jelantah",
+    "link": "https://kalsel.antaranews.com/berita/86477/adaro-gandeng-bumdes-maburai-pengolahan-minyak-jelantah",
+    "source": "ANTARA News Kalimantan Selatan",
+    "pub_date": "2019-03-05T08:30:00+07:00",
+    "desc": "Tanjung – PT Adaro Indonesia menggandeng Bumdes Maburai di Kabupaten Tabalong untuk pengolahan minyak jelantah menjadi biodiesel sebagai campuran bahan ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
