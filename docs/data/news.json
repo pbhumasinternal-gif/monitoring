@@ -351,6 +351,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "4f8cb98e31e1",
+    "title": "Kurangnya Perhatian Pemerintah terhadap Pendidikan di Daerah Tertinggal, Terdepan, dan Terluar (3T)",
+    "link": "https://kumparan.com/naufal-al-yasir/kurangnya-perhatian-pemerintah-terhadap-pendidikan-di-daerah-tertinggal-terdepan-dan-terluar-3t-28akgwO7cOS",
+    "source": "kumparan",
+    "pub_date": "2026-11-29T19:32:00+07:00",
+    "desc": "Ngomongin soal pendidikan, kita sering banget dengar kalau sekolah itu jendela itu kayaknya macet buat anak-anak di daerah 3T (Tertinggal, Terdepan, dan Terluar). jangankan fasilitas canggih, bisa dud ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "a9125c453116",
     "title": "BPKP dan Kemendagri perkuat pengembangan Sistem Keuangan Desa dan CACM",
     "link": "https://www.antaranews.com/berita/5886667/bpkp-dan-kemendagri-perkuat-pengembangan-sistem-keuangan-desa-dan-cacm",
@@ -125159,6 +125172,19 @@
     "desc": "Kasus Suap Opini WTP, KPK Panggil Sekjen Kemendes PDTT&nbsp;&nbsp;Kompas.com",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "baf3596f1050",
+    "title": "\"Keroyokan\" Mengawal Penyerapan Dana Desa... - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmNuVHpvQVRLRVpIbWNBN3p0eHdVbzJhRTZIUnRPVExHb0pJZU5BN1NTUFJ3Q3Y3NXdSazBXQjM3MEtRakprbmVpZndYY1hjZkJzYlBNeW9Fc1hvVkFBa2hYa1h2VkxWRURVUXZkb0M0NmtJQ3dFYTJVem91SnA1V3JzVkpSQjV5",
+    "source": "Kompas.com",
+    "pub_date": "2017-09-07T14:00:00+07:00",
+    "desc": "\"Keroyokan\" Mengawal Penyerapan Dana Desa...&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
