@@ -91,6 +91,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "05919adcf0a4",
+    "title": "80 Tahun, DAMRI Masih Layani Lima Rute Daerah 3T ke Pulau Sumbawa",
+    "link": "https://suarantb.com/2026/11/30/80-tahun-damri-masih-layani-lima-rute-daerah-3t-ke-pulau-sumbawa",
+    "source": "SuaraNTB",
+    "pub_date": "2026-11-29T23:00:00+07:00",
+    "desc": "Mataram (Suara NTB) –Memasuki usia 80 tahun, Perum Damri masih melayani sejumlah daerah tertinggal, terdepan, dan terluar (3T), khususnya di Pulau Sumbawa. General Manager (GM) Damri Cabang Mataram, Z ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7cb58efeb429",
     "title": "Koperasi pesantren dan masjid diintegrasikan ke Kopdes Merah Putih",
     "link": "https://www.antaranews.com/berita/5886855/koperasi-pesantren-dan-masjid-diintegrasikan-ke-kopdes-merah-putih",
@@ -242,6 +255,19 @@
     "desc": "Kementerian Koperasi (Kemenkop) bersama Lembaga Pengelola Dana Bergulir (LPDB) menyiapkan dukungan pembiayaan dan ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "66f5e9bf112a",
+    "title": "DPMD Kabupaten Serang Dorong BUMDes Temukan Potensi Masing-Masing",
+    "link": "https://www.radarbanten.co.id/2026/11/30/dpmd-kabupaten-serang-dorong-bumdes-temukan-potensi-masing-masing",
+    "source": "Radar Banten",
+    "pub_date": "2026-11-29T17:11:00+07:00",
+    "desc": "SERANG, RADARBANTEN.CO.ID - Dinas Pemberdayaan Masyarakat dan Desa (DPMD) Kabupaten Serang mendorong agar Badan Usaha Milik Desa (BUMDes) bisa menemukan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -1025,6 +1051,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "178313ffc9a6",
+    "title": "Bank Jateng dan Kemendes perkuat ekonomi desa di Boyolali",
+    "link": "https://jogja.antaranews.com/berita/791686/bank-jateng-dan-kemendes-perkuat-ekonomi-desa-di-boyolali",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2026-11-28T16:31:00+07:00",
+    "desc": "PT Bank Pembangunan Daerah Jawa Tengah (Bank Jateng) resmi menjalin kolaborasi strategis dengan Direktorat Jenderal Pembangunan Desa dan Perdesaan, Kementerian Desa dan ANTARA News jogja 2 ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "50b1e8205488",
