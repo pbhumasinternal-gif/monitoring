@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 15:31 WIB",
+  "last_updated": "2026-11-30 16:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2303,
-  "dominant_topic": "Dana Desa (854 berita), Kemendesa PDT (506 berita), BUM Desa (482 berita), Daerah Tertinggal (461 berita)",
+  "total_checked": 2306,
+  "dominant_topic": "Dana Desa (858 berita), Kemendesa PDT (504 berita), BUM Desa (482 berita), Daerah Tertinggal (462 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -16,6 +16,12 @@
         "title": "Polemik Beasiswa Magang ke Jepang dari Kemendes, Peserta Diminta Biaya Rp 80 Juta - Kompas.com",
         "source": "Kompas.com",
         "topic": "Kemendesa PDT",
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+      },
+      {
+        "title": "Kejari Pandeglang Sita Rp393 Juta Uang Korupsi Dana Desa - Lensa Hukum",
+        "source": "Lensa Hukum",
+        "topic": "Dana Desa",
         "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
       },
       {
@@ -51,12 +57,6 @@
       {
         "title": "Pembangunan Baileo Desa Kaibobo Diduga Mangkrak, LPJ Dana Desa Rp140 Juta Disebut Tercatat 100 Persen - porostimur.com",
         "source": "porostimur.com",
-        "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
-      },
-      {
-        "title": "Kejari Gorontalo Utara dalami dua dugaan korupsi dana desa dan BKAD - ANTARA News Gorontalo",
-        "source": "ANTARA News Gorontalo",
         "topic": "Dana Desa",
         "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
       }
@@ -111,7 +111,7 @@
         "title": "Wabup Banyumas Dorong BUM Desa Berinovasi dan Perluas Kemitraan, Enam Desa Raih Anugerah 2026 - Suara Merdeka Banyumas - Suara Merdeka Banyumas",
         "source": "Suara Merdeka Banyumas",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8008, 0x3009a03, 0x18044, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_achieve": "Wabup Banyumas Dorong BUM Desa Berinovasi dan Perluas Kemitraan, Enam Desa Raih Anugerah 2026 - Suara Merdeka Banyumas&nbsp;&nbsp;Suara Merdeka Banyumas..."
       },
       {
         "title": "Garda Terdepan Pendidikan di Wilayah 3T, Dedikasi Guru Perbatasan Karimun Tuai Apresiasi Tinggi - HarianHaluanKepri.com",

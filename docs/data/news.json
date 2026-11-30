@@ -1,5 +1,57 @@
 [
   {
+    "id": "f348d9a1a135",
+    "title": "Pemkab Nabire prioritas ASN muda bertugas di wilayah 3T - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkRpRkhwd2UxNmRPUDVnTFhSamdiRUZGdTZBZFJ2TGlQbWlSV0N5OE5obHdQQzZIWkZQbjJlRThnYXM1WlZQMndPNVBtLUlEdlI2SHZabEFwTDNvcHEzc3hJVGloYU9uc3NIYWRVQ2hkcUk4WDVER3RmQVlNSWhRSDZKYTU4blBGeTFBTzh6aHlpckJBbFVLbXE5UE94Zw",
+    "source": "ANTARA News",
+    "pub_date": "2026-11-30T15:55:56+07:00",
+    "desc": "Pemkab Nabire prioritas ASN muda bertugas di wilayah 3T&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "719b41d26cf4",
+    "title": "26 gerai KDKMP sudah beroperasi di Sumatera Utara",
+    "link": "https://www.antaranews.com/video/5888043/26-gerai-kdkmp-sudah-beroperasi-di-sumatera-utara",
+    "source": "ANTARA News",
+    "pub_date": "2026-11-30T15:55:17+07:00",
+    "desc": "ANTARA - Sebanyak 26 gerai Koperasi Desa/Kelurahan Merah Putih (KDKMP) telah beroperasi di Sumatera Utara dari target ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "7d330dfdd411",
+    "title": "Lantik Anggota BPD, Sukiryanto Ingatkan Pengawasan Dana Desa - Pemerintah Kabupaten Kubu Raya",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVG1MZ1BkN0lkLTBhQTBtZVRTWE5LRkRHeDhyOXFtbktYRkRKS0ZZTjVoMHdnOVpxTGJwaXBuOW9lSHZycDZGNXdSbnpVYkFHWUNGNFZmaXBvYzdvQ0ZWUkpGZ1M1TzRjOW1vMWJoTVF2WENJYzdyU2hqUmlFcEJOM3lKT1k0S1RyRE82bWJwdWQzN3lBdldCT2EzUEpONHhmNGtoMXl3aXdQUQ",
+    "source": "Pemerintah Kabupaten Kubu Raya",
+    "pub_date": "2026-11-30T15:54:52+07:00",
+    "desc": "Lantik Anggota BPD, Sukiryanto Ingatkan Pengawasan Dana Desa&nbsp;&nbsp;Pemerintah Kabupaten Kubu Raya",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f073fcae174e",
+    "title": "Kawal Dana Desa, Kejari Simalungun Dampingi Pangulu Tiga Kecamatan di Harungguan Dolok Panribuan - Metrokampung.com",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdWtEZEhudnlYdms1ajJwRTM1cHRRanl5X2RKWGpkZGZZNWJFdFNCZ0VGU3hrTWtfdUVsSkJJMlpfODFkY005ZU9YYXlXcVMxaktZdWtqSmlWN01EVkdncVJobThrbzNiRnY0SGRCUkMyVFRDUkI1MGNqcndSVjVycg",
+    "source": "Metrokampung.com",
+    "pub_date": "2026-11-30T15:22:00+07:00",
+    "desc": "Kawal Dana Desa, Kejari Simalungun Dampingi Pangulu Tiga Kecamatan di Harungguan Dolok Panribuan&nbsp;&nbsp;Metrokampung.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "30c101731690",
     "title": "Kejari Pandeglang Sita Rp393 Juta dari Koruptor Dana Desa - bsinews.id",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wSjd2Xy1tQ1RwZUc5bmRUaDZaS0ZGcG5ReWNrQzVMOVR2bDY4ZlhqMmxSVHhZWC0zbVJ0RENya0VMVmxmZlAxMEdudmhicjl6RmlsVHMxamNla3hvYUNjV1pvOTA",
@@ -24,6 +76,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "3a7bc9e1e8b5",
+    "title": "Kejari Pandeglang Sita Rp393 Juta Uang Korupsi Dana Desa - Lensa Hukum",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISXF5TGxWZ2dvRzFxTnZoVDZfZjVrYmRMQVE2bFFXOFdOWEFONXR5aTFDWGpCcDA5bEtCQ191bElPN3lteGFWLUdqQzh6cGFoTU9MdnN1Rll5ekc5eTJ3VG9IU0k2RUhiajRPQQ",
+    "source": "Lensa Hukum",
+    "pub_date": "2026-11-30T15:07:52+07:00",
+    "desc": "Kejari Pandeglang Sita Rp393 Juta Uang Korupsi Dana Desa&nbsp;&nbsp;Lensa Hukum",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "3635b8155f2f",
@@ -60,6 +125,19 @@
     "desc": "Kementerian Koperasi (Kemenkop) meminta pengurus Koperasi Desa/Kelurahan Merah Putih (KDKMP) memetakan potensi dan ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4e41e9a07bfb",
+    "title": "Dulu Rp 117 Miliar, Kini Dana Desa Mukomuko Hanya Rp 46 Miliar dan ADD 64 Miliar - radarmukomuko.disway.id - Radar Mukomuko",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3NKVWpjc3Q1TlJpTlJXR1RseU9EU3Ayb1IwSUlPRl9RSUxvNk9hZ3dGa3c2SWxzWHVORHFYWUc3dUpYbDkwTVlBUkdRNXMxOFIxMnpvMjM2NGs3YVFvbW8xZUpEUk5ZUmVINjZBRjUwSnljbVJ4Sllqd2pKakhBeXA2bGNDUlpNLTlyQ2dheTI4d2xjNjZ3NDZSbExHbnEyenFyNGFEY01zQVdLVDlhQjY0ZVBTWmVWTW1GdWN0emw1TmswV0g40gG_AUFVX3lxTE9qcDRmQW5XQ3dNZlJUNUlrV0NQbTZzWEtNYlU2SEJUSUJLd0lJcGxabENZNkpWZnJMMEVEMkdFWktzZWRBSTBQa2NzbHZBTjBMT01SdzRiWUNZZ0tFcjQzdnU3Zkl4V1RzMzduYlJCRjQtcjZzQTZUdXZWOHpHYUpnQjdwVUx5SkRfRzJtRVZXUkp4YUFkRkxnb0oxR3lGLWRlSUNfY0N4WU5Tbk9QczFaMGdEYUJYZkx6b2tiYnVB",
+    "source": "Radar Mukomuko",
+    "pub_date": "2026-11-30T14:39:00+07:00",
+    "desc": "Dulu Rp 117 Miliar, Kini Dana Desa Mukomuko Hanya Rp 46 Miliar dan ADD 64 Miliar - radarmukomuko.disway.id&nbsp;&nbsp;Radar Mukomuko",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -123822,6 +123900,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "89f0c03001d4",
+    "title": "Dana desa bisa digunakan untuk bayar insentif tenaga medis - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0c1bmFDOGNZbjI0MnFmQXc1TXYweG9CT0dnT09faFdzdHZrdGhtRVY1RFhLek5iX2k0blNlOHZxQXRJTXpSVWU2cXZIWDZrMjE1a1U2VWY3YVNXOEFkQTZydXNlQkxwSEs1RHNpVmdSSlVac0s1RV94WjBka2w3M1FMSU5JVmc4bm1VMmRtVjZVMXdZb3FZSmJad2tYNzlOanJr",
+    "source": "ANTARA News",
+    "pub_date": "2019-06-19T14:00:00+07:00",
+    "desc": "Dana desa bisa digunakan untuk bayar insentif tenaga medis&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
