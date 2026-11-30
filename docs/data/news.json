@@ -78,6 +78,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "7eeec762c40b",
+    "title": "Beranda BERANDA80 Tahun, DAMRI Masih Layani Lima Rute Daerah 3T ke Pulau Sumbawa",
+    "link": "https://ekbisntb.com/30/11/2026/80-tahun-damri-masih-layani-lima-rute-daerah-3t-ke-pulau-sumbawa",
+    "source": "ekbisntb",
+    "pub_date": "2026-11-29T23:00:00+07:00",
+    "desc": "Mataram (EKBIS NTB) – Memasuki usia 80 tahun, Perum Damri masih melayani sejumlah daerah tertinggal, terdepan, dan terluar (3T), khususnya di Pulau Sumbawa.General Manager (GM) Damri Cabang Mataram, Z ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7cb58efeb429",
     "title": "Koperasi pesantren dan masjid diintegrasikan ke Kopdes Merah Putih",
     "link": "https://www.antaranews.com/berita/5886855/koperasi-pesantren-dan-masjid-diintegrasikan-ke-kopdes-merah-putih",
@@ -411,6 +424,19 @@
     "desc": "Inspektorat SBB Jadwalkan Pemeriksaan Khusus Administrasi dan Keuangan Desa, Kades dan BPD Dipanggil&nbsp;&nbsp;Tribun Maluku",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4a3958a5cedb",
+    "title": "BUMDes Jabar Didorong Jadi Mitra Industri Peternakan, Bidik Jagung Petani Lokal Subang",
+    "link": "https://subang.inews.id/read/733540/bumdes-jabar-didorong-jadi-mitra-industri-peternakan-bidik-jagung-petani-lokal-subang",
+    "source": "iNews Subang",
+    "pub_date": "2026-11-29T12:07:00+07:00",
+    "desc": "Kebutuhan pakan sapi perah didorong dipenuhi dari jagung lokal melalui kemitraan petani, BUMDes, dan industri peternakan.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -123185,6 +123211,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0e2bca4113d8",
+    "title": "Kemendes PDTT targetkan 10 ribu desa tertinggal menjadi berkembang - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3Iyb2pwazZmNERwS0ppTDRzNFJyWndvZDNEeU42Q3k2MjN5X0dHbUJkemVqQ0FQQTAyQndERlY5YXBHcEZJNFhjT3NhZU5SUkdQdld5Q3RBZ0M1RGtNcmxXc2JRSWJ5UnZsZ1BkNktNaHgxblRZQXYtb2xac04zTHJKby1jZFFKWlp1ZnFDcFNIc3h3V1RWTWt3bC00MVQ0djZFRWNJVVE4MjlERlHSAbMBQVVfeXFMUEMtTVA5dldSR2JfVHkzUklDWkZZX2VEMWVqejBEZHpNRGVTQllHbC10ZjVaU0drOF94SDlnRDljdXpESTlvWm0wc3VOdEdyeVF3YVE3Z0xZVzdpS2U0SnFxdzU3ZW1rQUxfMTNYZHhmVlJaQkw5WmZ6bEM0dFF6YWpsejZEMzh3LWxkSjh0d1VNZGJFcm1uX3NzQ3hWWER5UFFMWldaQWdHX1FiaFF1aEJ1UUk",
+    "source": "ANTARA News",
+    "pub_date": "2019-05-03T14:00:00+07:00",
+    "desc": "Kemendes PDTT targetkan 10 ribu desa tertinggal menjadi berkembang&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
