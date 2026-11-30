@@ -1,5 +1,18 @@
 [
   {
+    "id": "3e5033baeed0",
+    "title": "Pemerintah Perkuat Pemerataan Pendidikan, Wilayah 3T Menjadi Prioritas di Sulsel - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSElrb1h1TWtzcjhpWDd5dElmRzk1TUZ2QjJMSHJUUG4zT29xSzYxaW80R0N4RFgwTGtveVN4VnFCSXRObHFlc2lLLVFDVG1yNm1tRTQ2S1lKOWs4YkNlR0RYTDgzU1JkaTdaMjl5RmxVWTRXUXNWanpWVjhSNHFvTG9VcmtqMUgyZ1JOYUctcWhxRzZaTWFhYkVKSmhwRWZqMjdYaFdmSG9mNjg5S2ZuYThfZlF0M2JMTE1RaU9fZnFIbkxw",
+    "source": "RRI.co.id",
+    "pub_date": "2026-11-30T22:39:14+07:00",
+    "desc": "Pemerintah Perkuat Pemerataan Pendidikan, Wilayah 3T Menjadi Prioritas di Sulsel&nbsp;&nbsp;RRI.co.id",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "055d6bf8cb5b",
     "title": "PGRI Tekankan Pemerataan Mutu Pendidikan hingga Wilayah 3T - wartarakyat.co.id",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1lGUVJGcDlhaHo5MGkySzhSVkFRay1ZNEdfMUNxQmxQc29FYmJuUTBLdG95bmlDcDhfSjNpazBXYmxzYVR6cEhXU2ZtLV9HSGdSS2FRcWliNnFUUDlLM0RMY3lPclJTWWNCaGJsNjZtNVFFODRnNFdObXNiOVpmLTdYVFJBeURLWTQ3RWlaRW1ucElKRmZIOUIyNm8",
@@ -8,6 +21,19 @@
     "desc": "PGRI Tekankan Pemerataan Mutu Pendidikan hingga Wilayah 3T&nbsp;&nbsp;wartarakyat.co.id",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8609469a44a4",
+    "title": "Bupati Situbondo Soroti Pola Pikir Kepala Desa Soal Dana Desa, DPMD Temukan Hampir Semua Desa Bermasalah - BeritaNasional.ID",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWhOUmxIZWVxRWt6c0o1ZlhBTHJia3hWRVY4Q1E4T0diazN1enpta3Z5R3U1aWo1LXVGSDBoWWRjaDVUaDMtbTh4YzdYNkN4akg2dVZId1RKOTVzOXVBbjVBSnZndzhqODZFZ2dsZDhHZm5jcHBad3RScXFOX3E0dmZKc05VVmFEWElCVFlNVzViM19OYkJIMVc3aWN5dmU3ZXBRRTFVeXVBSVJlbWp6cm54MDQ3bHRKMldhNmpYYkFnXzlLX09LeF93",
+    "source": "BeritaNasional.ID",
+    "pub_date": "2026-11-30T21:34:55+07:00",
+    "desc": "Bupati Situbondo Soroti Pola Pikir Kepala Desa Soal Dana Desa, DPMD Temukan Hampir Semua Desa Bermasalah&nbsp;&nbsp;BeritaNasional.ID",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -24,6 +50,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
+    "id": "1091655d0a6f",
+    "title": "Foto : Polemik Beasiswa Magang ke Jepang dari Kemendes, Peserta Diminta Biaya Rp 80 Juta Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN25kRW16NlJhU2NhR2l5SFVXanlwNlkzbk9CU1BfNGxuZGNleEI4S3BYa3dRa0ZGYm9xdFF0alhrOE9hNEREcjZmTi1UOEtmWGtzeF9FaUJpVzhHbU5jM3ZwMmNIWUluMnFiaU05UDBUaXBpWkJPTEVQZEtLVnozbDV2bUVDWWE0WG9HM3BUb1lOb19RVXJaRndEWWloUGI2TUJIdVZ5d05jbmh6eUl0ZlMyREpNVFJieHh4RGRtM0dtc3VXd2dUaHgyTzBlMkV3Snc",
+    "source": "Kompas.com",
+    "pub_date": "2026-11-30T20:22:23+07:00",
+    "desc": "Foto : Polemik Beasiswa Magang ke Jepang dari Kemendes, Peserta Diminta Biaya Rp 80 Juta Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
     "id": "06c2f0bf5f59",
