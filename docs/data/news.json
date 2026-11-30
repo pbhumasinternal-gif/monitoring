@@ -1,5 +1,57 @@
 [
   {
+    "id": "2c38de77a4b1",
+    "title": "Kejari Pandeglang Pulihkan Rp393,4 Juta Kerugian Negara dari Kasus Korupsi Dana Desa Sidamukti - Gerbang Patriot",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRGM0WGNwUVUtVDkzUHZRZ3BJVHlpWGsxRFgtSkFvbzdQeVNuc3lTWTk5MFo3aFlVRWdpNjQ1ZG93RWlpT19Nc2pobldDQnF1RDB4dUFpQ0pJdGxPNGx5T1ViX0k1bXB6YU5vajJGRXBZWFR5eDUzaDFNWlRQaE5URi1ZNFhadE9SMFBLYmNQR0tjRFJ4Nk1WYlk2bFhTalJnMFh2c2hBNDF4R0xQRDBVTXpGNURzWVVSV3Q3alh1cVUtbk05RmliYkl0VHo",
+    "source": "Gerbang Patriot",
+    "pub_date": "2026-11-30T10:56:28+07:00",
+    "desc": "Kejari Pandeglang Pulihkan Rp393,4 Juta Kerugian Negara dari Kasus Korupsi Dana Desa Sidamukti&nbsp;&nbsp;Gerbang Patriot",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -11,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "c0ea1521597e",
+    "title": "Tingkatkan Pengelolaan Keuangan Desa, Mahasiswa KKN Hadirkan Program FINORA untuk BUMDes Selorejo - media seputar kita",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZHdLTzBROTdDRkp6bTEyRkF1cGhNNlNKd09zUjNrXzJKYVNRWHE0bmpyaUNWZlBWOHU0Rmd3U1dFNjNfdUVSMi1IX2tQZDNUUEFMVkl1MlE4b1JkbHNVeXNRbklpcmNpSVVUakI2Q2V2TEJjLWZFbHZlUVJQdndhWHZsTzJIWTMtVVJQSDJXODZQV0o5TnZmdkJ6RWdQVGVfbkRfYzhDb29YLWNHa2FyQ1JpR1JLN0l3UW1fRmJHZmYxa0FT",
+    "source": "media seputar kita",
+    "pub_date": "2026-11-30T10:55:52+07:00",
+    "desc": "Tingkatkan Pengelolaan Keuangan Desa, Mahasiswa KKN Hadirkan Program FINORA untuk BUMDes Selorejo&nbsp;&nbsp;media seputar kita",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "707bd1315612",
+    "title": "Bupati Nabire Prioritaskan PPPK Muda ke Wilayah 3T, ASN Mangkir Terancam Diberhentikan - Nabire.Net",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2hMRXhjOTg1ZDNNNmVxNzdYN1FRMWNRMDg1ZFpUa0tpME1WUXN0a2d4ZHZSTC13amVfY0taSDlSWnA0SngzTm5EajEtWXBZLUlpN0pyd0ZlTDVoNF9oZ28zTFlRbjJmTDdleG9yMk84dHF0dDFaSWFfc3V0VTNtaFlucDZFVVA1Z3VCcnZYVFA3T3hnTEs1MERjVGhFVTNRYUh4czFQNExGbU9QQ0E",
+    "source": "Nabire.Net",
+    "pub_date": "2026-11-30T10:41:00+07:00",
+    "desc": "Bupati Nabire Prioritaskan PPPK Muda ke Wilayah 3T, ASN Mangkir Terancam Diberhentikan&nbsp;&nbsp;Nabire.Net",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "negatif",
+    "sentiment_score": -5,
+    "sentiment_tag": "Sorotan Transparansi"
+  },
+  {
+    "id": "174086244ff9",
+    "title": "PHM Perkuat Tata Kelola 22 BUMDes dan Akses Pengadaan bagi Kontraktor Lokal - Niaga.Asia",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0E3ZWtNMDVmdzBQYnVfM3dBV19faGZ6cUZ5cG1BYUZabzEyOVhncmtwX2ExWVlnZzRJbElkazY0endHdVJmUENZR3pweWtCT002Q0dvYi12VDRIMjh6RDhuTVdueHp5YWp0NjlOTnUyMmFleC1CVmpfbjBQd0hwQ0hleS1kemtCdlRWT0VCS2tuUzFMZ2xWUk94QjZzcWIx",
+    "source": "Niaga.Asia",
+    "pub_date": "2026-11-30T10:36:08+07:00",
+    "desc": "PHM Perkuat Tata Kelola 22 BUMDes dan Akses Pengadaan bagi Kontraktor Lokal&nbsp;&nbsp;Niaga.Asia",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "117a28bca3ef",
     "title": "Anggaran Desa Menyusut, Pembangunan di 25 Desa KrayanBarat Terkendala - KoranKaltara.com",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlpaWGtfZmdrYjZoSFM3SHFHZXdGWGNtNUpaejhpU242YTZKbWFfMmV6WHhVaEp4bktwa29fV1d3WEE5X25NVGdzMjJERjJNblpUREkyS3JMWHRoVnYtY2QxVW9iZU51Z3pnZlNEYVpYakhaVWF1Z1lNSm9PM2FpMnRtSHoxektfNFdQckxZUkZwbk9xbzc1WEpR",
@@ -21,6 +73,19 @@
     "desc": "Perkuat Kapasitas Desa, PT PHM Gelar Pelatihan Tata Kelola 22 BUMDes Binaan dan Kontraktor Lokal&nbsp;&nbsp;KutaiRaya.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5f138ee0792c",
+    "title": "Mendes PDT Usul Bangun Monumen Pahlawan KH Wasyid di Cilegon - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTzNVRmN0dXNWMjNkX0FsN0dPUFVLZFFhNkVjQ1ZHeC1qRU5BRGJEeHBKN0I0clR4V01OaDdhazlzalhLazdycElOWjUzRkIzbDBweXNpT1FMWGgxdVdrTFotUHJCZnNvN1FJTmk3NmZtN05MNzVYOE9Pc0NoWTFwdk0zNFpOel9aRldSZXQ3ZFJoR0dnTUZxdVA0U3lPR1RSTG9ycg",
+    "source": "RRI.co.id",
+    "pub_date": "2026-11-30T10:01:00+07:00",
+    "desc": "Mendes PDT Usul Bangun Monumen Pahlawan KH Wasyid di Cilegon&nbsp;&nbsp;RRI.co.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
