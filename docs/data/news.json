@@ -1,5 +1,31 @@
 [
   {
+    "id": "7b5493dc4062",
+    "title": "Penyaluran Dana Desa untuk lima kabupaten di Papua Barat capai 100 persen - ANTARA News Papua Tengah",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa19EY2l6VVdqSHVwR01DZEJObHpXYnBaZHN5b3NzVHRpeGdfMTUtbVZvWFNaQkQ0YjZ3QXRrN3J4M1BBZVBWLURiTFF0dmk1OExncUJka1J5WTlJQldLZjRrSW1vUVRnNHBiZll1a0p4RFEzOUdfSEtId0prYVVDUE5OM2x2NWwyNm9KMnk2YlR4bDBQLXMxdnR1c2VMSjVRVjI5ekVmams5d3dXMDRDT2tTSEZaRXg0Q2F1QTlR0gHDAUFVX3lxTE1hT0JDeG9IWDF1WTZwTHhtRVFxTGVWSVk4ejBKQ0dNeUhIYXVrcFdlaS05cmIyOHVfM3VHS2p4cHhoTDF2cjhuOXZCWWtHM0c4d3hHTDJJX19LSUVzdXZaS1huTS15ZVpCTG94VkY1RVlkbVcxWU1PWk5pZ0tVMi1GMUpfUS1IS3NJSVdWWkQySklFbUNKanpyajhWaXhBX2NzNGQyMEdlbkVnS3JmQzlMRWxIOFhvbGtHUkZfNS1ocmdoWQ",
+    "source": "ANTARA News Papua Tengah",
+    "pub_date": "2026-12-01T16:20:00+07:00",
+    "desc": "Penyaluran Dana Desa untuk lima kabupaten di Papua Barat capai 100 persen&nbsp;&nbsp;ANTARA News Papua Tengah",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e25c27428d21",
+    "title": "Pagu Dana Desa Wonogiri Anjlok Jadi Rp85,70 Miliar, Bupati Minta Pemerintah Desa Perketat Prioritas Anggaran - Indonesiabuzz.com",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRUo3Y29lNWRYTWlWZUxla2VUc0NkWVlkT1VLNFRCZTF4NE14SDVSQmt0c0NKSllpcUJTQTJLT0o0cURWaEpEam9INjhKMV83YV9fM0l4dXpzSGwzcDhfYy1wOWxVNHFFeVdWSXhUOXBJLUdYVnZHeXlzNE5GbVcwbEgweWVKMEZhQ3Z6QWdpSXNMVDU0UDRFZF93RVdmaXVWWkJKODlkb1NKLTFTWDhMU1RfWk5IZVpvd3VnVnltQmNnSGpuaE5VdnBnLUVOQQ",
+    "source": "Indonesiabuzz.com",
+    "pub_date": "2026-12-01T16:18:45+07:00",
+    "desc": "Pagu Dana Desa Wonogiri Anjlok Jadi Rp85,70 Miliar, Bupati Minta Pemerintah Desa Perketat Prioritas Anggaran&nbsp;&nbsp;Indonesiabuzz.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
     "id": "f371b7a51cec",
     "title": "Pengelolaan Keuangan Desa Diawasi Ketat, Penyimpangan Bisa Berujung Persoalan Hukum - Cirebon Bribin",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjl1UUdvQTJCTTA0OXhNRHVaeFctd1JBUEtqeGRESEtlNm5BOHpwZi1URHp5ZV9sNk93R2NMV1o1dEYtQ05IbF9aR1ZCMnlZVEVzZldfWHV3Y2VIS3VuSEI3N05tQ1FzNmRqUWJXel9KVWphUG50eVg0eWI1T3p1aWFMUWw0QjdaZVE",
@@ -122122,6 +122148,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "6cc172e2ced8",
+    "title": "Diduga Tilap Dana Desa-Bantuan Corona, 7 Kades di Bengkalis Diperiksa Kejari - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZC0tTmp4Q2VtU2FJZVRzRFNPb2hSVHNTUHJ2c2JKdk5zTkE1S2dNQzNkdDdjTGoyQ3BFQXRxVEhaVWxaZXBzU2M3M1Brd3hUSnotTkd1dDVDS1dKN0l3ZVVzQzNjdG5CYU1yZ3ZPaEVkdEVkSVlPVlQ5N0g0MkZPakU4a1UwVVc4YmdLeGZqclZpZUp3aERyaU5uUWNBSURLYzRNVnppbUJkaUh2YkR6dy1sNGRYUQ",
+    "source": "detikNews",
+    "pub_date": "2021-02-10T15:00:00+07:00",
+    "desc": "Diduga Tilap Dana Desa-Bantuan Corona, 7 Kades di Bengkalis Diperiksa Kejari&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b38291b20c92",
     "title": "Esemka Jadi Mobil Operasional Bumdes - detikoto",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WS1pqQ0JVdlJUN2tadHY0N09qdnpBc043Sm9HOUgxdFQzZGJweG4wcW5IUXAzendIMFZ0UU1HWUZtUlNLUk9CZW1xREpDU0paMXVXejFPbVRURkRsNDBBTmtpRTRmOHVSblVtSl9iUVFYY0E3cW5GUUtPQVZlTU0",
@@ -127915,6 +127954,19 @@
     "desc": "Kemendes: Perekrutan Pendamping Desa Harus Melalui Seleksi&nbsp;&nbsp;ANTARA News Sumbar",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "468752170668",
+    "title": "Jokowi Ubah PP, Penyaluran Dana Desa Kini Melalui Rekening Kas Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMnFYYUxDS0NBQW1yLWVvRXpFLVBPVkJjZXdDZ0hyNi1pSTNiNFMxVmpZRjI5T2NyTGNkUV92eWw5ZTJFU3lFeEdVbWxyR3lOTG5RbE1aOV85OUYtQVpudmk1NURJWS1FR05Xa3FQb2pvZ1U5alpkd2dEUzVZZGl5b1h4MTMtMEs1Ym9kRWl1bVJBek9jcnJQMy0zNkZETVVSTlNEbHRqOERoUQ",
+    "source": "detikNews",
+    "pub_date": "2016-04-11T14:00:00+07:00",
+    "desc": "Jokowi Ubah PP, Penyaluran Dana Desa Kini Melalui Rekening Kas Desa&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
