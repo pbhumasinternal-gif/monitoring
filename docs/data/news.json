@@ -1,5 +1,18 @@
 [
   {
+    "id": "0bd08c70fd96",
+    "title": "Warga Laporkan Dugaan Penyimpangan Dana Desa Pj Kades Badru ke Kejari Cikarang - Bekasiekspres",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHgtcU5vS2xGbTFEUm8yX2RiTmJYU1ZOVmNGSXZEZTVmQ3pxampsWl9wT2ZpTHh2ektoYm9GM0pmQVJjRlNVdWt3d3hRNXpYRGw1eElPTEdLSHNBUlY5SjRzWFNsMnNJVldwQVRqRnNObFdZMW9lTVpKNWFFQTRuamlOaE82T2hJWUtUSkpvXzNNQUdnSnlLVGh5ZGg3aHhMaDVlUkRVTG9oY1YwUFZOaUMyaVBybGs",
+    "source": "Bekasiekspres",
+    "pub_date": "2026-12-01T13:15:35+07:00",
+    "desc": "Warga Laporkan Dugaan Penyimpangan Dana Desa Pj Kades Badru ke Kejari Cikarang&nbsp;&nbsp;Bekasiekspres",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -6,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "9dfbfc0a3a90",
     "title": "Anggaran Dana Desa Sikara Kara I 2024–2026 Disorot, Kades Berinisial G Diduga Lakukan Penyimpangan - 86News",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1A1ckdOMnZzZUdHQ0NsdU54Z1VxNFNhNDR6Y3UzUmlXVEtQOTdWZW5DRGJZY3dzTGJRVTZ5dDlPdzhXems4RXhFUHFyMkFwVllORGdnempkclU3ckRmUGRoUVd3QVpveGJWWDY3UDhFTV85Y3pfR3l2bXA1ZURTWGZPbFE0ekdQeTBzb3VUcHZyTWxEQ25Mb19CQ3FKNEtxVU9KYmpaTTNkSGRnYjlRRWszVGlHd2oxMFRBMXh3RGJ3d2VuVXc",
@@ -11,6 +24,32 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "b3652e747a79",
+    "title": "PHM Perkuat Kapasitas 22 BUMDes dan Kontraktor Lokal, Dorong Akses ke Pengadaan Perusahaan - bekasitoday.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnUzdzE1TFZjQWkzMGFrNUVTMUJrUkRnaEFnT0NxbU1vMUFwVmt3UnlXZEVGeWdyWlhxanpBQzZPTWZOUEplQjdrRE5tdzUxVmdmYnNQNlBPeHV6VlVMSXVBWkl2d1VHQkE5MW51TkF5Ukt5WHFHQWl2cHZBclZaSlpseE5QUHd4N2dRUnphcTk5T3VhVGI2SWtBY21QX2pOM2xxTDZtWVlEdGhKZTJucDJyREU2M25yU1dpajYxZw",
+    "source": "bekasitoday.com",
+    "pub_date": "2026-12-01T12:45:04+07:00",
+    "desc": "PHM Perkuat Kapasitas 22 BUMDes dan Kontraktor Lokal, Dorong Akses ke Pengadaan Perusahaan&nbsp;&nbsp;bekasitoday.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d3d189a51de8",
+    "title": "Dana Desa Disembunyikan, Bonus StarEnergy Miliaran Dipertanyakan — Warga Cibening Beri Ultimatum Terakhir! - MMC NEWS",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSEMzUmp2eGpoVHV1Vm9iLUVROUVnNWUxZkk2WWVnVjR2VW9mN000OXJ2WjIwUTRuWENScTV0MWN0UHVMSDJaTUUzNFFRemF2Y2FVOG53aGwxb0NiRFp4S01GTExmVnFyam91M3pXenk1WjRrWWlBdFNSbFd4VDlzSWVadll6Tk90ekI1NDJoQ0c3NUc1YlZIZnpkMXJhSVBXV19QZmx0TVJRajhZVGI3M0dZd3A4cWFGNUZEc2FpSGZ2Nzg1",
+    "source": "MMC NEWS",
+    "pub_date": "2026-12-01T12:33:56+07:00",
+    "desc": "Dana Desa Disembunyikan, Bonus StarEnergy Miliaran Dipertanyakan — Warga Cibening Beri Ultimatum Terakhir!&nbsp;&nbsp;MMC NEWS",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi Publik"
   },
   {
     "id": "2b14f7ea8d86",
@@ -414,6 +453,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
+    "id": "4cad324e8d5f",
+    "title": "Mengenal Indeks Desa 2026: Cara Mengukur Kemajuan Desa dan Membaca Data Resmi Kemendesa - Purwakarta Online - Purwakarta Online",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZFdieXA4T3J6ajB4enVTR1ZsdGRuWERfZ05UT3U2aDlSeTlkdUJITXMzbXpvZi1BM0FySm1oMVFLODh5eUZ4YWE1NmlKTTU0MWlPTDNDa0ZCQTBNQk5WQ3lxMTB2RHY3elBwelAtMWY2bW1kVVNiVzliUmE3NWI3b3pRUndYMGtfNGtQOG9LN3FJODRfX0haclIwQXhPSk1lNEpmWTlPUUJzb01SYmhjcjBLQzRtUHN2dlFXZ1RMNDE0a0dGWjlkYlZRUG4xQUZFOUHSAdcBQVVfeXFMTmpaS1AyeG93aXdyYm1QeG1iZmgtbFpYODlmY3QtY3c3N1QxWEg5YXJLbG1aSUVHN25UMDRtRnJLSlJSdnFCdElaZnVMUHlqTkFsWDBReEdwa1ItV1lMRkxnS3BheHR1SlhwWk53dmFrQXlkY2k1bTdCLXRCa1Zia0ZVZFZDN0VhWUxlX2hMYXR1Qm9OTWRLUS1QOG9DYm8zbFUxTllYUjhvLXVMaG9tejEzYmtCNU00cFA4b1hFaDJobk5WVWcyLWI0dHFURHk1NG5vVU5jQTQ",
+    "source": "Purwakarta Online",
+    "pub_date": "2026-11-30T21:10:00+07:00",
+    "desc": "Mengenal Indeks Desa 2026: Cara Mengukur Kemajuan Desa dan Membaca Data Resmi Kemendesa - Purwakarta Online&nbsp;&nbsp;Purwakarta Online",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "1091655d0a6f",
