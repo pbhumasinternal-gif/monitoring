@@ -1,5 +1,31 @@
 [
   {
+    "id": "f371b7a51cec",
+    "title": "Pengelolaan Keuangan Desa Diawasi Ketat, Penyimpangan Bisa Berujung Persoalan Hukum - Cirebon Bribin",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjl1UUdvQTJCTTA0OXhNRHVaeFctd1JBUEtqeGRESEtlNm5BOHpwZi1URHp5ZV9sNk93R2NMV1o1dEYtQ05IbF9aR1ZCMnlZVEVzZldfWHV3Y2VIS3VuSEI3N05tQ1FzNmRqUWJXel9KVWphUG50eVg0eWI1T3p1aWFMUWw0QjdaZVE",
+    "source": "Cirebon Bribin",
+    "pub_date": "2026-12-01T15:55:00+07:00",
+    "desc": "Pengelolaan Keuangan Desa Diawasi Ketat, Penyimpangan Bisa Berujung Persoalan Hukum&nbsp;&nbsp;Cirebon Bribin",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "6cdda71662d2",
+    "title": "Dugaan Korupsi BUMDes Juanga Morotai Tunggu Gelar Perkara, Sisa Kerugian Rp 400 Juta - tandaseru.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFkzbUhvZ2IxR2Nia1dkTllWaEdwbmoyUnpydnF1RjZQOVNLOEpyenRlZlVTeDRZQVlzanhCaUphUkMyYkFXMFV0cEFyQXRFc3M2aDZ2dnpaUzJQWVJVNkZyNlVWWHpHNGRyMlRLbWxVYXZLcER3ZmkzXzAwcmFVN0tndzZsT2xtcVkteTJiUnFpUVhFbllUdFVuTlFxUXJtVk5SV0NPQU5TMWlZVmd3WGFqdWlta293b3NRWWJ3",
+    "source": "tandaseru.com",
+    "pub_date": "2026-12-01T15:54:20+07:00",
+    "desc": "Dugaan Korupsi BUMDes Juanga Morotai Tunggu Gelar Perkara, Sisa Kerugian Rp 400 Juta&nbsp;&nbsp;tandaseru.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "2a5f1a5da2b9",
     "title": "Kawal Penyaluran Bantuan Sosial, Bhabinkamtibmas Hadiri Penyaluran BLT Dana Desa Persil Raya - Media Dayak",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUNNTjJOcjdtUzhyUEUwbVVYM2NRQWJZUWxwb2JNS045dkFyMXktXzhST3F3dW1Tc2tKb1NlN0ozRWc1MXNnb192dDdWa1VSRFQzc245N2cwRzFxQVZoVEpiT2tZa19YRnIyUVVyeGkzdzZfSEV0cU9paDhqWHpMVU9laGVlYjRIV25hc3J6Q1Z1RlFpcGZNTEN0ZVNKV2lmbjNTNWlReE1iNGtETTIwR0REVmg",
@@ -242,6 +268,19 @@
     "desc": "Bupati Nabire Tekankan Disiplin ASN dan Pemerataan Wilayah 3T&nbsp;&nbsp;Papuapos Nabire",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c94ef2d1c496",
+    "title": "Kemenkum, Pemkab Parigi, Kemendes PDT Gaspol Perkuat Pembangunan Hukum Daerah",
+    "link": "https://radarpalu.jawapos.com/sulteng/2612010022/kemenkum-pemkab-parigi-kemendes-pdt-gaspol-perkuat-pembangunan-hukum-daerah",
+    "source": "radarpalu.jawapos",
+    "pub_date": "2026-12-01T07:40:00+07:00",
+    "desc": "Kemenkum Sulteng, Pemkab Parigi Moutong, dan Kemendes PDT memperkuat sinergi pembangunan hukum serta pelayanan hingga tingkat desa.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -803,6 +842,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ab853ab1f812",
+    "title": "Ingatkan Kades Kelola Dana Desa Secara Transparan - palpos.disway.id - Palpos",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0pPc1JrdG52aE5fSXFWN1BTVEs0NXk3a1VkbTF3ZDZIa3MtdjI0R1BuMU11MUdKZXktamFfSHY3ZG9kM1NSMFBkUmhmRi1PUXhtaXVZZTdwSzlBQXB1Rm0tcmd4bWVTdHVUQ041Ni1JMHlKallNVnB1UktweDlFbDRtemdtSm8tWFptZzBnVHQ2SkVKS1NZUmJid2MtUdIBjgFBVV95cUxOZUtia0NoS25ydVA1SzNWRno4dWd2T1MxYzlqVkhUYkdoZ1pzaVVyZ0RhRFo2dzluT05KTUtmZm9SRmJZbFpIS3YydGxqcVowazdhdFc0Z1dPeXZsNXplT1VFdzQxQnRWN2RuWElRM0JGamFld215V2NsVkJtVUJxWDZpeVpLaTkxQjVvbk5R",
+    "source": "Palpos",
+    "pub_date": "2026-11-30T16:41:00+07:00",
+    "desc": "Ingatkan Kades Kelola Dana Desa Secara Transparan - palpos.disway.id&nbsp;&nbsp;Palpos",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -99877,6 +99929,19 @@
     "sentiment": "negatif",
     "sentiment_score": -14,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "c27de2ab64a5",
+    "title": "Anggaran dana desa Bangka Tengah 2026 turun jadi Rp40 miliar - ANTARA News Bangka Belitung",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2ZWcGNwalJmUkgzbkhqeVFqT3ZPcmdnTXk0N1psal9pc3NSdVZtbjBrbUtuQ1o0S3hNek1yMW96cjNpZ0NnMmtKVzU1MWE3NnlCc1lEVXd3cm92c1pReUpTMnBZRF9xYnM0NEZXd1d5aGozeXk4R2p4WjhvQUV1SXVFY3hjQTBBTWIyWGpVenpiaUU4S0FwVzdVQnB2OVFGMkRrX2RR0gGrAUFVX3lxTE5zQUJJbnZRQm41R1I2VUxZWHZiX28tblIwM3NjNEpTWmFKd0kzWXdlOFNiakJyWUFHTkxaMmY5Z0ZVci1Fclk1QnpSOVlRNWpsNTVLbTBOVDdmRmh3Z21JSG1JS3hfUXNfQmkwd1pkTG5Zd1UwZy1YMFZfa1VyTkd1SFJBaEI3SFZORzVGRmpNSVV2TDNDQldJZGZTZzh1dVFMM3d1WGJJOWFNaw",
+    "source": "ANTARA News Bangka Belitung",
+    "pub_date": "2026-01-21T15:00:00+07:00",
+    "desc": "Anggaran dana desa Bangka Tengah 2026 turun jadi Rp40 miliar&nbsp;&nbsp;ANTARA News Bangka Belitung",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "4427cee2f0da",
