@@ -1,5 +1,44 @@
 [
   {
+    "id": "45e6cf48f430",
+    "title": "Polisi Segera Gelar Perkara Dugaan Korupsi Dana BUMDes Juanga - Haliyora.id",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjVuTDgtX0Q0bmJCRDU5QVEzZ3habDJNbzlDNzhma2lxS0g2bEk2WGk3Qm41cGNWa1U3ZzZVOFVBTVZ0Z1RpMkNKMnhfc2NIVHhRd1dtNW53XzV3ajZzUk1RU2xfenFzWVdpaXFWWk4yam5OckdESkxtZkpuY1ExMklub0puWGxlcGRYQ0l1NlN3aFFHbU9fag",
+    "source": "Haliyora.id",
+    "pub_date": "2026-12-01T11:06:43+07:00",
+    "desc": "Polisi Segera Gelar Perkara Dugaan Korupsi Dana BUMDes Juanga&nbsp;&nbsp;Haliyora.id",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "1c536d27e8c3",
+    "title": "PLN Percepat Pemerataan Listrik di Wilayah 3T - Bisnis.com - Foto",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjNfNlk4V3EzX3poeGFoVUgza1B4MG84cHhBYVA4c0g2WHUyYWVRbVVkNlpKQ0lZRkstLWRDR3o2V1J6bUtMM3o4SktFMmNSV3dGSUtfdm91N2l0WGpvYnN0OFF5MGhMUFZGYzI4UXduUGNLR1o4VTgtenRaVjV5QklncmxIdTVncmV2X0tMQUUxemxYZXc",
+    "source": "Bisnis.com - Foto",
+    "pub_date": "2026-12-01T11:00:11+07:00",
+    "desc": "PLN Percepat Pemerataan Listrik di Wilayah 3T&nbsp;&nbsp;Bisnis.com - Foto",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "7647efbbf3fe",
+    "title": "Rp267 Juta Uang Desa Dipertanyakan! Bendahara BUMDes Dayeuhkolot Ungkap Dugaan Penggunaan Dana Tak Jelas - Jayantara News",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OYzM2Z0o1QzM2aGRuX05jR0xIWnpYRHowVWpReDFuUkt4NVJaT1dUcVZZN0NFYnNndUFLam9hc09XcmVONGVtZlpVNA",
+    "source": "Jayantara News",
+    "pub_date": "2026-12-01T10:39:36+07:00",
+    "desc": "Rp267 Juta Uang Desa Dipertanyakan! Bendahara BUMDes Dayeuhkolot Ungkap Dugaan Penggunaan Dana Tak Jelas&nbsp;&nbsp;Jayantara News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
     "id": "103e571304b1",
     "title": "Ringankan Beban Warga, Babinsa Padesa Kawal Penyaluran BLT Dana Desa - Gentra News",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2R6Mlc2a2t6SG5GZzRnUmVRejNSSE1NcWtRa1pTZDB5b2w4RlY5LURxbGdDWEk1a01mXzhiVmdHdVVVRlpKUmZZTm5HbTN4NEdQbkljcFhyVklrakp3aHFvNkVkaThCZzdCWklFNEVZZ080QkNDeDFsYzF1eFdaNE94VlF4UjZRMFNWWG1uaEUzcFpwNGl3aWlmTWpLYkhjeUE",
@@ -127,6 +166,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "db6f3f3bd2f8",
+    "title": "MENTERI DESA DAN PEMBANGUNAN DAERAH TERTINGGAL YANDRI SUSANTO - ANTARA News Jambi",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEJRejdDNjFuWGtxdW1wSzUyOERnamZjNW5uNWo3VWQyd1h1UjA2R3JwRUhIRWwtQllkcUdic3E0aHBHUFdMRTBCenBkNGlHcFhlcWkwcFg1b0FLSTB0UTBkczBYSFJfSEFuNXBodktUOUNfUmU0S0duN2k5RVZIT1ZyZ1R4UV9CaUdUWnVxN25XRDJfbFpQZmtmQVU",
+    "source": "ANTARA News Jambi",
+    "pub_date": "2026-12-01T04:13:01+07:00",
+    "desc": "MENTERI DESA DAN PEMBANGUNAN DAERAH TERTINGGAL YANDRI SUSANTO&nbsp;&nbsp;ANTARA News Jambi",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -98592,6 +98644,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "16a444214af3",
+    "title": "Wamendagri: Transparansi dana desa dan kurangi ketergantungan pusat - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWRXcFhaY0dhVmVTc2VwX2lraDJOZG1kdGU1YklwTk1PVGh0MkZqSkdrWkpDZWROblIzcWxodG9vYm9DRzdDQ2lqdlFWVm51alVaZlNLLVhjeXFpUTBCMk1fU2h2SUVadjF5SXBGNWhHd2d4SkFYX1NPR3NXUl8tc0JLcXdnMXRqTmlWekltcUR4QjluMjNrUzNMdmowZ1Jsa0NYSDE5a0VrSEdOcnfSAbMBQVVfeXFMTVVMZWF2ZExta1BTV01Yc1JiVEktY1M2UTdKbC1Ydm5yQUV5RnYtWkhKeHRFb0ZtazY0LWNDcTZQVXhvSExDM05vcDNBZlJuN3YwZjBQM1ZybUM0TkI5MFFoenMwQzBEaHlzYUhlNHBjYnROSnJ4TERNUm5sNzUwNzBNUFQybFJpYUZ0WlliZV9sd19zM21JdWtfSVAwUWs0THhJMmtvVDNjOGtFbFBnZnZ3bVk",
+    "source": "ANTARA News",
+    "pub_date": "2026-02-13T15:00:00+07:00",
+    "desc": "Wamendagri: Transparansi dana desa dan kurangi ketergantungan pusat&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4ebf38b33051",
     "title": "Kemendes PDT Jajaki Proyek Listrik Desa dengan 15 CEO Energi Inggris - InfoPublik",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmE4aUxnUXNFNUp2MXVfQ3F3OTlhWC1GeTBfdkJUVlhBbTQ4SmVVSWVxZVo1R3ZSSEZjN3BDZW16dkhia0dHX3NyVVBMQy1wdUlYNEhNZlNYMGswTU9sRnlseFFJRXVzNnEza19WRWdZeV9ZLUZKNjB0RUVjMUdtbjZBVDlJRjdMdFZ4VUZBLVd5WE95NVh3R0ZZalFpamFla0dSRUFwUDctUDVMeUxuUHRBUXB2c0VlMkQtNjhVVmNnSGIteEdYSnFR",
@@ -111384,6 +111449,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "7325cd2d7f21",
+    "title": "BPKP Papua Barat ajak Pemda kawal pengelolaan Dana Desa - ANTARA News Papua Tengah",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpqRWhqUWdpR1AwSFJMVjlBM1liZFZFNFM1TDIzRUN6TFAtR2F1aXkweC1EejRnOW1rRnJwZFVIYU9IVEVWMWJBMEM3Y2dfUWkweGVXREhuTl9OeE9aOHRLb3h6YlI3bGdoVTlMQnZHNU82WF90eHJKVmhkSHpLaGItcmh3WlVBbEE2U29VX19ldkxUWDBNSmdDVVpTWGlaa2pfM0d30gGrAUFVX3lxTE81RFhxWG1naFVGeFZWOFhSalE1QVB2eS1qOTFFMUN3QlRYQTV3cWxIaTVXUUNIVUhiU0FxQVQ2TThiRFFUODNjNERXVUg2MDZZY0xkT0FVZ1JwNTd1YWs2cG16dnZQNHBLckwzUjk2a0xqMm9QVlpLQjkteHNFVk1kb2ZqellpSmlfTnRXYUdNYWVCMnlKWVd5ekx1cS0yb2VlUU10YUlCYmJrZw",
+    "source": "ANTARA News Papua Tengah",
+    "pub_date": "2024-08-31T14:00:00+07:00",
+    "desc": "BPKP Papua Barat ajak Pemda kawal pengelolaan Dana Desa&nbsp;&nbsp;ANTARA News Papua Tengah",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4d8602667ead",
     "title": "Kemenag Latih Ribuan Guru dan Kepala Madrasah Wilayah 3T di 11 Provinsi - Kementerian Agama",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVNFMXNDZEY3c3FBdGd6Sy1PMGJEZEIwMGp5Vnl1TW02S3Y3QmIzZGFOUk9HWFZZelhCQlZINk1xNkltbE8tOXcyRV9CaWFkaGdmemdydmtETFNnVjZlVjU3MmNtSzhySjVHYVZWZ2xvTnRWTHd5ZzIzblR3Rm9EM1hEV0pPdEh0VmNkUFc4Z0FMQU1DZzBNTmZ5c2gyYUJKWHFUYTA2elYwZGlF",
@@ -116478,6 +116556,19 @@
     "sentiment": "negatif",
     "sentiment_score": -14,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "5b2e35c694f6",
+    "title": "Dana desa 2023 di Papua Barat sudah tersalur Rp110,10 miliar - ANTARA News Papua Tengah",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0dUWHhIams1c1NBWVUxamZHN19CaFBxUVZZcUwwZy1hR2NKR2ZCaXgzMmRMc3Y2d2pMcjN5bnhPMTF2bG5LcmZ5VTV6VFd4a3p1QkZzSEVnS0J1bnc1VmVHZTNNUm4tWkc1UmdPd2RjWmVrRUhlRXZUX2VTMy1WZkNQcFFBSVZKaFh0eWpwb1NBZWMxeTRZakp1Y19hQlNQLTl5ckkxeFJRcTjSAbABQVVfeXFMTWRuWkJxWjdxelNtdEZyTkxTU3FGS01HQ01WcV9HN05HcG12OVNHNjJuc1p2d29Pc1RpdGhzaV9lTk93cEt5bjU3bldreWVwRE5GUFRhSFVTM05LdDZKWWhJWkdVSVFtRG83OTZsSFZsY1lMV2E0MVpsbFVzZkVldDNtVnBBU3g4dnFPS2VTVFhtdXItVG82NDgtSkgzTnQ3djJOQmIyWDB6MWtycnIzSWc",
+    "source": "ANTARA News Papua Tengah",
+    "pub_date": "2023-04-13T14:00:00+07:00",
+    "desc": "Dana desa 2023 di Papua Barat sudah tersalur Rp110,10 miliar&nbsp;&nbsp;ANTARA News Papua Tengah",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "316ecbbcbaf6",
@@ -127579,6 +127670,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8e047c36d18a",
+    "title": "Pegawai di Kemendesa, Kemenaker, dan Kementerian Pariwisata Dapat Tukin Rp 1,5-Rp 19,6 Juta - Sekretariat Kabinet Republik Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFBZOTVCU0Q1SzRJczhTVEdYTkQ2SWR4Uk00V016bDd4X0NiYXhFbTE5LTVub3FGQVdONDZXclpQVnY5OVR2ak8tNE9UZ2tMSVktNkJqTklIQW8ybkpWSV8za0FBdzdDdmtaVzU3S3pxQndaTzAyamJHOFM5NzMtYjFvZ2pabjVxZ29DWUFzMG9MaThUT3IyVDJZeWdYOE81cU1kWmpRVzBGM2p2S1E",
+    "source": "Sekretariat Kabinet Republik Indonesia",
+    "pub_date": "2016-01-08T15:00:00+07:00",
+    "desc": "Pegawai di Kemendesa, Kemenaker, dan Kementerian Pariwisata Dapat Tukin Rp 1,5-Rp 19,6 Juta&nbsp;&nbsp;Sekretariat Kabinet Republik Indonesia",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
