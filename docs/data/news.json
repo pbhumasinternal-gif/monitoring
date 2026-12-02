@@ -1,5 +1,31 @@
 [
   {
+    "id": "aa70fdb7d0c1",
+    "title": "Disdikbud Kaltim Genjot Pemerataan Guru hingga Wilayah 3T - Portal Berau",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbElxOTRhUm1vZHhJMC1rdHhpTGtXOGw2WkZmeHdJWjhjbjhKNnp2M2MyTDBjNGNuMUp6ZVc0b09IQ2N0TnpwTG5fcTZKcG1RbTdYcEFUaHBSeDBkM283eHZjNkttYW1zMmxzdnMyMDZBZktudmtXNmdpVzBxRFpndEdNWW5aSXIwamt3NzA3Vjg4a2c4bUpUeS1mWmM",
+    "source": "Portal Berau",
+    "pub_date": "2026-12-02T09:48:58+07:00",
+    "desc": "Disdikbud Kaltim Genjot Pemerataan Guru hingga Wilayah 3T&nbsp;&nbsp;Portal Berau",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "86bb16abe384",
+    "title": "Jemput Bola ke Pusat, Wali Kota Lhokseumawe Dr. Sayuti Abubakar Gandeng Kemendes PDT Perkuat Ekonomi Hijau Lewat Program SEHATI - Akurat Sumut",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSl9vclBFLXdpeGh1Vm85YWw1TE5QYmtBNjhjNlZqVXppZW5HVXJ4MHl3UlpPX09YYkRjaUVyRGs4bl82Vjdfem9zNVVqaVlucmxQMHhPaWhnUVNIQkpNNGxXVmo1ZmFvcWwtR2hsWWVjRVVOaFgwR3czQVpRZFpzc1MxWE5rMU40RXFWQlB2dDEzRzF5Ni1wTVNqWFdGcnpTZUFpWTgwMjJzQVdHUW42UnhVT2V6cTJDbE5IVVpfVGRON05YR0tualp4cHFDUk9lWGlRakcxTWdpdW9kUXpzUTVIamlqUGVUZnFCaUxVY2VIS0d2ZzdyNzd3",
+    "source": "Akurat Sumut",
+    "pub_date": "2026-12-02T09:28:42+07:00",
+    "desc": "Jemput Bola ke Pusat, Wali Kota Lhokseumawe Dr. Sayuti Abubakar Gandeng Kemendes PDT Perkuat Ekonomi Hijau Lewat Program SEHATI&nbsp;&nbsp;Akurat Sumut",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
     "id": "25a61e8e512f",
     "title": "Kementerian UMKM memperluas akses kewirausahaan di wilayah 3T",
     "link": "https://www.antaranews.com/berita/5892443/kementerian-umkm-memperluas-akses-kewirausahaan-di-wilayah-3t",
@@ -110890,6 +110916,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "1e423af9deba",
+    "title": "Kemendes targetkan semua desa bertransformasi menjadi desa digital - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSGxpWHUtQXNRdFllUUVEd0s3ejY2bmRIMlZFTjhnZmhEYmxTb1hpeW5TTjFmVEhLMTVtNm83TTBsQVk2dWFSOW9oVUhoNXNOS0tzZmo3dkU0UW9kc1habTh1VC1qRjZMRkNQTTNxUThqQlRIZXlJT1dCcDFxTGhmNmFwUFNFWUprMklRbU00V2wzM2NmMTFvM3hiMmRRSW10MnI2N2twdkU2bmVVazRR",
+    "source": "ANTARA News",
+    "pub_date": "2024-11-30T15:00:00+07:00",
+    "desc": "Kemendes targetkan semua desa bertransformasi menjadi desa digital&nbsp;&nbsp;ANTARA News",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "59df632c31d3",
     "title": "BPI Kemendes komitmen lebih \"agile\" susun perencanaan pembangunan desa - ANTARA News Sultra",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS1VjYmpGeVI3T0lpWE10S0hPTjZsRFltcm9wd1NSd3E2RklfMno1QldTNG9oYmhaRXFnLWUtQlJPLVZSME5WRDVaeFZTWDdXdXQ2cDJoUnJ1YTVqekpxbXhvSFZKcU9kNGtkTS14N1VUWGR5Qk5kWUlxTFJwSUlFTDVQLWpEcmJOLUpKdEJFLS1vTTJ5SkpHRzMyOEJqNjQwNUs3NlIyd19temNad09jeGJB",
@@ -117851,6 +117890,19 @@
     "source": "PerpusNas",
     "pub_date": "2023-03-22T15:32:04+07:00",
     "desc": "Sekjen Kemendesa: Dana Desa untuk Pembangunan Perpustakaan & Buku Bacaan&nbsp;&nbsp;PerpusNas",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "86592d171df5",
+    "title": "Kemendes PDTT Bicara Pentingnya Kekayaan Data Desa untuk Pembangunan - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVBRUXJ5UU9lcWpPdDVPS1lmRjhhdTY4X2xsZUVrZXJzNGoxcjg1U1B6bFp0X0VfWUlrR05LSVFxSzZTWTB3c0VTdFVWLXJzdThNM25JX0tTWnpubzNoX1BIUmJTb2dGTUlnQ0JXOXlmVk1DYmphalZaeEJCclZOa190OG1WTWwtTEhzSkNGTFFwb29adzlsWnNUYnFmRnpOMWRCc1NNa2gxS1pS0gGyAUFVX3lxTE12M3dGRkw0WmxqdkE0LXM2R3hzVTlPa1FCSEZLUTNoZ3REYWNUVVhLM2phSTNfQWJWX3R4SUxnZ0wtZVFxbFd2cFpLcjR2V29lekE3bEh1OGprNWlWTlJVS1BUd2YyZDVKWW9hdWhUazVUYlpXZHpQNzllZ2NqX2g5YUNCQU9pa1lYcmpuQVR1U1VfY1hwdWxYejBPLVNtZDNJd3dKUkFrNWV0NkJfZVBqbXc",
+    "source": "detikNews",
+    "pub_date": "2023-03-22T14:00:00+07:00",
+    "desc": "Kemendes PDTT Bicara Pentingnya Kekayaan Data Desa untuk Pembangunan&nbsp;&nbsp;detikNews",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
