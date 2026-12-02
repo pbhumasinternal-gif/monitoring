@@ -1,5 +1,31 @@
 [
   {
+    "id": "b95859d6d16f",
+    "title": "Festival BUMDes 2026, Klaten Dorong Pengembangan Usaha D - Lingkar TV",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakRHRjEwRDE4OHhlWkxDV2FKdEoxc3E3WnpPMl9NMHBkMnprczlhZHBqSkpHMFRRaVBxZ0NJSkI5enJPRFp1dUtoVmhkbXZDTW9rU0lqV1NlakhUME9hS1dXek5xTVVrcUQ3aVRRbnRsem1uYmp5OXlsOF84UFFuWg",
+    "source": "Lingkar TV",
+    "pub_date": "2026-12-02T12:14:15+07:00",
+    "desc": "Festival BUMDes 2026, Klaten Dorong Pengembangan Usaha D&nbsp;&nbsp;Lingkar TV",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d4c16dc27735",
+    "title": "Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis untuk Gaji - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1adzZRYTkxam1rZ1lKd3l0ZEMtOU1mNjlESGYydm5hSXJmb0FXOWg1WmhiY0p5QW9xR0c4S3RCQXZ0clN2RVY2NjVYcEc0MDBiMm0zYVIwQ3BaQzZfWXBpYWJqTHlucG9jc0tXVmR3SnNQVkpxdndsS28xSmNBVXYtc1lfWUg3UXVCMzNmc2pBa18tUjkwcUs1TzRrcnRfYjkwdHFyT2pxMDVWQWNYSWJyYW5TNFE4eTFnQg",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-02T12:05:00+07:00",
+    "desc": "Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis untuk Gaji&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "117e6d6f6d9c",
     "title": "Dana Desa Tinggal Rp300 Juta, Kades Karangtengah Curhat ke Bupati Batang - Pemerintah Kabupaten Batang",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZm1WLWh3TlJ1c3hHaEFtTGI0QlRvOFRzNXBMdm9PSzEzckFYbC1hV2ttenY2S1BrWk1fZ0F1dHJ4dkp1U2FCU2tiM3RlcWdsVXpFX1l4ZW01N2gtdFh4d09NNThvbnNTcmV4YWFWS0NVOHFvbWdiYkE1OEdwS3ZiUHZ1RTE0Sy1xOWVtZzhtM3BhY2dhWGJXMjZMcFJpd3hDTDJ6R2dRazBaZGtXOXFfSEs0andJUQ",
@@ -349,6 +375,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5fe0d735ddfb",
+    "title": "Tekan Pengangguran, BUMDes Tonjong Berhasil Salurkan 24 Pemuda Bekerja di PT Wilmar",
+    "link": "https://www.radarbanten.co.id/2026/12/02/tekan-pengangguran-bumdes-tonjong-berhasil-salurkan-24-pemuda-bekerja-di-pt-wilmar",
+    "source": "Radar Banten",
+    "pub_date": "2026-12-01T20:49:00+07:00",
+    "desc": "SERANG, RADARBANTEN.CO.ID – Badan Usaha Milik Desa (BUMDes) Bina Karya Desa Tonjong, Kecamatan Kramatwatu, Kabupaten Serang, mengembangkan usaha penyediaan tenaga ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
   },
   {
     "id": "09e93acccc9f",
