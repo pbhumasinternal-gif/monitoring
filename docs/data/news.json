@@ -1,5 +1,18 @@
 [
   {
+    "id": "1f665d51ba11",
+    "title": "Kampung Mawokauw Jaya Kembangkan Usaha DAMIU, BUMDes Buka Peluang Penghasilan bagi Warga - Koran Papua",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0REZG9BUUFza3Fjb1I3WDNDTUFpODRHcllIYkhibEhGU3NoUGdkSThRVDlFa3NPbHdRd0dsLUdvbXA3MHVpY2VTekppU1ktdjhrbWpsTER3VjBJQ0V0TGYtVXZTVXlreWtGWmptbG14V0twNVhtLVBRMWVDQ2hhVHpJMGhld3NDN28ySlBpRDB5bkVwRDk3X05QVVF5M2t6anBFNExBMTMtSWJpb0d4Qm5xZnRnSEtUazF1b2RB",
+    "source": "Koran Papua",
+    "pub_date": "2026-12-02T12:51:53+07:00",
+    "desc": "Kampung Mawokauw Jaya Kembangkan Usaha DAMIU, BUMDes Buka Peluang Penghasilan bagi Warga&nbsp;&nbsp;Koran Papua",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b95859d6d16f",
     "title": "Festival BUMDes 2026, Klaten Dorong Pengembangan Usaha D - Lingkar TV",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakRHRjEwRDE4OHhlWkxDV2FKdEoxc3E3WnpPMl9NMHBkMnprczlhZHBqSkpHMFRRaVBxZ0NJSkI5enJPRFp1dUtoVmhkbXZDTW9rU0lqV1NlakhUME9hS1dXek5xTVVrcUQ3aVRRbnRsem1uYmp5OXlsOF84UFFuWg",
@@ -281,6 +294,19 @@
     "desc": "Foto : INFOGRAFIK: Hoaks Adanya Dana Desa Tahap 3, Waspada Penipuan&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "771bbe7eb35b",
+    "title": "Festival BUMDes 2026, Klaten Dorong Pengembangan Usaha Desa dan Perluas Peluang Investasi",
+    "link": "https://lingkartv.com/festival-bumdes-2026-klaten-dorong-pengembangan-usah",
+    "source": "lingkartv",
+    "pub_date": "2026-12-01T23:00:00+07:00",
+    "desc": "KLATEN, LINGKAR TV – Pemerintah Kabupaten (Pemkab) Klaten menggelar Festival BUMDes 2026 di Graha Bung Karno, Rabu (2/12/2026). Kegiatan yang berlangsung ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
