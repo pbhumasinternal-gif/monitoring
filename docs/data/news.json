@@ -26,6 +26,19 @@
     "sentiment_tag": "Penguatan Ekonomi"
   },
   {
+    "id": "dfde410be4d1",
+    "title": "Dorong Kemandirian Kampung, DPMK Nabire Gelar Pembinaan BUMDes - Papuapos Nabire",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ185cEdQVURlSC1KV0pVWFJhb2dOV3ZSLTRhWXVUMFNyWjFyREhoTk8zQzNKYUE4WEtUdFNaNktiYUM4TDlnSjdxMkZDVEllMmZEY1pCVC0wR0ZIVjlVWWhNTGduejRwWW5teHJOaEZDTWRVRXE3QUpJbkpLcjBBY2llODVjbVhURDNkbXF0Rmd0OUdiTjYwRjMwWXVMZw",
+    "source": "Papuapos Nabire",
+    "pub_date": "2026-12-02T23:15:44+07:00",
+    "desc": "Dorong Kemandirian Kampung, DPMK Nabire Gelar Pembinaan BUMDes&nbsp;&nbsp;Papuapos Nabire",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "fe6563e3e139",
     "title": "Kejari Banggai Pastikan Kasus BUMDes Uso Tak Jalan di Tempat - Kilasbanggai.com",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSE9XSS1nc2Nja2lyUTAzRnc5eHJXS3BxSm4yODlDWGlEdFd6ZHRIazlySGVybkxQd2RvNW02bHZnM3ROcVE2WVNvUHNQT0wyb0tYR3lUa1MyWkJ2REJ1UVMyaW9lZjFEX1VjcXJGbTItTXU0V0NzS0tjQWNJS1RhZXdtQkJFQjc4R1NXWUQzMGhzZXFjTXZiWWFZMjZlblk",
@@ -112330,6 +112343,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5b690ee70306",
+    "title": "SATRIA untuk Internet Sehat di Wilayah 3T - Kementerian Komunikasi dan Digital",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUYwNUZhaldUSlhJNUlfZ3BBc3p6SkRrcWdoOUE5ajNTaDg4Y0VGSVF1TUFxRUNtTmFRQzFPNTB6NGZGQjBuYWVKN2JlOWx5OXcwSUk3b0lyd3B1bk5nSXJHTWFhaFhPRVFrNXlFSkJJWlpwaVV1N1hyUmRNTm5RVzBSRjhteVQ1RUJHaTMyTXNsTXc",
+    "source": "Kementerian Komunikasi dan Digital",
+    "pub_date": "2024-11-04T15:00:00+07:00",
+    "desc": "SATRIA untuk Internet Sehat di Wilayah 3T&nbsp;&nbsp;Kementerian Komunikasi dan Digital",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
