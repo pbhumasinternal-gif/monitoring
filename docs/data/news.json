@@ -121992,6 +121992,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "24a1d3165f0f",
+    "title": "Demo di Kawasan Monas, Apdesi Minta Perpres 104/2021 soal Dana Desa Direvisi - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkl3RXN5aVJhQ0U0TTgwcEVoNk9zRDRqaGg5YVhuY1E4SDJsdjhYaVNGd0VTVnIxdjBZbjJlLVRuemc1RGF5Y3ZIZUV0amg2Rmhmel9Fb0wtUEYySUdtRW9pTHY1dzdEa2JfeDZQaXZUVlZ0N2xtM21sZnNSckpmdmswakFUZnJwaGNHU0xLbnhIdDcyVXRQdFBGOW1rY0l2azFPVERsSllqVXBVdEtxb1dXUHRmd9IBuwFBVV95cUxNbXFWbWJwU1JDQk9vc1ZCZmxjUjRPVFI2NW9FTk9lQndCOEpjaHY1bVdnNW1rSFNwSWhzSmlzQUstZlI1di1HWG93d1I3a2FJUGF6VmVxdWJDSXFhb3VnTlJGRGp6dGpDNERabnVheDNqcGpRb1dRM1JuV0xQVEc2dDlOdTh3WHB1Y29pd2Q4ODh0c1k0N1luUWNUOG1FQXV1bU1RR0tIa2FaUFpCaVlXRzZjNkY1VjVsZW93",
+    "source": "detikNews",
+    "pub_date": "2021-12-16T15:00:00+07:00",
+    "desc": "Demo di Kawasan Monas, Apdesi Minta Perpres 104/2021 soal Dana Desa Direvisi&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "773367485cb9",
     "title": "TalokGo, Aplikasi Karya BUMDes di Malang Ini Bantu Promosi Wisata-UMKM - detikNews",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalV3Y3JCMWZSZDJzYzc2eFJHSlB6bkc4bTdhN0dqUVRTTkJuNE9MMl9YTVJ4bmQzRjREc1hsUi1WZGRRT2hqdjlHdzYxcE04TVMyWUxzMmE2NVFUanB2SU5YemlGdjJoT2JTUlYyLTEwTFA4RjV3ZW4xeTI5TWtqRFJFeVQ3dDFST2J5S3BFNkZpUHVlQU5QemtVdXYtWVN0OUtCekFRVjg5QW5UVVHSAbMBQVVfeXFMTy15Z1VicUVSeE44OHlxdTROTkVYRVdDQ0hjMTA0a2JLYm0tQ2JpRDdyTF9Kelp5Q1ZodHFCcTZhLXhoaDhBS2tIRGp6MG94VDgyODN6c2JraGp0Tk40cEhXSWdZSk5IZ2ZwUnUtQThlT3JvZExFU0UwVUJpdUU4ZzVDMzRXM1dUZ3lWbHRFc1k1QWlvUEM0Y2NqZFFoTXcwRFJhejBLNHBRVE9vOHJVaTVKb1U",
@@ -130539,6 +130552,19 @@
     "source": "detikNews",
     "pub_date": "2012-10-03T14:00:00+07:00",
     "desc": "Kisah 2 Bidan Baru Lulus yang Dikirim ke Daerah Tertinggal&nbsp;&nbsp;detikNews",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "08efcca3bc24",
+    "title": "Sebagian Guru Enggan Bertugas di Daerah Tertinggal - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQnV2QWpIQmFMdy1yc1dqeHJFbFZKbWZzVDF4SlV2MWgtV2JscXQ2Mjl6SGpKRUczUk04QkZmTTA2b21lckRZakZwZmtQWmVibnVkMWFfdm9fQ0FyU3lwZmhqaDYwOUxYYk1xd3VJMi1SQjN4OFNlWmgwakUtNVdDaDdrUzhJbXJza1FuY2hCRUNDWWRTM2h5OUlyaWpKTTVwaW5mSVg3OElrVUJpUTF2TEZKRW91NEV2SVU3QXNPeTBZRTM3RG9wb3ktU0Y5M0Vw",
+    "source": "Kompas.com",
+    "pub_date": "2012-08-31T14:00:00+07:00",
+    "desc": "Sebagian Guru Enggan Bertugas di Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
