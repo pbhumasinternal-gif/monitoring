@@ -1,5 +1,31 @@
 [
   {
+    "id": "00bd8c3c5bb3",
+    "title": "Pendampingan Penyaluran BLT DD Tahap VI di Desa Tamban Makmur - Kanal Kalimantan",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmluTkxJLWlkWkJrb0huSnhEUFMwLTlTWXFJQVUwSmpZRVpkVDhsMzlhdVFxUkhoRVNMOXNpYkhRYS1fQzBDSkFmUnF1ZnhaYWw3SWlSNnlFcWptcjEtckE5VThvcjNyZWw3QzhkMmdMR3FEOFg1WVhYZkdGcDVTVEV5UkRMLWMyOHVHQ0ZiSVVwamZFY3RhN2FR",
+    "source": "Kanal Kalimantan",
+    "pub_date": "2026-12-02T07:48:11+07:00",
+    "desc": "Pendampingan Penyaluran BLT DD Tahap VI di Desa Tamban Makmur&nbsp;&nbsp;Kanal Kalimantan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f7500fbb29b5",
+    "title": "Ketua BPD Tunjung Teja Bungkam Saat Dikonfirmasi Dugaan Penyimpangan Dana Desa Rp336,5 Juta - antero.co",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzcxSVZ6cDN2Wjd1eVZyenJzZXM0RmxIdGRFNnN5RERpTVlxU2ZQSk9aSDBXZ2NkSTVaaDRBWnFMMU15eUdQSUQyOU9UQzQ5VmRtREt3TlJORGdueGpYMWJHbjBIcGFrb2xleURneTE3WmdSeFFHQ1V2WU55cFpELVRYRGtzamJvcXV3MXRma3d5SGdraHFLeERqbk1oNlVvUDNDQWtKdjFoN3Nj",
+    "source": "antero.co",
+    "pub_date": "2026-12-02T07:23:14+07:00",
+    "desc": "Ketua BPD Tunjung Teja Bungkam Saat Dikonfirmasi Dugaan Penyimpangan Dana Desa Rp336,5 Juta&nbsp;&nbsp;antero.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -11,
+    "sentiment_tag": "Sorotan Transparansi"
+  },
+  {
     "id": "7823447504d8",
     "title": "Misteri Pengembalian Rp335 Juta Dana Desa Jangur, JAKPRO Desak Penelusuran Transaksi - barometerindonesianews.com",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzJlbENQQTdQQWF6MTF3bkw0NTF3TjgxTXN0bkFGX3VzS080cHlJM01SS1kycDVfMjh2LXlybVlGekFfWmZ5cy1ZWUZOSlhKNV9RbHZKNktKV1dyZjIzRjNWMVk4Wng5QXRBeVFVRUl1ZHpJb1VMZTFYNW5UT3V0Y2hqM3B3aWdPbzh1TURLRkZpc0d0Vzg1NXVQTlowdXNiaWtFNF9BbHQ1THhKQVpBVTVxamJPSU13X1hr",
@@ -58,6 +84,19 @@
     "source": "Sukabumi Headline",
     "pub_date": "2026-12-02T02:09:36+07:00",
     "desc": "Sukabumi masuk Zona B Liga Desa 2027/2027 yang diinisiasi Kemendes PDT&nbsp;&nbsp;Sukabumi Headline",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "483da831621a",
+    "title": "Sukabumi masuk Zona B Liga Desa 2027/2027, kompetisi bibit muda diinisiasi Kemendes PDT - Sukabumi Headline",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVFVQXJ6d2V4cnZBUW9WZXRqbnhMT2ZHN2I0cW1HWGl2YVg2anF5WnNIcDNZZFVHblMyZVQwQnktbFJqZlVIUlNoSG5iR2hDdThFX1lWTFI3djE1NW84U2MwUE9MLUpjbkotczc0OGRXMnBoamtpbTdPN3c5VEQ4TFExRjV6TVVPNF9xc2s3RElJWXBuaTVaWUtoWGo3NzF3QmgtbVBpTXBKWUlxaFJycGgzLWVFQzQ",
+    "source": "Sukabumi Headline",
+    "pub_date": "2026-12-02T02:09:36+07:00",
+    "desc": "Sukabumi masuk Zona B Liga Desa 2027/2027, kompetisi bibit muda diinisiasi Kemendes PDT&nbsp;&nbsp;Sukabumi Headline",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
