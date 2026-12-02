@@ -1,5 +1,18 @@
 [
   {
+    "id": "1daf17bf1f3c",
+    "title": "Wisata Petik Melon BUMDes Ketitang Curi Perhatian di Festival BUMDes Klaten 2026 - Cyber88",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQejVkNFE4N1ZGQmI1alBoUUxqRk1XbENkaTd2T3cyUXBWVHA4X3VuTnVaYW1sbDEzcmxqSlhPVHRPUElGVUl1cm4xajJrQnFCYXZTc29seDBoaXV2ODcwcERrTG9PdFZ3QmdSVWJGWThpd2NDYXNSQ1d3V2ItQkpsSGxYNHNsZE9wWE9GdlRDMUFoRDhER3A1VUNkSm80emlVNkh0a25YWEpseWtBNjVENmo4LTN1SVhwWHgwQ0RMR2kzZw",
+    "source": "Cyber88",
+    "pub_date": "2026-12-02T19:26:00+07:00",
+    "desc": "Wisata Petik Melon BUMDes Ketitang Curi Perhatian di Festival BUMDes Klaten 2026&nbsp;&nbsp;Cyber88",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "60aa2e61ce26",
     "title": "Festival BUMDes Klaten 2026 Resmi Dibuka, 26 Desa Pameran - Nahdlatul Wathan Online",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KX0JnM1BabzdMWDcyUERfMzdoOGhIODVHY3hsd3dtR2o4SWtubU1XLTJ4VEVyMXFISE8zM1pVM09sWWkxenhUQnJaQXB5TTZtMkVIb0RXdkUwNVF6VkpWa21oRmNvNVdVSUE",
@@ -24,6 +37,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4fbe020eb83b",
+    "title": "Jaksa Tahan Mantan Pj Keuchik di Aceh Barat, Terkait Diduga Korupsi Dana Desa Rp 465,6 Juta - Serambinews.com",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEpJY3JVbW1samxDQll5NTh4SWZvd1BFT2dpMVY4cWwwTkhJV2VYRmwtakduSGNOQkpIaWxOM2hFSzlfNHNYcUtzaVJwVzFiQVBKUzh3LWdkYjdJTHUtOEpjVVJ1N0RCT0plRlhJZ05RTEF4dGo1eXM1ZkJoc1hMX2w3Z3BSQWdkZngzUTVQcWhNWWZCeDdPMlpxV3dtcTFLNWxnNDlyb3g4SkNyNnExRTJJMWZQaVlRY2ZwdzM3dU9MamxWNUhXTWZhSGN1NG8",
+    "source": "Serambinews.com",
+    "pub_date": "2026-12-02T18:00:43+07:00",
+    "desc": "Jaksa Tahan Mantan Pj Keuchik di Aceh Barat, Terkait Diduga Korupsi Dana Desa Rp 465,6 Juta&nbsp;&nbsp;Serambinews.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "4987df0ee483",
@@ -52,6 +78,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "0c4841ca5694",
+    "title": "Mahasiswa UIN Ar-Raniry Gelar Praktikum Makro di Aceh Timur, Fokus Perkuat BUMDes - Harian Aceh Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2pmTngybDVmREh6MTZuQ1RwUXo0UE14WHFOeWRYRjF3cTRXck43MmlBSk5NdHFSRnJPRUhBdEV5NHl1VjB6R3MxVEdobjJabVpUUzZ1SVJCajZBWnF3TGwzT281MDM1RmVuaVp1TmwxcndVRjdJQzhDSW1uWkR1U3RVdHE1WmtNRDRWWE9KalhPSEN6S01LR3JsRlNKM05nUUxaTlVDMmpPZlNTdGRpMHp2QVJ6YVZWSVJUTHN3",
+    "source": "Harian Aceh Indonesia",
+    "pub_date": "2026-12-02T17:50:24+07:00",
+    "desc": "Mahasiswa UIN Ar-Raniry Gelar Praktikum Makro di Aceh Timur, Fokus Perkuat BUMDes&nbsp;&nbsp;Harian Aceh Indonesia",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "bdace6b493a5",
     "title": "Festival BUMDes 2026 Resmi Dibuka, Dorong Kemandirian Ekonomi Desa Berbasis Potensi Lokal - lintassolorayanews.com",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFhYSXdoMkdycmFNR2dOOUNWOXo0NDZBTTZVc1lYdS1mcmR5WXdCZjJDbl9paDdReXR5VG80TDBhNFJya0xhTHI4bVJXTEF1b3BYM01BTExrZWV6TGNCMFRtRWdKby1YTkVUcjJxUWVhdDAtMmdIT0dVYVZLX0o0NUF3MXU2WjAwOUlFckZ2NzB1dERmTjBob090U2hsZ3lfQVZPeFhycWx3OXlyZ2pQcWd4b2VLbGFldlJYSUVwanBsT3F4dU1xRXBmS2Q2V1VBdDMxd3J3",
@@ -73,6 +112,19 @@
     "desc": "Dorong Perekonomian di Wilayah 3T, Kemendagri Tekankan Hal Ini&nbsp;&nbsp;CNBC Indonesia",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "419b7b6fea8c",
+    "title": "Festival BUMDes Klaten Hadirkan 26 Stan, Kisah Mata Air Jadi Destinasi Wisata Curi Perhatian - Radar Malioboro",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNFVvQkxzcGV5dkJ0YzQ5WThld0ZoX2pSamhLdG5hUm93TlJUUndtM1ZaZFhXME9LU0Q4UXNwc29jYnR5NzRUZllRblZrU28zU1lBSHc3dHBYc28xQUprZ01wZ1F4TVk0UllUNUlsdkVMb1B6QlM0ekpsY1NPOXc5Nm1sMGJkTTFkTkdoaUt1dlhfWS14Smtrb3g0QjJFRWhEQVUwS3VkdTBLYWJ2bEttMzhGa2xCUGhzZkdNN3BpU2J6QUdzaVNBR2dYZ29vbUh4aTBrT1hCb2sxTjdHNXhZUFMyNVDSAeoBQVVfeXFMTWZ5cGJENlVOX0prX3l4R0dlTW1SX01sbzdibDNnbnZjaURpeF96LWFUckZHTDZzeXk2S1RPY3M2aDd0bGJ5a1dKeUM0dzNLWUZ0dU96TGFFN3d4c0wxb3VfTWxuZXNnVHVBYW9qcjNJNUo0SDlIN2ZjSXItYzN2ZzJzYjB4SC0tb013dW43Y0wzaE84ZFFoOW1RcG5sQ3EzYzVmd1RaX0dFeFVMXzZPY09YTElyTXJiOV94MlA1Y3NhcHNzTmtZVXc3cDZBQ1dsVXM2R3FNNXMwSXpZVE5NZWZrM3VOODctdkJR",
+    "source": "Radar Malioboro",
+    "pub_date": "2026-12-02T17:04:10+07:00",
+    "desc": "Festival BUMDes Klaten Hadirkan 26 Stan, Kisah Mata Air Jadi Destinasi Wisata Curi Perhatian&nbsp;&nbsp;Radar Malioboro",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
