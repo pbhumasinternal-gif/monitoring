@@ -1,5 +1,31 @@
 [
   {
+    "id": "25a61e8e512f",
+    "title": "Kementerian UMKM memperluas akses kewirausahaan di wilayah 3T",
+    "link": "https://www.antaranews.com/berita/5892443/kementerian-umkm-memperluas-akses-kewirausahaan-di-wilayah-3t",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-02T08:27:50+07:00",
+    "desc": "Kementerian Usaha Mikro, Kecil, dan Menengah (UMKM) memperluas akses layanan kewirausahaan di wilayah kepulauan dan ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "1d16fceb4739",
+    "title": "Dana Desa dan Banprov Cibaliung Disorot, Pengawasan BPD Dipertanyakan - RADAR NUSANTARA NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVE2bkpITVpSUUZLLURIcWNudk9BWDdIbEJHYy1XbmNGQUFaenNFSGtFSWV5Q0FDYlRvNDZzM2pMdGgxMThUOVZFM0ZVR1o0Rko5cEIzMWRoanRNQ1d2VnI2U2VBVzdRdzlEU244RHNCel93LW16UUp4TklTWU9lVTZtd0FNOVU5aEE",
+    "source": "RADAR NUSANTARA NEWS",
+    "pub_date": "2026-12-02T08:24:00+07:00",
+    "desc": "Dana Desa dan Banprov Cibaliung Disorot, Pengawasan BPD Dipertanyakan&nbsp;&nbsp;RADAR NUSANTARA NEWS",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
     "id": "00bd8c3c5bb3",
     "title": "Pendampingan Penyaluran BLT DD Tahap VI di Desa Tamban Makmur - Kanal Kalimantan",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmluTkxJLWlkWkJrb0huSnhEUFMwLTlTWXFJQVUwSmpZRVpkVDhsMzlhdVFxUkhoRVNMOXNpYkhRYS1fQzBDSkFmUnF1ZnhaYWw3SWlSNnlFcWptcjEtckE5VThvcjNyZWw3QzhkMmdMR3FEOFg1WVhYZkdGcDVTVEV5UkRMLWMyOHVHQ0ZiSVVwamZFY3RhN2FR",
@@ -162,6 +188,19 @@
     "source": "Kompasiana.com",
     "pub_date": "2026-12-01T20:58:32+07:00",
     "desc": "Desa Sabiyan Berdaya: Himagri UTM Kembangkan BUMDes dan Bank Pakan&nbsp;&nbsp;Kompasiana.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4b07ec037143",
+    "title": "Dari Sawah ke Smartphone: Mesin Pemipil Jagung Berbasis IoT Bumdes Suco Halaman 1 - Kompasiana.com",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSDRwcjZkY3c0Z25uejdUT3FWQ0dRZElxQUlRcDdLRzBvVTlvWm5rTllLS2RIajFfeUxLSU9EWGxLT1RESTFOamJiX3J3S0tIZ2t1bnFMMFpLejVaSkkwSGZkRVk3RVl0cWxRbEphSnk1T09yTmhDZ0tRV1FIS1kzRUhyYmNRTVJ5akVadDdrcm5aMEpuVXBEczF1aU5xNU85SmhMel9vVlJ1U0gxQ1phZ0gybi1GNTBJdi1VZ2hVMkI0TkZsU3lsUU1fRVVxNkJHN0RLUEdiWTdEbDVIM2MzUXEwWmRWQmM",
+    "source": "Kompasiana.com",
+    "pub_date": "2026-12-01T20:57:03+07:00",
+    "desc": "Dari Sawah ke Smartphone: Mesin Pemipil Jagung Berbasis IoT Bumdes Suco Halaman 1&nbsp;&nbsp;Kompasiana.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
