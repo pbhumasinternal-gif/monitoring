@@ -1,5 +1,18 @@
 [
   {
+    "id": "f71066aa6f76",
+    "title": "Berita Terkini Harian Beasiswa Kemendes Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxcU91NFZRMmZsb0I3WEZKdTFKUkl5Q1BpYkJNSDBKYXlsbGRWZlBrU01fQTRxUzFPa1RBaEdxXzF6SG01X0xOaHRwdkdyOFRidFdLWlNuOA",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-04T01:23:51+07:00",
+    "desc": "Berita Terkini Harian Beasiswa Kemendes Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4035a0b704fa",
     "title": "Enam BUM Desa di Banyumas Terima Penghargaan - RRI.co.id",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmwtWVJuZ3Nkcl9jZjQ2ZGQxM3M3UVZrc2t5X2QtUVdaTDgxMTRIclJGc3RVckFNNjlDSjc1WE80dGpITlZBVUlIc05Kc3YzT1JYZkphVzQwM2FFSF9WLUNIZzFMYzVQd1dla3l1ZlQ5cmhqbkpwMko2U3ZnT25mQ0x5YW1MZDNlZzR0RTNvM29fZUxj",
@@ -1176,6 +1189,19 @@
     "source": "Lombok Post",
     "pub_date": "2026-12-03T08:30:07+07:00",
     "desc": "Terganjal Proposal dan Ragu Eksekusi, Tiga Desa di NTB Belum Cairkan Dana Desa Berdaya Tematik&nbsp;&nbsp;Lombok Post",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e194cfeaf483",
+    "title": "Kumpulan Berita sosialisasi pengelolaan dana desa - ANTARA News Bali",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRMUhOQlcxSi1ZVXB4OVV1bVctWjF1OGVvcVJDdGV0RG85NDVfMS1uOFNxbWNwRTA0NkVJcUlOMFI3UVJpNi1fWkU5VzBrZlVGTHl6ZzB6aWlQbGVQdFRjc092RFUtZExCM1hIZGNyMUZUMUU",
+    "source": "ANTARA News Bali",
+    "pub_date": "2026-12-03T08:01:47+07:00",
+    "desc": "Kumpulan Berita sosialisasi pengelolaan dana desa&nbsp;&nbsp;ANTARA News Bali",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
