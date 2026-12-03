@@ -1,5 +1,18 @@
 [
   {
+    "id": "4035a0b704fa",
+    "title": "Enam BUM Desa di Banyumas Terima Penghargaan - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmwtWVJuZ3Nkcl9jZjQ2ZGQxM3M3UVZrc2t5X2QtUVdaTDgxMTRIclJGc3RVckFNNjlDSjc1WE80dGpITlZBVUlIc05Kc3YzT1JYZkphVzQwM2FFSF9WLUNIZzFMYzVQd1dla3l1ZlQ5cmhqbkpwMko2U3ZnT25mQ0x5YW1MZDNlZzR0RTNvM29fZUxj",
+    "source": "RRI.co.id",
+    "pub_date": "2026-12-03T23:29:00+07:00",
+    "desc": "Enam BUM Desa di Banyumas Terima Penghargaan&nbsp;&nbsp;RRI.co.id",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
     "id": "2c6fa5991363",
     "title": "Apednas Makassar Gandeng Kejaksaan, Perkuat Pengawasan Dana Desa dan Tata Kelola Kelurahan - Mediasulsel.com",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1NjdVdUeEkwMG5xeTVfemhNaWVxS1lJN0tZQTJEclNHNzJQcGlMMzRpTHozZF9hMzhIbjAxWGFUZlJrQThBZUJTRXBEYnFyNl9SbVl3MUktVENYenJ2TVVFczJUVDV5bDNzY01FeEVoMEVrS19ENFFCYzhuaDdoMkl5SGQybjB3MWxtSnpuUEdvMFpxaS1tTjlNak9DbW5Odzh6ZGhnRDB2TUV2QU96ZEFiaGRRSkVRMXc",
@@ -437,6 +450,19 @@
     "desc": "MendesPDT Klaim KDKMP untuk Memudahkan Masyarakat Mendapatkan Barang Bersubsidi&nbsp;&nbsp;Satelit News",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "446e304cbcf2",
+    "title": "Kumpulan Berita Penyaluran Dana Desa Di Ntt - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TMXBqWkpjTUtQNkRueXVvX2RSdnVlUVpjbDVHYkNlc25uRUdsbGFRaGwxc1kyV19BYk9rYW1yMkxFc0VMMGdxbDhrWTRMTUEtdnFXOHp1SGdmZ1NYR3pISkszdVF2Q1N0M1AzUXpHZnhGUQ",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-03T18:23:36+07:00",
+    "desc": "Kumpulan Berita Penyaluran Dana Desa Di Ntt&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -973,6 +999,19 @@
     "sentiment": "positif",
     "sentiment_score": 4,
     "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
+    "id": "1e0c4480772d",
+    "title": "Kumpulan Berita Kepala Desa Capai Tujuan Penyaluran Dana Desa - ANTARA News Mataram",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHpfZzdoamNXUHVZWU14UUtXbGZNSmtrcWRTQUJCSFhoemNXcHBKYXItQjAyTEFnMmxJT2R4Q3FnT01ZZTN0UUJUVUJuYmdfLXh3UEFvUjczRGFod1RlbzJJM3lXVG8xUFJUd0ZBZzN4dlhLWDlnTGVNQW9ZN1lnX0l0QW4ybUk",
+    "source": "ANTARA News Mataram",
+    "pub_date": "2026-12-03T10:22:03+07:00",
+    "desc": "Kumpulan Berita Kepala Desa Capai Tujuan Penyaluran Dana Desa&nbsp;&nbsp;ANTARA News Mataram",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7517bc953f55",
