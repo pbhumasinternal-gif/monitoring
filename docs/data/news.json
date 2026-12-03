@@ -131183,6 +131183,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "afa03196ffce",
+    "title": "Konawe Gelar Bimtek Strategi Pengembangan Bumdes - ANTARA News Sultra",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2x0aHl4cEEyQUN2Y0VyS05wcURVV3czQjV6TVFEaFBVUXdVTS1DZzgyT2Q2MGxsSC1TUWVJTzFPODVIMXZxNTkwamxsV0dMSENWVV9SaFFRSDBoZFhhLXJWa3JTdXlqY0R0ZTF1eHF2S3JHMThGRUd6alF2WTlUdnBVVFBUdDFaS3M4M01hRjd5VlNqaXFV",
+    "source": "ANTARA News Sultra",
+    "pub_date": "2016-06-26T14:00:00+07:00",
+    "desc": "Konawe Gelar Bimtek Strategi Pengembangan Bumdes&nbsp;&nbsp;ANTARA News Sultra",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4b224a38adeb",
     "title": "Ayo, Pahami Prinsip-Prinsip Pendirian BUM Desa - Hukumonline",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY1lTbno1WHY4dFlxakw0VGZOZWNoalUyd0VVcHZqSHl1Vk8xaC0wU25ncGN2aEplTnRwdjVpX0pKcDlaLWlUUkhCU0N5TGtsaHZwc2lfRHRHczVtYWw2RVdYS0FpMkxkUm9Yb3Rtc0dSakFpRVZuX09VNEtDeXhrT2lKcTVHVUlvR244bGVuRnYxdXlic0tQOHlPSDcwelRKMFE",
@@ -132476,6 +132489,19 @@
     "source": "detikNews",
     "pub_date": "2006-05-18T14:00:00+07:00",
     "desc": "Masih Terdapat 2.164 Desa Tertinggal di Sumut&nbsp;&nbsp;detikNews",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "835d7e89d7b3",
+    "title": "Pemerintah Anggarkan Rp 20 Triliun Bangun Desa Tertinggal - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lyTklWczZFN2FGaURfeUJDSHdEdGVtSk5lNGt5Q3VWYnNTQmJIZ21Nclp6elpPVklYOGhvNmtESmRZbHJYVE1La0RaUDRVSGpKMTBhZ1dUeDI2SmI1b1h4Qm1DNzJPbldieTk0V0l3Y2d4MnEyOGZJQ0lQX29HVTJzZTRDMVo1WTFCb3U4OEF6ZHVCZ3dmUThRTmE",
+    "source": "detikNews",
+    "pub_date": "2006-04-27T14:00:00+07:00",
+    "desc": "Pemerintah Anggarkan Rp 20 Triliun Bangun Desa Tertinggal&nbsp;&nbsp;detikNews",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
