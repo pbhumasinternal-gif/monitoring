@@ -1,5 +1,18 @@
 [
   {
+    "id": "40351a779e35",
+    "title": "Kemarahan Warga Memuncak, Kantor Desa Tilope Dipalang akibat Polemik Dana Desa Rp1,2 Miliar. - halteng. tipikor.id",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0doM0djVHB0VnQ2TVB4YnNROTFoUlE0Y2tsdFROMWpZRTlvb3JTVms2Z0VmbzE4Z0NRdzk3N0pJVndiRzFKc2h2V0pGX29wMWZUZ3g4MWFSQlFrVTg3b2lvaGhrOVpyeEwxNTBodHd3THo0Y1NIc3UwWVdrZU5lekZPN0c5SEI5N2RrNGJpRURnUUt5cmlhaFNUUkhHdFhVT1dGSHRoUWtVcy1tZjVVZHFaMGpXMGNw",
+    "source": "halteng. tipikor.id",
+    "pub_date": "2026-12-03T09:07:21+07:00",
+    "desc": "Kemarahan Warga Memuncak, Kantor Desa Tilope Dipalang akibat Polemik Dana Desa Rp1,2 Miliar.&nbsp;&nbsp;halteng. tipikor.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
     "id": "c2002d9aa33e",
     "title": "Sebanyak 6 KPM Desa Langgar Jaya Menerima Bantuan Langsung Tunai Dana Desa Tahap Akhir - Berita terbit",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON012blE4TnhGVk1TNnh0anVzTG84dnV1VW5McFdFZmN6bXJ3ZllKWi1sZlliV0dzajdsSXlOQ2FoZG1GS29qemZ0YzNEbnFReEVIZmlVWWRRM1d0M3ZvYWU0SENnQmRFc1drdjNNTTRzRU5sU3dvUi1MLWNRSlVfcjBkbmNERUJYTktmcE41ZkE2NGF5aDIwa005ZkJYOEFseG9GcUxNdTVtZTJhdXFoS1Q0WEVlZw",
@@ -19495,6 +19508,19 @@
     "desc": "Pendampingan Aplikasi PPAK BUM Desa melalui Booklet di Desa Jembrak&nbsp;&nbsp;Kompasiana.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e5cb2597db53",
+    "title": "BGN Aktivasi 480 SPPG di Wilayah 3T dan Daerah Stunting Tinggi - InfoPublik.id - InfoPublik.id",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEJkbzMzNGpVUjc1SS1RWTBmSFFnNlJhSXhUY0l3QmxWR1lfVVdhd2d0NnkydEYwS2tTSDVCcmpMYktZWEdITk5OUGhabUJSU3hMRlR4MnhFOWVFdzJmaDNVNW91bmhUWnVKNm1RU1Bya29ORG9maXBJekY5TldlT21ZanFlM0w1ZkxrZ1lvRVluWnJUbGYxZ0lmREtISXlwY3c5bk1qcDA4S2gxMVZlb3V1cmwzRF8tZ1lvOWw1R0NkZw",
+    "source": "InfoPublik.id",
+    "pub_date": "2026-11-14T21:47:38+07:00",
+    "desc": "BGN Aktivasi 480 SPPG di Wilayah 3T dan Daerah Stunting Tinggi - InfoPublik.id&nbsp;&nbsp;InfoPublik.id",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -129020,6 +129046,19 @@
     "desc": "Pemerintah Kucurkan Dana Desa Sejak 2015, Apa Saja Hasilnya?&nbsp;&nbsp;detikFinance",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ea22c0b832c9",
+    "title": "BNI Fasilitasi BUMDes di Pulau Sebatik - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGR6czEzTy0zbHJNdFVFb1JkU1NjS2tpWm5NcE5neXpvX2syejZzSTdNb1RwSnVWanZ0SUVEWmxZWkFHSWpqWk0xejh3UUh6YmczWi1IZjdGUEFZQ2ZvLXNRcmczeHJ3Q3N2bm5jVW1FLUUySDN4SDVfT0JrSmNpMXRkNWRwOWNMVHdrWU5vMzQ0SXc",
+    "source": "Kompas.com",
+    "pub_date": "2017-08-18T14:00:00+07:00",
+    "desc": "BNI Fasilitasi BUMDes di Pulau Sebatik&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
