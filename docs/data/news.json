@@ -1,5 +1,44 @@
 [
   {
+    "id": "548bbd9a9b90",
+    "title": "KDKMP Banyumas salurkan barang bersubsidi",
+    "link": "https://www.antaranews.com/foto/5897347/kdkmp-banyumas-salurkan-barang-bersubsidi",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-03T21:49:27+07:00",
+    "desc": "Petugas Pertamina melayani pembelian Elpiji 3 kg di Koperasi Desa/Kelurahan Merah Putih (KDKMP) Kedunggede, Banyumas, ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a1c3402b6d45",
+    "title": "Kepala BNPPDT Targetkan 100 Ribu Hektare Lahan Pertanian Dapat Pengairan",
+    "link": "https://news.detik.com/berita/d-8782283/kepala-bnppdt-targetkan-100-ribu-hektare-lahan-pertanian-dapat-pengairan",
+    "source": "detikcom",
+    "pub_date": "2026-12-03T21:46:58+07:00",
+    "desc": "Jenderal TNI Maruli Simanjuntak dan Menteri PPN Rachmat Pambudy bahas penguatan kelembagaan BNPPDT untuk percepat pembangunan di daerah perbatasan.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4c5662ca9cbf",
+    "title": "Tri Tito Harap Kepemimpinan Baru DWP BNPPDT Bawa Kemajuan-Berprestasi",
+    "link": "https://news.detik.com/berita/d-8782277/tri-tito-harap-kepemimpinan-baru-dwp-bnppdt-bawa-kemajuan-berprestasi",
+    "source": "detikcom",
+    "pub_date": "2026-12-03T21:40:31+07:00",
+    "desc": "Penasihat DWP Kemendagri, Tri Tito, berharap DWP BNPPDT di bawah Uli Simanjuntak semakin maju dan kompak. Ia juga berpamitan setelah masa jabatannya berakhir.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "9e02674eecea",
     "title": "PLN perluas layanan transaksi listrik melalui KDKMP di Makassar-Maros",
     "link": "https://www.antaranews.com/berita/5897267/pln-perluas-layanan-transaksi-listrik-melalui-kdkmp-di-makassar-maros",
@@ -387,6 +426,19 @@
     "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a9b6230cb921",
+    "title": "Dorong Hanpangan dan Ekonomi Desa, Babinsa Koramil 412-03/Bukit Kemuning Kawal Sinergi Program MBG dan BUMDes Dwikora - Jejaring 09.com",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhySjFhWFVHNEg3NnRJbTJtX1dDck5PNXUwSVZHcGh3SkE3eGgxRzFQQ1V6UWVWQm5VaDFWMmJHdkhyR1JzakMzR3pnblBTTFoxRWR2WEZZY3BFSmVWY1NlcmRCQmItRlE4d1lEbGNRa0ZBVDg3dWZob1pKcWxFR3ltTVljUVI1N1ZjMnJOODlXc1d6NEtpZ1gyVEp2Q09sWmlTODNsZGtobHVvN1VFSTZOY010cFhvM05WWU9CbjRDZ0JZczRNaEl6ZFFDMTkyTjhyLXcxdEthaUcxNlg5RXpteW95UQ",
+    "source": "Jejaring 09.com",
+    "pub_date": "2026-12-03T15:37:22+07:00",
+    "desc": "Dorong Hanpangan dan Ekonomi Desa, Babinsa Koramil 412-03/Bukit Kemuning Kawal Sinergi Program MBG dan BUMDes Dwikora&nbsp;&nbsp;Jejaring 09.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -121454,6 +121506,19 @@
     "desc": "BUMDes Tibubeneng Jadi Pilot Project Kredit Ultra Mikro dari Kemenkeu&nbsp;&nbsp;detikcom",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0ee54249a012",
+    "title": "Jurus PLN Pastikan Listrik Dapat Diakses hingga Wilayah 3T - detikFinance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjFQaDJuN3pSQUdkZjBXQi00anV3dTNtNU91dUxmWVhIODRrOE56NUVLQ3NiT2dEaFJDdzRKNzgwZHJ2OUg0VHdRODRjWnQ0WjV4UkgyZTAxUnBoOEF1ZmdTZDkzUkFBRjlTajlOWEV6QzFtMVpMMnhVTGZPYWlnZnRCS1lFYjF1VFZnQWhqNWZkVUJOX3dXTUQwQW80UzFoaXFN0gGoAUFVX3lxTE0zbFpGelJVYkUzNFRUc19aMlRSdHNkRm5jeDMySEZ5NW40YzhEVDRZOUIxQml6LU94ZVhZcnhjOExLazBkMkVOdzNuTlpSal92U0NKRS12UFliZFBScmtfWmF2MG00ekdnTXFLVGhkdDRqTVBJUDVhbzBIVVU5c2swQnVGcDNKdlVUeWpqdDJhSnBMamc1TW1WWFFud05ZSUpDdWdUM0s3Vw",
+    "source": "detikFinance",
+    "pub_date": "2022-09-04T14:00:00+07:00",
+    "desc": "Jurus PLN Pastikan Listrik Dapat Diakses hingga Wilayah 3T&nbsp;&nbsp;detikFinance",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
