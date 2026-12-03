@@ -1,5 +1,18 @@
 [
   {
+    "id": "142863281fcb",
+    "title": "Direktur BUMDes Masawah Desak Evaluasi Etika dan Profesionalisme Pejabat Disparbud Pangandaran - Kabar Priangan",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQzZ3YVZoS29sQ2xtellhR1JxOU4wR3JzMlhQNWRHVzNqWXFiRmc2RWZVUTQwZWVLME5ydUZnNFJrT1k3VW9GY2Z3WFU0MDhTSXJIRXIycHFjQkplRmRZdVV4VmRZeWlrX3QwZV9sQmd5WmtPWm42MmM4ZlktWE5Wc21wS21pQS0wRHY3eExPZWU3bERtdXZlWnBiYkp3cGUxZ3N0WmVIbFpTdEdramE1Sk1fVlBsaVlqNUtlUmpWWlhMbmpzUHRrV0NWM0Joc0pqSGcxT0ZJdmRKSlVyQzF4dmdmNS1OWXlWR25NTHlkQVd5UGNNNWljRg",
+    "source": "Kabar Priangan",
+    "pub_date": "2026-12-03T15:30:00+07:00",
+    "desc": "Direktur BUMDes Masawah Desak Evaluasi Etika dan Profesionalisme Pejabat Disparbud Pangandaran&nbsp;&nbsp;Kabar Priangan",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "fd78222ac6f1",
     "title": "LPG 3 Kg Sudah Disalurkan ke 5.611 Kopdes Merah Putih",
     "link": "https://finance.detik.com/energi/d-8781597/lpg-3-kg-sudah-disalurkan-ke-5-611-kopdes-merah-putih",
@@ -21,6 +34,32 @@
     "desc": "KECAMATAN BULELENG LAKSANAKAN MONITORING DAN EVALUASI BUMDes ARTHA MURTI DESA ANTURAN&nbsp;&nbsp;Beranda Kecamatan Buleleng",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9bc5a13175a0",
+    "title": "Tersangka Korupsi Dana Desa Meninggal Saat Ditahan di Lapas Muaradua, Sempat Dirawat di RS - Tribunsumsel.com",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV3lkN1ZrQ0dfYUVlenpNaTFVMnBmRXFob0xHYURmN1Zfd0xSaHQxNFFkN1hoYUJmNDFQcHJseUR1U1lwdS16OGVKbzl4Y3A4RTl2aklxZW5DZF9QSUpQV3FiaElpQ3F5ZlRDdk9DWEFDS0ZxaUFDR1R0LUJtRGlfcVFmOUVLOEtrcnVfdF96V3R0b3NfbFIxS1FiSVplMTl5MUI4cDh2cDNfa3VJamhkTk1QUjVRVmRMa0VPNEprVDFSZy1PUEdtbEl3MjZ4YU0",
+    "source": "Tribunsumsel.com",
+    "pub_date": "2026-12-03T14:28:15+07:00",
+    "desc": "Tersangka Korupsi Dana Desa Meninggal Saat Ditahan di Lapas Muaradua, Sempat Dirawat di RS&nbsp;&nbsp;Tribunsumsel.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -10,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "9b843fe3a88d",
+    "title": "Mendes PDT Cek KDKMP di Pandeglang, LPG 3 Kg Dijual Rp16 Ribu Per Kilogram - BantenNews.co.id",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDN4R1dmMndhRGd6N2F2bU9NTDdHUFRUclFmVWZqTlFrbFA3dXNFcmx0MlRBelJtTDBwUWZDcUFoSWY0R0Z0X1NBSWJiemp4Qkx1OFRpSGFqbjNoR0o5SXRiQUZNZzB2bVROMUhQMmkwMUotNldRdDBwR0lVWXc1M2hKVEU5VEdkaDcyVjFxek5kNm9MaGdwSGNWc0tCdTBqaHpaVGt3",
+    "source": "BantenNews.co.id",
+    "pub_date": "2026-12-03T14:19:01+07:00",
+    "desc": "Mendes PDT Cek KDKMP di Pandeglang, LPG 3 Kg Dijual Rp16 Ribu Per Kilogram&nbsp;&nbsp;BantenNews.co.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
