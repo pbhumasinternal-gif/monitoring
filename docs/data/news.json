@@ -52,6 +52,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "ceac80332144",
+    "title": "Mendampingi Mendes, Wagub Banten Pastikan Koperasi Desa Permudah Akses Barang Subsidi - Portal Lebak",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlZyTDRoWTN3YVVjeldFSGNSWHVrOXh3NGpmS3ZHNlVnTGswZVlDcEQ4T282R1Z3bUxOelRLUC1nQTNGSkF5VS1PSllDQnR2Nm4wdkFDZi1tekU0N2hBbVBCUVo4UHpHTjNOTHREclNCeVhiZzFJdVZzamJBZTluZk5yUXhQSGtxeDlHaEI5bzVBdzVnUjRyblQ3TTl6bTZYQkk5a2MyQThQT0xqVWVOcXlScjBLZEFCMGZsWnNsckh6YTVKOFdvLUczM2FMZXVrMjVyZFhzamZ3cGdXNjJF",
+    "source": "Portal Lebak",
+    "pub_date": "2026-12-03T22:09:11+07:00",
+    "desc": "Mendampingi Mendes, Wagub Banten Pastikan Koperasi Desa Permudah Akses Barang Subsidi&nbsp;&nbsp;Portal Lebak",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4be7e61a8740",
     "title": "Seskemenkop Tinjau Akselerasi Operasionalisasi KDKMP di Banyumas",
     "link": "https://news.detik.com/berita/d-8782310/seskemenkop-tinjau-akselerasi-operasionalisasi-kdkmp-di-banyumas",
@@ -253,6 +266,19 @@
     "source": "Kabar6.com",
     "pub_date": "2026-12-03T20:31:34+07:00",
     "desc": "Mendes Tinjau KDKMP di Pandeglang, Dorong Pemerataan Distribusi Barang Bersubsidi&nbsp;&nbsp;Kabar6.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0c131a6bc8ae",
+    "title": "Mulai Beroperasi, Mendes Tinjau Empat KDKMP di Pandeglang - Banten Raya",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY28xVkpKVThMS2cxNVFaeVBzN1dqalkzX1lFTk50a0tuOERFdTZ3ZVFEQUlYQ1lWMlpyQ0VMNnNIYnJWU3ZOUVBKdmdsSkNmWjdOSmthQzJkeDQyMzFabzdBVkxWTHRfOEZ4WGxpWjEtQkZ4blcxbDdpQndBRVFpYV9KSlFHYnRLSnI2WnZqWnJvNTRlZ1prdzlkdDdDVThD",
+    "source": "Banten Raya",
+    "pub_date": "2026-12-03T20:30:13+07:00",
+    "desc": "Mulai Beroperasi, Mendes Tinjau Empat KDKMP di Pandeglang&nbsp;&nbsp;Banten Raya",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
@@ -125216,6 +125242,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "c7c6f7d4ba61",
+    "title": "Ulah KKB di Intan Jaya: Ancam Bupati, Palak Dana Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmF5V1RJRUN1dGhjalVJalN0U2RiNzM5OUgtQnpnbVIxTjZwSGhNWjFNZlBjYk1GM3JiRUZsRjM5UjFDRFdibzVyRm9CdFJ1ZjItend4VURla2dUWFVoei1pYWotbHJXdE1ISndwRDRpTkNhbHNLX0JsR2NDVFIwZGViVGdXcnNrSGVSbjFFeEprZENpMnc",
+    "source": "detikNews",
+    "pub_date": "2021-02-11T15:00:00+07:00",
+    "desc": "Ulah KKB di Intan Jaya: Ancam Bupati, Palak Dana Desa&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "a4dc3c7310a7",
     "title": "Bumdes Balida bangun wisata jembatan bambu sepanjang 350 meter",
     "link": "https://kalsel.antaranews.com/berita/234020/bumdes-balida-bangun-wisata-jembatan-bambu-sepanjang-350-meter",
@@ -130409,6 +130448,19 @@
     "source": "detikNews",
     "pub_date": "2017-08-09T14:00:00+07:00",
     "desc": "Agar Kasus Dana Desa di Pamekasan Tak Terulang&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b49227601484",
+    "title": "KPK: Ada 459 Laporan soal Dana Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuRE5aMGlXMEpXNENkUmdZVmZPd0lsWHJOdzVfN3B0SS1QUmR6ZEZDVXM1NnVsZU9CMG95R25SZU9tSHQ0a2NFeTFGTmJ4Tm1WWTVxbVhKMDRVa2kzZ0liQUN1eHpLM3hxRm9RTEhBeUJqX25ZYzdJcUlLS216NzQ",
+    "source": "detikNews",
+    "pub_date": "2017-08-09T14:00:00+07:00",
+    "desc": "KPK: Ada 459 Laporan soal Dana Desa&nbsp;&nbsp;detikNews",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
