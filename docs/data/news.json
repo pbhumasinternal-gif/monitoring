@@ -1,5 +1,18 @@
 [
   {
+    "id": "9c6bd11cfa39",
+    "title": "Bimtek Penguatan Manajemen BUMDes Digelar DPMD Banggai, 25 Direktur Dibekali Strategi Pengembangan Usaha - Banggai News",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnpHU2hCZGs0dTduVjYtdGJ6RVlsTEY1QloyUXc3ZG9uZ0pNaVd5TmZ5UC1FM3JGT2Y4Qk9tdTZ5QUIzZVRxZXM1dmkwQWFsMkNhX1dVNWhnT2RxeS10V0o2NlZ2dDNlZF9kRkR4T1pFcUozNHZkZkdKbVlXeExQeFVkQ1owX0VVNUFuSE9ad1JaN2pobE53eFg4d01xc0NKcWFoakFFN1Jra1pEeWlZYndtRnJMYTIwOXlWTHg2UnFXZ2U2M1Bz",
+    "source": "Banggai News",
+    "pub_date": "2026-12-03T19:08:48+07:00",
+    "desc": "Bimtek Penguatan Manajemen BUMDes Digelar DPMD Banggai, 25 Direktur Dibekali Strategi Pengembangan Usaha&nbsp;&nbsp;Banggai News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "2be3dc82c75b",
     "title": "KDKMP Palangka Raya mulai beroperasi, dorong penguatan ekonomi lokal",
     "link": "https://www.antaranews.com/video/5896811/kdkmp-palangka-raya-mulai-beroperasi-dorong-penguatan-ekonomi-lokal",
@@ -721,6 +734,19 @@
     "source": "Kabar Banten on MSN",
     "pub_date": "2026-12-03T05:10:20+07:00",
     "desc": "Inspektorat Kabupaten Serang mengklaim kasus penyelewengan dana desa menurun setiap tahunnya di Kabupaten Serang berkat pembinaan.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "21460ce290aa",
+    "title": "Tahanan Korupsi Dana Desa Rp 375 Juta di OKU Selatan Meninggal Dunia",
+    "link": "https://www.detik.com/sumbagsel/hukum-dan-kriminal/d-8781904/tahanan-korupsi-dana-desa-rp-375-juta-di-oku-selatan-meninggal-dunia",
+    "source": "detikcom",
+    "pub_date": "2026-12-03T04:00:00+07:00",
+    "desc": "Seorang tahanan korupsi Dana Desa di OKU Selatan meninggal dunia saat penahanan. Diduga memiliki riwayat sakit, polisi selidiki penyebab kematiannya.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "negatif",
