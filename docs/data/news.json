@@ -429,6 +429,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "82fc4527febd",
+    "title": "MendesPDT Klaim KDKMP untuk Memudahkan Masyarakat Mendapatkan Barang Bersubsidi - Satelit News",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY3p2WWpNbXZibjBWdDV6VG9sZHpkUldURi1CZ2FTSE1WamN1bTZxdjd6UGxyeXFDeWtBdkZXZmFWM2hGUjNCM1A1bm0zY0lOcmQ3aUZwbkh2dHlsY2lFS2JtQVFlTldaYndGUU9qYk1VNU5hcWlDNThRYWRLMGt1MkdkYUwxUF9walRLOWhRRGlnZHd2Zms2MmdRSUVHX2VQcG84clFlSWxpdHc2M2MtcC1PVFlWUQ",
+    "source": "Satelit News",
+    "pub_date": "2026-12-03T18:49:00+07:00",
+    "desc": "MendesPDT Klaim KDKMP untuk Memudahkan Masyarakat Mendapatkan Barang Bersubsidi&nbsp;&nbsp;Satelit News",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4c133811fac7",
     "title": "Waket I DPRD Barut Ingatkan Kades Kelola Dana Desa Sesuai Aturan - Rilis Kalimantan",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDhvbW9KRHNXcUxzY0RCeExFOWs2ZnN1bDNUVTM1Qmx6TkxGVWE2SmhFVVIwYWZHbXFzcEJtRDlKQTltM19oQ3k2VmdjSnBJcWNTbTFZNEVtVHhxa0FFWHY0Nko3cWFiTGotMUNuN3ZidHFsaWtEa2NRd2lyLTY3UkpFX0o",
@@ -635,6 +648,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8946b69a2ec5",
+    "title": "Tak Ada Laporan Perkembangan, 8 BUMDes Bingin Kuning Bakal Dievaluasi",
+    "link": "https://www.gobengkulu.com/2026/12/03/tak-ada-laporan-perkembangan-8-bumdes-bingin-kuning-bakal-dievaluasi",
+    "source": "gobengkulu",
+    "pub_date": "2026-12-03T14:36:00+07:00",
+    "desc": "LEBONG – Dana penyertaan modal BUMDes di delapan desa Kecamatan Bingin Kuning, Kabupaten Lebong, tahun anggaran 2025–2026, kini mulai dipertanyakan perkembangannya. Pasalnya, pemerintah kecamatan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi Publik"
   },
   {
     "id": "6e4f14c9718a",
