@@ -1,5 +1,31 @@
 [
   {
+    "id": "9a2da940e80f",
+    "title": "PemDes Meusin Salurkan BLT Dana Desa Triwulan IV, Sekaligus Bayarkan Insentif Kader Posyandu dan Posbindu - Berita Cendana",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0Y3SUYwckdZa0hWeEExUjI5N3pXLWp1TzExS1ZWakNaSzN5LU9sT3hDOVVwSklHRzYwVnlFN0VKbWNURGNvZjVKNVE2SlRwMnJ5NEpPTG9ZTjdqU0dtbHgxVS1qdFlqbHg5REo5YjBiYWZlc2U2UWVTeWkwbkJrQ3JRcXp6azQ",
+    "source": "Berita Cendana",
+    "pub_date": "2026-12-03T17:12:36+07:00",
+    "desc": "PemDes Meusin Salurkan BLT Dana Desa Triwulan IV, Sekaligus Bayarkan Insentif Kader Posyandu dan Posbindu&nbsp;&nbsp;Berita Cendana",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "16c8e3cfaf86",
+    "title": "Tahanan Korupsi Dana Desa OKU Selatan Meninggal Akibat Sesak Napas - Nusantaraterkini.co",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcENFR0dsRUFGa1FuREdxemtheXJSRHFIZzZaYmQyNmVQTWJjX1NDSzNmRVdyWFlQbkVjTDZYMUlkc2NzTW5LQlVsbkpucUJFN1FsclFfdndlc1JuY2pTVFg3cjN0YWNmZnRwZVZZOEltMHdzRzYtU29hcHEwS1VDOGdhNVZ0WXJzTi0zeEpmN1UtSlNVa0lEZWN3",
+    "source": "Nusantaraterkini.co",
+    "pub_date": "2026-12-03T17:02:51+07:00",
+    "desc": "Tahanan Korupsi Dana Desa OKU Selatan Meninggal Akibat Sesak Napas&nbsp;&nbsp;Nusantaraterkini.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "1b5aafecaafa",
     "title": "Mendes Yandri Panen Perdana 50.000 Ayam Pedaging di Baros Usaha BUMDesma yang Gunakan Dana Desa - reaksi media",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDJralVOUGhqemNqLWpDZ1pjRFlnc21ycHMtMFh0STI0QXVNajRGb3VvM0hRZXZRVkwtVFJzMUgxemNyZ1pXUGlmR3hhLVU3aERoVFVoNHhzODIxdjd1Ny10WjE1UFBBMWhmT3VyRkZiS3lwUUZTVTZkU0JVUWp0VGNTTEZvV3JBU1FpOFcwRzg2UWZMZVN4LURHWkh6N2JFMGtCQmpVTUZTU3loUFR3bXg3X3pURHo5Z1Z3OA",
@@ -11,6 +37,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
+    "id": "2e278c29ffc8",
+    "title": "Tahanan Kasus Korupsi Dana Desa Meninggal di Rumah Sakit - Berita Silampari",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmZ0Xzd2c2dOSG5qQmxxcld2NjdJY2JfZ3NZVWV3MmxXVFFjRmJHNFE1MkVxRXV4d0REWUsxSk9RaE1HT09HSjhQTl82dDk0RG5vOUxtNVN5TERNT2sxaXk0OGV1T1VCSXJFUlBIMzJQdFAzZlN2UHdTRFhFSHZIcjFSazhfRk82TFk4WDRn",
+    "source": "Berita Silampari",
+    "pub_date": "2026-12-03T16:52:20+07:00",
+    "desc": "Tahanan Kasus Korupsi Dana Desa Meninggal di Rumah Sakit&nbsp;&nbsp;Berita Silampari",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "42af1425ca82",
