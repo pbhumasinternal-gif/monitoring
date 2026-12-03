@@ -1,5 +1,18 @@
 [
   {
+    "id": "6e4f14c9718a",
+    "title": "KECAMATAN BULELENG LAKSANAKAN MONITORING DAN EVALUASI BUMDes ARTHA MURTI DESA ANTURAN - Beranda Kecamatan Buleleng",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjFUa1FLY3RZNHNCWWxFQnJaemZsYVlJNUxlWnFSOW1jU2RMN2pMaUJEc0Znc2x0WHU1Vm5MQ1FadkZtWVgwNHhmZzh3bzUxbEdZYmhuMjc4U2NXUUpYZEhpa3Q5U3pyWHotQS1pTGFYQy1GcVBkYkpPTVZ3MkhUbDV0cDhaaGRHMFRrcGFSNURTWHhJbWhtTTMxUmtBaTYxZDEwLVZqVHBycnNhWUtKM0JlczJiT0xfRUJmYkt0bHhjdERUTmZ4WEpFeldkOVVZSWFmaUNORkRpVlIySUlJSw",
+    "source": "Beranda Kecamatan Buleleng",
+    "pub_date": "2026-12-03T14:30:46+07:00",
+    "desc": "KECAMATAN BULELENG LAKSANAKAN MONITORING DAN EVALUASI BUMDes ARTHA MURTI DESA ANTURAN&nbsp;&nbsp;Beranda Kecamatan Buleleng",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e951289d0dfb",
     "title": "Komisi V DPR RI: Kopdes Merah Putih Jangan Matikan BUMDes, Harus Bersinergi - Suara Investor",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTF0eVRtNjVTSWhjVEtNa2pCbHhId0pYRXQxU1ZvMTU0TGczZWpURTNiV0Vwbkhyb05wLUt1cjdzTkZ6TW9pQVJPdUZ5MXVpTFQteVVKVFJqOExLOG5MdXMyTUEzSUNPYV9PT29IVHctUkg1dGd0V1o4dWY4RTVnUGdaTlczTXJWaXV5QjVPbTY0YUFpMEVtVGd4a202TXpLYXcyLXJPZw",
@@ -11,6 +24,32 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "692dae6e67ac",
+    "title": "Tahanan Kasus Korupsi Dana Desa di OKU Selatan Meninggal, Polisi Pastikan Tak Ada Tanda Kekerasan - Warta Terkini News",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVVlPcF9wcHpzQ1c2d0tuRWRBUXRVUk1PVHJpNVZKSUVpZHd6c1BxOVhiZE44RzdIRDlweUdwU2tLdzhKUGdyOFJlNnlLNHdUWWJLTzRVaGtzQ1pTVHFqMDhnankxWVNpakdjYWhCdGlEXzJRM2tuNXJObElTZGpYbEFzWmJUUTJGbWJPbVVuNVBCdEpoUjBRWlRnYi01M3ZydTJhellOVDBVZXUxZ2RsZEpudHVCNHJyYmY2bHVxdlQ",
+    "source": "Warta Terkini News",
+    "pub_date": "2026-12-03T14:11:57+07:00",
+    "desc": "Tahanan Kasus Korupsi Dana Desa di OKU Selatan Meninggal, Polisi Pastikan Tak Ada Tanda Kekerasan&nbsp;&nbsp;Warta Terkini News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "97cba5600593",
+    "title": "Tahanan Kasus Korupsi Dana Desa di OKU Selatan Meninggal Dunia, Polda Sumsel Sampaikan Kronologi - beritaanda.net",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVpydC0zNTd4eF9nQXdJNFpXQ0QzRDRsYUJ6WjZuZUF0Nkc0ZDBFMzdHQmhKR1VfUU4zLVdsd01qM2ZJRG9ENHBpWEhoamJaNjRDdVdGMFFpWkxZY2RDenkxVFdmakhjSm9NSTdEd0Z4eU1kN254QTh0bEkxcVJzQ0JwMkdMaTBnRm1WVjU4Y1ZIb2FJeF9qdGtvSC1ZT3ZzeXU0eGVOV2F1ZkhDNXUwcGZLS3lxbW9lTHE4",
+    "source": "beritaanda.net",
+    "pub_date": "2026-12-03T14:02:49+07:00",
+    "desc": "Tahanan Kasus Korupsi Dana Desa di OKU Selatan Meninggal Dunia, Polda Sumsel Sampaikan Kronologi&nbsp;&nbsp;beritaanda.net",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "8bf5ae45957c",
@@ -370,6 +409,19 @@
     "source": "Berita terbit",
     "pub_date": "2026-12-03T08:51:59+07:00",
     "desc": "Sebanyak 6 KPM Desa Langgar Jaya Menerima Bantuan Langsung Tunai Dana Desa Tahap Akhir&nbsp;&nbsp;Berita terbit",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f620ec0d597d",
+    "title": "Kumpulan Berita dana desa di sambas - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MVXc0RFFSTkNGV3d5YTRwdEl1SGxEeGZoZnlGLUJKa3pzT09wMVVvSHpXQnRhVndMd2s5R0czbmJaVFE4dllZS2JvM0IwVU9ZVXcyaVBhWlNBbDlkY3QyNmZLU1Nidw",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-03T08:37:03+07:00",
+    "desc": "Kumpulan Berita dana desa di sambas&nbsp;&nbsp;ANTARA News",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
