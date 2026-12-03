@@ -1,5 +1,44 @@
 [
   {
+    "id": "42af1425ca82",
+    "title": "Pemprov Kalteng: KDKMP jadi pengungkit ekonomi daerah",
+    "link": "https://www.antaranews.com/berita/5896471/pemprov-kalteng-kdkmp-jadi-pengungkit-ekonomi-daerah",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-03T16:49:35+07:00",
+    "desc": "Pemerintah Provinsi Kalimantan Tengah (Kalteng) menyatakan Koperasi Desa/Kelurahan Merah Putih (KDKMP) menjadi sarana ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b8cbe3dd094b",
+    "title": "Kronologi Kejari Aceh Barat tahan mantan Kades korupsi dana desa - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkR5TmktSXY2OWZaZnNGSHZiY2hfSGVLaFAyNjJyWWhZRTBneFU4cmJPaG8xTEN6dEp2VXQ0cjVQTWhIa3dpVWN2OHczbUgtVEQ5Wk1sYjhBZklhM0l2UWZZOGU1SkV5Yi01Z2c1NUZoLW51UERyR094d0p4SHM0NU5IOWR3aG9BS0RQc0J4NEZvUk1iYjVzRHlGdnJwajlDRGZkalBCS2piQdIBrwFBVV95cUxPN2w0QjFoZTdTcUxtTjlHUFJHSjFQUklOM3dkcTNlVjBPX3lMV0tTNFd4bUhpcXR5a0syRFhvTTU0SlIwSjJWU1NBLV80Y2UtQXUwUmsxSWliaU10aTBDZUhrTjJINHNnczE0RTJfU01HaEs4WXBwRURjVEJ1X01laUtFbk14elBLQVRDdDkwdVVHYVZxT1FMdGdmX29yZW5Bd3Y0b1U5UWpfaE9kMGtj",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-03T16:47:22+07:00",
+    "desc": "Kronologi Kejari Aceh Barat tahan mantan Kades korupsi dana desa&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "1e89ec587225",
+    "title": "Tahanan Kasus Korupsi Dana Desa Meninggal di RSUD Muaradua, Polda Sumsel Ungkap Kronologi - LIDIK ID",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSS16bVJWS0t1Q01PNTFmeTBQN1hmNG8zN1ZwRjNXVHpwRFBkTTdHRXp5Y0MzWlZGNFl3QTZKS2RpUUNTdllPMUVRZlc1SVRlYTZwQzFDN2hQY3ZuZkVrcU5jaHI4Z09rZDIxMVBNTmRPM0NrczdCbnpnX0Z3QktyOVF1dlFPNDVYUmlSRTR1ODZlWHdlRlVIdW0yXzRlbnhfNjdHeWJjUHFaMUFmSDZZN2x3",
+    "source": "LIDIK ID",
+    "pub_date": "2026-12-03T16:43:00+07:00",
+    "desc": "Tahanan Kasus Korupsi Dana Desa Meninggal di RSUD Muaradua, Polda Sumsel Ungkap Kronologi&nbsp;&nbsp;LIDIK ID",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "09b75080da82",
     "title": "Dua Lembaga Ekonomi Desa, Syafiuddin Desak Kopdes dan BUMDes Bersinergi - Liputan Jatim",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEloaEZFZ2pyNUxvcEJTei1DUW00b3dTU3BSRXRjVFBWMlRVMXJ2UFRTNXZoWGdHV1pIN2lsNGhKVjFORFVTQU1ORUFWRk1zRW13WlFweWtqbFdOWFVGYXktcnJNWmRyYnJDWG5UbEpJeHdkV3FkclFmcTd0Wkp6SUQ2RHlHN2ktWEIxNEtUbWJzS3hpSlFzRElod2ViSThzS2dYRQ",
@@ -1061,6 +1100,19 @@
     "desc": "Dinas Koperasi UKM Perdagangan dan Perindustrian (Diskumdagin) Kabupaten Cianjur, Jawa Barat, mendata dari 360 Koperasi ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2111d838b851",
+    "title": "Kebut Penyelesaian APBDes 2026, DPMD Ponorogo Minta Camat Pacu Penyerapan Anggaran Desa. - Jatimnesia.com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWdxeVFJTU51WmZMVUVTR0NGV0QyNlVQSksxX2E4MHpDN1htUDNPTi1PSXdrZEp3enJ3bEdWVDdHcjdPNFEzVDlOS1BDOVNfaW1IZmJueTVaTUhjVzdQSVpTdzVQaEpWWFdjaDlqOElSNjNxbHM2aEFuUFoxNkxnWVMxSjVSTFV0R2Z6ZGROU2treWt1UFdEVVBub19HcWpLNDF0OVF3YU02dC1yd1o4",
+    "source": "Jatimnesia.com",
+    "pub_date": "2026-12-02T15:36:00+07:00",
+    "desc": "Kebut Penyelesaian APBDes 2026, DPMD Ponorogo Minta Camat Pacu Penyerapan Anggaran Desa.&nbsp;&nbsp;Jatimnesia.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
