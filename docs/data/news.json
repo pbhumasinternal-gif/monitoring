@@ -1,5 +1,57 @@
 [
   {
+    "id": "4e6282d0d75f",
+    "title": "Kemenkeu Ancam Potong DAU dan DBH Pemda yang Tak Sumbang Dana Desa - Jawa Pos",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTJLS25tQllDTkprSmdoTFVjZzN5YWNKYm9UN0hVdl9pQzdTUzYwTTdBbUgweUtMX2FUSzlQcXRzV1NSR2E3TWRwNVNJOFRONXFCSXJpT3R2ZHY1b0Z0TGFXeWtVMWRTbER3ZTBmNGFQQXNoWkFUYlB2MS1yZVJKSXpmZmRuYzBOXzdWTm9ZRHAySmxOUG1QaGFyRHViaWY5anVSVUNYVWJyWGVqbEE",
+    "source": "Jawa Pos",
+    "pub_date": "2026-12-04T16:57:31+07:00",
+    "desc": "Kemenkeu Ancam Potong DAU dan DBH Pemda yang Tak Sumbang Dana Desa&nbsp;&nbsp;Jawa Pos",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "805c89c4fa25",
+    "title": "TNI kerahkan Kapal ADRI untuk antar barang-barang operasional KDKMP",
+    "link": "https://www.antaranews.com/berita/5898907/tni-kerahkan-kapal-adri-untuk-antar-barang-barang-operasional-kdkmp",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-04T16:43:02+07:00",
+    "desc": "TNI AD mengerahkan tiga Kapal Angkatan Darat Republik Indonesia (ADRI) untuk mengantar barang-barang kebutuhan ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f6cfd860580b",
+    "title": "5 KDKMP di Palangka Raya beroperasi, peluang UMKM perluas akses pasar",
+    "link": "https://www.antaranews.com/video/5898739/5-kdkmp-di-palangka-raya-beroperasi-peluang-umkm-perluas-akses-pasar",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-04T16:40:21+07:00",
+    "desc": "ANTARA - Sebanyak lima Koperasi Desa/Kelurahan Merah Putih (KDKMP) di Kota Palangka Raya, Kalimantan Tengah, mulai ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d4c62d2fdc3d",
+    "title": "Bukan Sekadar Seremoni, Kodam Gandeng Kemendes PDT Atasi Air Kotor di Desa-Desa Bali - Gerbang Patriot",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmNrdlo3SUlOaFpZUkdtc1ItYXktOFRnNEd0enRYbUJiRFBLM3NsS0ozaDJTOTY1QlotSURSTDVUWTBnTmladWQ5V0JPSVUzV0Nfd3RSNzNDZk5oMEJ6Y0dTU0pQTzV2b1J2Ty1ZYjNacGhlaDNqdk9qZ0pFRE8zMFRjNjV0azByZFI0RnhBQUk4RUdPUDNLQnB4OWRtMWZCYnlKbnMwR2tuOWpYTW9BUGJNRnRPX2gwa3c1V3M3WQ",
+    "source": "Gerbang Patriot",
+    "pub_date": "2026-12-04T16:08:48+07:00",
+    "desc": "Bukan Sekadar Seremoni, Kodam Gandeng Kemendes PDT Atasi Air Kotor di Desa-Desa Bali&nbsp;&nbsp;Gerbang Patriot",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "3e7189f6b7e4",
     "title": "Polisi Gandeng BUMDes Belo Laut Ajari Calon Pekerja Budi Daya Melon - Tribunnews.com",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU5QYlJ1a2JnLWpKSlJhcmVqMEZabGVSOHNoU1ljTDlDdWxsTUdXdHNsRFZKMUxrbXdzeWg0cW5hOHZmR1ZZSlhDUEQtQ1dYTEdkdDJITUJva3BlV3lMUWVOZk1wRWpWdmdwclVtWFc2UFBkV0VyOFJZU1BxMHpBSGpoNXEzdGJJUUdxZ1pGU1NMVFkzVGgwbF9UMHZvTnJrMFdjVkhyd0RCMzBU",
@@ -400,6 +452,19 @@
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "18d6d72babbf",
+    "title": "Kemendes PDT Gandeng Kodam Udayana, Luncurkan Program Air Bersih bersama Desa di Bali",
+    "link": "https://baliexpress.jawapos.com/bali/2612040016/kemendes-pdt-gandeng-kodam-udayana-luncurkan-program-air-bersih-bersama-desa-di-bali",
+    "source": "Bali Express",
+    "pub_date": "2026-12-04T01:51:00+07:00",
+    "desc": "Kolaborasi Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) bersama Kodam IX/Udayana, Pemerintah Provinsi Bali, dan Aquapress kini meluncurkan program air bersih bersama desa.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -2476,6 +2541,19 @@
     "source": "ANTARA Foto",
     "pub_date": "2026-12-02T12:48:00+07:00",
     "desc": "Festival BUMDes 2026 di Klaten&nbsp;&nbsp;ANTARA Foto",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2e766f2f91a5",
+    "title": "BUMDes Festival 2026 in Klaten - ANTARA Foto",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5Wkg3SWdoYU9PamI0UGkxMDVJUFJ6aVdEQUdtdEJJbGc2Q2duaEVjZzJveHdmdXZ5WmVnVUVfWF9pbGRSME9FdXZDTkhKTUlMWkJqZEJVcTFvNzFrN3E5TzVzOTkyelFGbUhnNTlobFBycDM0cWlzQ1h30gF_QVVfeXFMT0VSV2FnZWxsYUE3d1A5Y3J6WkdEVUVJdkRUOWE0UjdIUlM4SWY3S0Nra3Jva3h0UXdjMG9ENGRyeWJFSXI3SVotdElyRG5Zb1AtMy1CY2dVd2FvS1VqMTVTYklBRG9SRk83TGU0N3NLNWF3S1p3bkpvUEVta2llMA",
+    "source": "ANTARA Foto",
+    "pub_date": "2026-12-02T12:48:00+07:00",
+    "desc": "BUMDes Festival 2026 in Klaten&nbsp;&nbsp;ANTARA Foto",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
@@ -129423,6 +129501,19 @@
     "desc": "Pasang Mata • Gunakan Dana Desa, Pemdes Sukamulya Bangun Jalur Alternatif&nbsp;&nbsp;detikcom",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "873c125bea69",
+    "title": "BUMDes bentuk PT kelola penambangan batu pecah - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjk3NnFscENHX2hweURNTURkVE9kVXBRMTI2Qkt3RURfNlo1U205cmlvSURkbXBUNjFhZC1YcFBlWU1VY2NYNUhaWEJpMWY0ejExOVFjVlExNE1fR3kzamhIcmtobVVqR3lKckZobHZlOEJVc2NjZkdVTFRnZWc1SjdObzZJT3hZc1R5cnlkVXFlb28",
+    "source": "ANTARA News",
+    "pub_date": "2019-05-15T14:00:00+07:00",
+    "desc": "BUMDes bentuk PT kelola penambangan batu pecah&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
