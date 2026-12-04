@@ -1,5 +1,57 @@
 [
   {
+    "id": "7cb927f33809",
+    "title": "Kemenhaj Sulut pastikan kesiapan calon jamaah haji wilayah 3T - ANTARA News Manado",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNlZPcDdIa2dhNW1nanZLTktvREFpanV4SzZVam54SFZ4MG9vMUJJYTgySmZaZEt0WjhUQzJKdl8wcXRhLUdqRjZKd3BYZnBQc1AtZDFSaDFNb1luNVBmOEF3NVdzRVNrbFpxSjl4WkMwNEloN21SOFpUYkg1Z0M1TkRJVVZDZlgxdWFnaU9kTWxUOUdSeVNJYmVGRXRkVGpsemh5SF9VeDA",
+    "source": "ANTARA News Manado",
+    "pub_date": "2026-12-04T11:57:41+07:00",
+    "desc": "Kemenhaj Sulut pastikan kesiapan calon jamaah haji wilayah 3T&nbsp;&nbsp;ANTARA News Manado",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6e36907a8b1c",
+    "title": "Perluas Akses Air Bersih Desa, Kodam IX/Udayana Perkuat Sinergi dengan Kemendes PDT - atnews.id",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02MllvSEhWWWpQTUNPcDBZNkhXODZ4S2JWekZWb3NQbEhCZ2lrZlQwMm9OcW5RRlNGTlNaeFlfVGFTZTVtV1FkN2F0TUI",
+    "source": "atnews.id",
+    "pub_date": "2026-12-04T11:37:35+07:00",
+    "desc": "Perluas Akses Air Bersih Desa, Kodam IX/Udayana Perkuat Sinergi dengan Kemendes PDT&nbsp;&nbsp;atnews.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "fc1d763300d6",
+    "title": "Kemendes PDT Gandeng Kodam IX/Udayana Atasi Krisis Air dan Stunting di Desa-Desa Bali - Tribun-bali.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2pFWWUyaEROYzJNRjlraGw1UEVuNXlOZ2s1VFFPal8tM25LTHNjNUZkdHNmcVkwZzczMmc4Tk1hclZMTThOeENnX0I2U3J0UUJXT21hc0cybE92Q085MHBELU1KZmYzXzQzbWZYWGNmaEY0UTVnOExwbnI2ZTA2SWNkUDlwc1J5M05MTDJQSjNKOE0xZ3hiUTJrMmZmUkMxX2RTalZLbk5HZ0ExY25FR2YybXZWV0pZSUVQZG94Y1c3dw",
+    "source": "Tribun-bali.com",
+    "pub_date": "2026-12-04T11:32:46+07:00",
+    "desc": "Kemendes PDT Gandeng Kodam IX/Udayana Atasi Krisis Air dan Stunting di Desa-Desa Bali&nbsp;&nbsp;Tribun-bali.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 4,
+    "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
+    "id": "db517d104bc0",
+    "title": "Dimyati Dampingi Mendes PDT Tinjau Operasional Koperasi Desa Merah Putih di Pandeglang - MediaBanten.Com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVBMTUZyc1NiRXprR3NPNnc2QVV0MnF4NEZ3WXRjMjYxZE45c3N0Z25sVzFnTFpFZlJldDJQSjI1VFdCNFUyZkZkNXNJbVJ5Z0dYZ0tzbW5tLWlIVEpIX1pZWlNEOHBsU1hpWV8zTDVNdHVrX0prNUNyNFhxMFhZd1lXakNXbFI0UTlJbjltb1RqREdNQmV0UjhrbEswcjFxNWdyMERaenlHWTJ4SWNVLQ",
+    "source": "MediaBanten.Com",
+    "pub_date": "2026-12-04T11:25:29+07:00",
+    "desc": "Dimyati Dampingi Mendes PDT Tinjau Operasional Koperasi Desa Merah Putih di Pandeglang&nbsp;&nbsp;MediaBanten.Com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "2c7194c53033",
     "title": "Pemda Tak Penuhi Dana Desa 10%, Siap-Siap TKD Dipotong Kemenkeu - CNBC Indonesia",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZm1wdmp3TTRnazZfZUFLMTdzdEpOdTl0RW0wWVpIRjRvX2VnMnZvTlFoSGtFbEYzaEduOWtlX2FnalM5SW9jNEJRUGRxTkNiMFFzbjB3U09UbnJGSlhYZkxOYlNPbW5PRkdOU0o0Ul9oVEY4TXFHUDNnNmNwZ1ZCVi1iSmZLOFBwTWFOc1NuMTRfeVZOS2w3QWpadHE2UmVTZnhSa0k5c2x4U3NWem45Zm0xUlREZWY2WDYtedIBwgFBVV95cUxPamRqRWRpRDJ6Ynl0OUpRTDcwcVBwZUxnbHZkVXRtaXEzd2xfVFhPbklWYlVOc015Q0M0V1lhMTFOTmJrLVBnb2FMMDI5MS1QcGZHbGNselZwUjMwZnRMUUhuY1dJTDhtUnNFR0xva3pQdGZ4ZWdvaG1fVnNhaVpPRTRvTnlRLWNHaFI2ZjNjRHdGT3JfS2Zhd2VoY3B3TlkxWXNZYmxzZmV4NV9ISk9ja19ydllsMV8wT2xqczFncUtFUQ",
@@ -372,6 +424,19 @@
     "desc": "Penasihat DWP Kemendagri, Tri Tito, berharap DWP BNPPDT di bawah Uli Simanjuntak semakin maju dan kompak. Ia juga berpamitan setelah masa jabatannya berakhir.",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "43da2e9622f5",
+    "title": "Wagub Banten Dampingi Mendes PDT Tinjau Koperasi Merah Putih di Pandeglang, Ini Target Besar Pemerintah! - Insiden 24 - Insiden 24",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2hUa1N0LXlhbmE5NlozbWwyNmlyUWh3bDhsd0hhNXo4WE5xY2w4RHpzM1hhY2tHMEY1YzZHSXUyaEtmeG00LWpHZTQyR2RJVVZyV0dJbUhaYUozU3EwbE5WWUxocXdTRFRjeDZjNF94SFhrOTF3N1NUQ3pXcHFFV0tyTHZ5dEFaeHZMc0g3cEt5Q293NTVVa18teFhfcTdkdm1DVkx6clJiUmNjYk55eUNDaV9VWlFFY1JYWWNGUHpTSFhmLThZVkgxbWtFT1lkSnpNaGgyNkJSSC10VzB6ddIB5gFBVV95cUxNQkZNZF9fd3ZHWUdHZEhmXzlXN1Q3SFY3eG9FclFCZG15dFpKbEJfOWdsZmRHYlFvaW4tLUJLSmdUeGV6UlZWem12aG8xaW1GYzlwejVDSkYwQ3pBUEphSFJBWlgzeTZ1WWppb0ZHTnVKUXNja3YwRkFKQkZEczhnd0pUZW9DQnJPY1NZRUIyY05aUU12YnVfSnBfbU5PNVY1LXJ1RWJSOVNNeFdIaWgxU2YzNVdGUVU4NEJiTzNVSy1SWG5SU1VHTm0zZXFyTlNZbWNXOUZCSlI5TUNpZTh3NjdvX284UQ",
+    "source": "Insiden 24",
+    "pub_date": "2026-12-03T21:30:08+07:00",
+    "desc": "Wagub Banten Dampingi Mendes PDT Tinjau Koperasi Merah Putih di Pandeglang, Ini Target Besar Pemerintah! - Insiden 24&nbsp;&nbsp;Insiden 24",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
