@@ -104,6 +104,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "0746e0308e8c",
+    "title": "Foto : Dapur MBG Bayar Rp 900.000 per Bulan ke Bumdes di Pamekasan untuk Angkut Sampah, Malah Dibuang di Pemukiman - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVpVT3lwREN4Tnl0blYtdU9NM3ljN3dUWGZQTHdUSEVSTHFFUlMtbVNoeEt4VHJENm96U2ZxanZQVFozYUJWRzhyQTRyQ1VVOEx5a2hrX0hDeS13VHVJZG1adEdQSkExaURyTGNCZWxvcHgzS1lmNmx6NHFwZnVCMUNXc0RnOFVUWm5HWEtCQ2hKRHltVk1FMXE5UDRpdmR5dmU3UmVONzExQjNwV2VWSHBONzE4Z3doOTBLLVVvUFRVNU9x",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-05T18:18:39+07:00",
+    "desc": "Foto : Dapur MBG Bayar Rp 900.000 per Bulan ke Bumdes di Pamekasan untuk Angkut Sampah, Malah Dibuang di Pemukiman&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "6f4800a33ca7",
     "title": "Foto : Dapur MBG Bayar Rp 900.000 per Bulan ke Bumdes di Pamekasan untuk Angkut Sampah, Malah Dibuang di Pemukiman Halaman 1 - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZjNaNC0tM2JPXzBQcDU4cm5NV1RiZmZRaWlUSjhpeEhOOG9FZ3hLcW1Xdk9NdUJobGh3eTBkQzM2dHZrZlhKa2psTmRGbUlELUxnN1NMclpEN2dTMWRndHp0Q3NUQi1vUFcyZUoyMTJZaDFFN05UYXgwdUp0M0Q3LWtZUEFSQ2ZPSWZQRWtWczh1OFg1a3JmRUJ2V1ZONjB3SEFHaF9HN3NmMUxUc3hCZUVPYnFlaDljekVOYWhzaDI1N0ZLbHdnUU1QbUVPdw",
@@ -103850,6 +103863,19 @@
     "source": "Kompas.com",
     "pub_date": "2026-02-09T15:00:00+07:00",
     "desc": "Dana Desa untuk Bayar Utang, Kepala Desa di Subang Jadi Tersangka Korupsi Segera Disidangkan&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -10,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "04477293fd75",
+    "title": "Foto : Dana Desa untuk Bayar Utang, Kepala Desa di Subang Jadi Tersangka Korupsi Segera Disidangkan - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONzFYZUdUQ3k4X29sajY5d2ZmeUl1eGNRQmRxbFZ5bTRsVlBCbnk0RXlXRUtSQTdfQjZQVTJIOV9qV2ZpWmZBUHN1ZkcyTm01Ql9JRHdzdWlRVXlZdk5pVk5tM0dsREowYmlGOVdTY2NzRnRmTjgzNndDNWtCazVReUE0dV9CLVUxLUlVQ3BwQnBPT1hxZVNrTmpneVVBbnlzZkdsSGdiOFZLRy1TU3l5R2R2eGl4WTNrWFlxN21IQkZ5N0k",
+    "source": "Kompas.com",
+    "pub_date": "2026-02-09T15:00:00+07:00",
+    "desc": "Foto : Dana Desa untuk Bayar Utang, Kepala Desa di Subang Jadi Tersangka Korupsi Segera Disidangkan&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "negatif",
