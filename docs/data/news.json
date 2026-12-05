@@ -1,5 +1,18 @@
 [
   {
+    "id": "33ff8dcf760a",
+    "title": "Pertamina salurkan 58.232 tabung elpiji 3 kg untuk KDKMP di Muria Raya",
+    "link": "https://www.antaranews.com/berita/5900551/pertamina-salurkan-58232-tabung-elpiji-3-kg-untuk-kdkmp-di-muria-raya",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-05T12:36:45+07:00",
+    "desc": "PT Pertamina Patra Niaga Regional Jawa Bagian Tengah terus mendukung program Koperasi Desa/Kelurahan Merah Putih ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "31e4e42f3eed",
     "title": "Dilaporkan ke Polres Pemalang Soal Audensi Dana BUMDes Kauman, Dimas Tegaskan Kritik Publik Bukan Pidana - Emsatunews",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT3J5Rzhna216WmlpZU5MVUluSmZLckxhRkdUaUpORW14ZXlfSnZ1ekJXVG9wLVJWUHYtdzhGZ1owREVuaXdIU2ZQT2pyRTg5dFM2WXlQNElXN1lCNTVqc2c0cmF3N1lzanZBdURWNC1IWUJvMXYyQmNSS01ZcjZhamUyYVlmZE5RSVROSS1peXR4eDZvOEJqOUc4aFJmSHJDRURyMGxwWGtLa1NhUmdLT2dPeW1yR2pfQmc4YkhHeHFuNEQ4SHNrNXAyTUFKNi1HMUtXRGZJazc",
@@ -101,6 +114,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6b1689e9026a",
+    "title": "BUMDes Harus Jadi Mesin Ekonomi Desa, Lahmuddin Hambali Tekankan Transparansi dan Inovasi",
+    "link": "https://gorontalopost.jawapos.com/boalemo/2612050006/bumdes-harus-jadi-mesin-ekonomi-desa-lahmuddin-hambali-tekankan-transparansi-dan-inovasi",
+    "source": "gorontalopost.jawapos",
+    "pub_date": "2026-12-04T21:40:00+07:00",
+    "desc": "Lahmuddin berharap BUMDes di Paguyaman mampu menunjukkan bahwa usaha desa dapat dikelola secara profesional dan memberikan kontribusi ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
