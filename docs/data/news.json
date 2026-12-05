@@ -143,6 +143,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "6369de41fc9a",
+    "title": "Ketua DPD Usul Kepala Daerah 3T Diajukan Presiden ke DPRD",
+    "link": "https://ulasan.co/ketua-dpd-usul-kepala-daerah-3t-diajukan-presiden-ke-dprd",
+    "source": "Ulasan.co",
+    "pub_date": "2026-12-04T21:52:00+07:00",
+    "desc": "Ketua DPD RI Sultan Najamudin usul calon kepala daerah wilayah 3T diajukan Presiden ke DPRD. Pilkada langsung dinilai tidak efisien untuk daerah 3T.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "6b1689e9026a",
     "title": "BUMDes Harus Jadi Mesin Ekonomi Desa, Lahmuddin Hambali Tekankan Transparansi dan Inovasi",
     "link": "https://gorontalopost.jawapos.com/boalemo/2612050006/bumdes-harus-jadi-mesin-ekonomi-desa-lahmuddin-hambali-tekankan-transparansi-dan-inovasi",
@@ -132918,6 +132931,19 @@
     "source": "ANTARA News Kalteng",
     "pub_date": "2016-08-19T14:00:00+07:00",
     "desc": "Kepala BPMDes Ini Yakin Penggunaan Dana Desa Tak Bermasalah&nbsp;&nbsp;ANTARA News Kalteng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "facfa0e748a0",
+    "title": "Kemendes Minta Pramuka Ikut Awasi Dana Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0hQMTNfaGNrMnF1Smp5dFMwZW9tUDFWM2JBTmdzQUNPSGZkX2VWVGNsRFo5LUx6bGhGNzJMMWNPWjdHTEIwRTZINzNtRHh0SDdBQlhKYmNYZlAwQi1FUlZkN01JdlkzdXBCYWpkRVRvSmNzZkZLVG9FcFpTamNwVUs3VUpLbnN3UEg0",
+    "source": "detikNews",
+    "pub_date": "2016-08-18T14:00:00+07:00",
+    "desc": "Kemendes Minta Pramuka Ikut Awasi Dana Desa&nbsp;&nbsp;detikNews",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
