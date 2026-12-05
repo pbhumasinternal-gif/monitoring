@@ -1,5 +1,18 @@
 [
   {
+    "id": "004ba8da5941",
+    "title": "Kades Batu Makkada Bantah Kritik 2 Pemuda, Sebut Dana Desa Dikelola Transparan - Tribun-sulbar.com",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmVpYW1sX2NQOVZwMWpkbTgycDV4QXhUX2o3ZjE1QmRHdldELXNSQjkxUDlpaDZIbFVtXzVyX3VFaE9LWjJlZmoxdUt4ODhJNlM3QjBiUWJFWGtjZ1FidktlSDBJekpDWWowbzZxajRjV3NFckdnaWlVR0lMVFJJMWRTclBiX3NWeVZhTjU3UUtRQmd2OGZSS2RCRkFpckxtTVF1ZzlQLWtzVWVpb2NtT2dpVFNDMUlZZTZXRA",
+    "source": "Tribun-sulbar.com",
+    "pub_date": "2026-12-05T13:25:19+07:00",
+    "desc": "Kades Batu Makkada Bantah Kritik 2 Pemuda, Sebut Dana Desa Dikelola Transparan&nbsp;&nbsp;Tribun-sulbar.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ced93ae521fb",
     "title": "Dimas Angkat Bicara Usai Dilaporkan ke Polres Pemalang: Tuntutan Transparansi BUMDes Maju Sejahtera Bukan Pencemaran Nama Baik. - media seputar kita",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlNWQ25kS3JoZ3drVEpDbEV1UzQtcERYMS1vdHVhMzVuVS1kR204Rk8xWW16bzh5QUVhRHlCTE1FQ2pNX1dWWGN0Z0hBQVAzdTRGLXhGSl9hUkxXRm9LbUlzSHZCZTlnNDFLSEt5WF9kRkVvUEdBb2c4ZW5fVV93YVRCYnNfTUtWYktaVTFXS2xQbHFORkFvN1FKSU0yQnNmdzJJRFJtdG0zbG9Sa0l2dGRodjZnQkNCVEFER3lBSEVmR2hWUjhwNTA0bUpneGpNaGlabnNIaXI3cjNRaHhZa0VUSDRIS0N4Q3RB",
@@ -21,6 +34,19 @@
     "desc": "PT Pertamina Patra Niaga Regional Jawa Bagian Tengah terus mendukung program Koperasi Desa/Kelurahan Merah Putih ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9d1592de3494",
+    "title": "Dulu Bisa Maksimal 3 Persen, Kini Operasional Pemerintah Desa Tak Lagi Diatur dalam Regulasi Dana Desa Terbaru - Desa Krandegan",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMFNuRnVGaEo2OFcxZGFNY0ZkMVFaZDNmOE1XMUVRS0xuUnBGcEtFRmd6OHJwZ3JETjlfajc2bWQ5QU5XX1Q2XzRId2VKeG1oUGxTbzNnV010dm5OeUlfZURCMEdpclZTanRmWE8wT0tCMnZRaXRIVGhvREl6VHZjWEk1Tm1HRU5kRS1tS0hHR0hoblVrM1dJeTVjSE1Fb2Z2QXRMeG9FdmYtLVZrQnEyV19oaFV3dm1JQ0piUXk0ZmlycDRnYkVnQUhDN2w5YTdfdUZVSTItZ3hlQVhkRWV5MnJnaWk1ZEZVZkJZTw",
+    "source": "Desa Krandegan",
+    "pub_date": "2026-12-05T11:57:30+07:00",
+    "desc": "Dulu Bisa Maksimal 3 Persen, Kini Operasional Pemerintah Desa Tak Lagi Diatur dalam Regulasi Dana Desa Terbaru&nbsp;&nbsp;Desa Krandegan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -97,6 +123,19 @@
     "source": "Kompas.com",
     "pub_date": "2026-12-05T04:49:42+07:00",
     "desc": "Foto : Mendes Yandri Klaim 6.558 Kopdes Merah Putih Sudah Beroperasi, Tahap Operasional Butuh Proses Komprehensif Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "1c338751f79f",
+    "title": "Hampir 50 Tahun Berdiri, Jembatan Toboh Gadang Direhabilitasi Kemendes PDT Rp710 Juta",
+    "link": "https://padek.jawapos.com/padangpariaman/2612050011/hampir-50-tahun-berdiri-jembatan-toboh-gadang-direhabilitasi-kemendes-pdt-rp710-juta",
+    "source": "Padang Ekspres",
+    "pub_date": "2026-12-05T00:08:00+07:00",
+    "desc": "Jembatan tua di Nagari Toboh Gadang Barat, Padang Pariaman, direhabilitasi dengan bantuan APBN Kementerian Desa senilai Rp710 juta.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
@@ -102342,6 +102381,19 @@
     "source": "Tribunbatam.id",
     "pub_date": "2026-02-25T12:36:00+07:00",
     "desc": "Pemerintah merilis daftar dana desa 2026 Kabupaten Purwakarta Provinsi Jawa Barat . Ada 93 desa yang menerima lebih dari Rp 373 juta.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "df19f4eff239",
+    "title": "Daftar Lengkap Dana Desa 2026 Cianjur, 1 Desa Terima Lebih dari Rp 500 Juta",
+    "link": "https://batam.tribunnews.com/news/677151/daftar-lengkap-dana-desa-2026-cianjur-1-desa-terima-lebih-dari-rp-500-juta",
+    "source": "Tribunbatam.id",
+    "pub_date": "2026-02-25T10:42:00+07:00",
+    "desc": "Pemerintah merilis daftar dana desa 2026 Kabupaten Cianjur Provinsi Jawa Barat . Ada 1 desa yang menerima lebih dari Rp 500 juta.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
