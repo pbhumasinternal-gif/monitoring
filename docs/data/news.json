@@ -1,5 +1,31 @@
 [
   {
+    "id": "54489cdf219f",
+    "title": "BPSDM Kemendesa PDT - jatimupdate.id",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ySjB5ZUU4bzRWTi1BZ0QwLW5tZ2NqOTl0cXBrNkdzU1dRZDdTajQwRG44Y0xGOVc2ZjlWelVILTV2d2JBQUJ1MXFrcHRDZDNsdjZBT2puX21tdw",
+    "source": "jatimupdate.id",
+    "pub_date": "2026-12-06T19:36:38+07:00",
+    "desc": "BPSDM Kemendesa PDT&nbsp;&nbsp;jatimupdate.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "730092167d21",
+    "title": "31.500 Kopdes Merah Putih Rampung Dibangun, 6.700 Sudah Beroperasi",
+    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785582/31-500-kopdes-merah-putih-rampung-dibangun-6-700-sudah-beroperasi",
+    "source": "detikFinance",
+    "pub_date": "2026-12-06T19:00:47+07:00",
+    "desc": "PT Agrinas Pangan Nusantara menyampaikan progres pembangunan fisik, gerai dan alat kelengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP).",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "c0a896e2ba6a",
     "title": "MANGKRAK! Agro Wisata BUMDes Hessa Air Genting Senilai Rp 300 Juta Lebih Kini Mati Suri, Warga dan Aktivis Desak Audit Terbuka - Akurat Sumut",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOS3YyaTlTY1A4YzR4SHIyeWZsa200Z21jZUZmcnFyd05obGxOVGpGMmxCa0pnZlR3RW1VbjdVTmEwdlRVbDBxVXR2d0pLc09yc3FmdTFTV2hYSDRGZDFCUngtaGI4N3AtS1o1SWhubERUZFc0UDZadmRVeGVINTUxekw5WTJSRDdiZVA1UWtHTVRrWGxGc19icE1uU214M1dYMkVuMW1uVU5ZUlhkaGdxcmJqMW11blhEUkZIb2hLQ05PaE5EUExYN2dnZXh5MjlWaVdlNGx4MUNlRE9YWEI5Tl9sVFVkbTZiSzgtUi1YRkl4eGJkdmdWMw",
@@ -50,6 +76,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ce1e93e027dc",
+    "title": "Jalan Rusak Mencuat dalam Reses DPRD Tasikmalaya, 58,03 Persen Dana Desa Disesuaikan - Lintas Priangan",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVJKWF9rMjJERG9KaDBoZ29NTU1GcmR2MDlOTzBmWnl6dk9rMG5veENWaDRzVFZ0SEJFOGQ4Y2FFdk9uNjhIYUl4dHVlMndhYk5tNXdQNHBubGE1OXBiX0FWbzVyMkdDQjF0UUtPWXZtbF9FNWlUSmtoTExyb2tCTGcxaWJLdDNDT05xWlRPZ0NKSjFqM2ttdlp3ZFlGZw",
+    "source": "Lintas Priangan",
+    "pub_date": "2026-12-06T12:57:35+07:00",
+    "desc": "Jalan Rusak Mencuat dalam Reses DPRD Tasikmalaya, 58,03 Persen Dana Desa Disesuaikan&nbsp;&nbsp;Lintas Priangan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
     "id": "ad53a63a15d0",
