@@ -1,5 +1,18 @@
 [
   {
+    "id": "a34b889f5a9b",
+    "title": "Disdikbud Kaltara Upayakan Fasilitas dan Guru Menjangkau Wilayah 3T - Kaltara Aktual",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXE5cXFSU1pOd0trMS1Jd3ppZnNuNTJUN3RiSHhTVjBONTItYW5qX1VVaXBWYWhENXg5OGZPUmNTYlM5NjBCaUVRUFVZa0FMNjM5NmptZFFWZElKa0x6MkdNRzJXc21xa2g1UlFkVHdDNE16b2xSNlhndS1fQ190U1AxaGd5MnR4QXBtNTZrT3lxajhBY2JWUkFR",
+    "source": "Kaltara Aktual",
+    "pub_date": "2026-12-07T01:53:59+07:00",
+    "desc": "Disdikbud Kaltara Upayakan Fasilitas dan Guru Menjangkau Wilayah 3T&nbsp;&nbsp;Kaltara Aktual",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "925d57d81686",
     "title": "Terungkap! Ini Penyebab Kopdes Merah Putih Dibangun di Gunung-Pinggir Tambak",
     "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785736/terungkap-ini-penyebab-kopdes-merah-putih-dibangun-di-gunung-pinggir-tambak",
@@ -164,6 +177,19 @@
     "desc": "Menakar Arah Baru Dana Desa 2027: Mengakhiri Fatamorgana Proyek Fisik, Memenangkan Martabat Manusia&nbsp;&nbsp;Suara Buruh Nasional",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6002dfbb7c40",
+    "title": "Mahasiswa PMI UIN Ar-Raniry Dampingi Legalitas BUMDes di Aceh Timur",
+    "link": "https://www.harianaceh.co.id/2026/12/07/mahasiswa-pmi-uin-ar-raniry-dampingi-legalitas-bumdes-di-aceh-timur",
+    "source": "Harian Aceh",
+    "pub_date": "2026-12-06T09:45:00+07:00",
+    "desc": "Sekelompok mahasiswa Praktikum Makro Program Studi Pengembangan Masyarakat Islam (PMI) UIN Ar-Raniry memulai program penguatan Badan Usaha Milik Desa (BUMDes) di Kecamatan Idi Tunong, Aceh Timur, pada ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
