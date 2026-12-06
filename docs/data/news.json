@@ -1,5 +1,18 @@
 [
   {
+    "id": "925d57d81686",
+    "title": "Terungkap! Ini Penyebab Kopdes Merah Putih Dibangun di Gunung-Pinggir Tambak",
+    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785736/terungkap-ini-penyebab-kopdes-merah-putih-dibangun-di-gunung-pinggir-tambak",
+    "source": "detikFinance",
+    "pub_date": "2026-12-06T21:00:59+07:00",
+    "desc": "Pembangunan fisik serta operasional Koperasi Desa/Kelurahan Merah Putih (KDKMP) terus dipercepat.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e438f3ddbb46",
     "title": "Mendes Yandri Bidik Gen Z Jadi Motor Penggerak Ekonomi Desa - RM.ID",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNU1Rci11am5xRFN2OGM0MWQ5WmFVcFM4SmhJZVBkYnZHNmdJZENsU0twNVBhRGVOUTBBWnhpS1pzU0pZRGVGaXk0YTFvVWk0RnlVeldWYTVLeElFeXBFVk00eHlxNHF0eHhkSXdGZEdSYU1lMkVueEgtSDdWZGtVMVZNTVlfaDBxSF9IcVM3QXg4eWZNa2ctVkNQbVhSVTVpMVoyWDVvd0ZLZk8tSXJv",
@@ -84,6 +97,19 @@
     "source": "Desa Krandegan",
     "pub_date": "2026-12-06T14:47:32+07:00",
     "desc": "Kantor Desa Tak Boleh Dibangun dengan Dana Desa 2027, Kecuali untuk Ini&nbsp;&nbsp;Desa Krandegan",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "28fa28b69bb0",
+    "title": "Kumpulan Berita wakil bupati gorontalo pantau pemanfaatan dana desa - ANTARA News Gorontalo",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlN4cm5xaXZxRngzRnZScmtQS2x3cjJ3VkxxemJ6a0lBV1ZvUExQa1IzU2NsZV9SczNYb1dzNXdxOGl3MFAxUmxVVHQ2SjRRUExzMXEzYl9fYzZLQ2JDR0g5ZXY5YkRPdThvaWQ1cWwzb0lmSkRBYnNDX3VRelh3RkMzWGdRNFNWUDlUZHNHVnhmQQ",
+    "source": "ANTARA News Gorontalo",
+    "pub_date": "2026-12-06T14:39:55+07:00",
+    "desc": "Kumpulan Berita wakil bupati gorontalo pantau pemanfaatan dana desa&nbsp;&nbsp;ANTARA News Gorontalo",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -132749,6 +132775,19 @@
     "source": "Kompas.com",
     "pub_date": "2017-10-25T14:00:00+07:00",
     "desc": "Terbukti Suap Auditor BPK, Irjen Kemendes Divonis 1,5 Tahun Penjara&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a1c3e83bd6a8",
+    "title": "Eks Irjen Kemendes Divonis 1,5 Tahun Bui Kasus Suap Auditor BPK - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWQ1UklDVG14MHhTNWt5VUQ0ZmpyTkFkdUQ1UEg0Q1Zuc0tLaUJydFZtZ2tGNmc5WHRRdWFzSldnYU5mNTRuNVVLQWxkcERTOFM5eGlWMy00TE1HdE1DejZiRlYyQlc1QmdsYWliZjAtWTFpWU9STktfUUxYSVZEX19JRnZnWmozeDhpWmhfampJYlFYS1J0UlJROERoNHdVdlRBV3NB",
+    "source": "detikNews",
+    "pub_date": "2017-10-25T14:00:00+07:00",
+    "desc": "Eks Irjen Kemendes Divonis 1,5 Tahun Bui Kasus Suap Auditor BPK&nbsp;&nbsp;detikNews",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
