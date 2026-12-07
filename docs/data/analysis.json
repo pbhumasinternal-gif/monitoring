@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07 07:39 WIB",
+  "last_updated": "2026-12-07 08:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2280,
-  "dominant_topic": "Dana Desa (825 berita), Kemendesa PDT (530 berita), BUM Desa (492 berita), Daerah Tertinggal (433 berita)",
+  "total_checked": 2281,
+  "dominant_topic": "Dana Desa (825 berita), Kemendesa PDT (530 berita), BUM Desa (493 berita), Daerah Tertinggal (433 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -22,7 +22,7 @@
         "title": "Jalan Rusak Mencuat dalam Reses DPRD Tasikmalaya, 58,03 Persen Dana Desa Disesuaikan - Lintas Priangan",
         "source": "Lintas Priangan",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x90, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_issue": "Jalan Rusak Mencuat dalam Reses DPRD Tasikmalaya, 58,03 Persen Dana Desa Disesuaikan&nbsp;&nbsp;Lintas Priangan..."
       },
       {
         "title": "Jalan Daerah Masih Tertinggal, Konektivitas Ekonomi Terhambat",
@@ -46,7 +46,7 @@
         "title": "Dana Desa Pusaka Rakyat Disorot: Rp313 Juta Penyertaan Modal BUMDes Dipertanyakan, BLT pun Menuai Keluhan Warga - Bela Rakyat",
         "source": "Bela Rakyat",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x90, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_issue": "Dana Desa Pusaka Rakyat Disorot: Rp313 Juta Penyertaan Modal BUMDes Dipertanyakan, BLT pun Menuai Keluhan Warga&nbsp;&nbsp;Bela Rakyat..."
       },
       {
         "title": "Tahanan Kasus Korupsi Dana Desa di OKU Selatan Meninggal, Ini Kronologinya - Radarbangsa.com",
@@ -99,7 +99,7 @@
         "title": "Enam BUM Desa di Banyumas Terima Penghargaan - RRI.co.id",
         "source": "RRI.co.id",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x90, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_achieve": "Enam BUM Desa di Banyumas Terima Penghargaan&nbsp;&nbsp;RRI.co.id..."
       },
       {
         "title": "Apednas Makassar Gandeng Kejaksaan, Perkuat Pengawasan Dana Desa dan Tata Kelola Kelurahan - Mediasulsel.com",
@@ -117,7 +117,7 @@
         "title": "BUMDesma Baros Sukses Panen 50.000 Ayam, Mendes Yandri Turun Langsung Ikut Menimbang - Harian Muria",
         "source": "Harian Muria",
         "topic": "Kemendesa PDT",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x90, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://fo..."
+        "core_achieve": "BUMDesma Baros Sukses Panen 50.000 Ayam, Mendes Yandri Turun Langsung Ikut Menimbang&nbsp;&nbsp;Harian Muria..."
       }
     ]
   }
