@@ -65,6 +65,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "af4fe1ad857c",
+    "title": "Diduga Kelola Dana Desa Tak Libatkan Bendahara, Kades Pasir Putih Konkep Ditahan Kejari Konawe - Tribunnewssultra.com",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaFJ2Zks4OTFIN0JmeVdlV1VPTGNWZk9DTkFBQ2dFR1M2cnhPMFNzZldXQjJNNm82bUY1ZHctU2hkRElRUlYtemllWGdhMjZ1ZmJHby1ISmpSQUs5X19mM2ZSRW54NmxEZllUYzNidm5GX2c5NGQ4VVF4ckRQaHRZRzQzQ0NmZVdlVGUybU5pTW9vdmtpNmhzSkhfZzhIWjZ0dDVRVlFSZE9qSTBfOEFPVnV4cGMyWVBXWjFWOWlhaUc4LXE4YWZ4cC1rQi1XdTk5ZGc",
+    "source": "Tribunnewssultra.com",
+    "pub_date": "2026-12-07T20:18:47+07:00",
+    "desc": "Diduga Kelola Dana Desa Tak Libatkan Bendahara, Kades Pasir Putih Konkep Ditahan Kejari Konawe&nbsp;&nbsp;Tribunnewssultra.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -4,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "f3838c71f7e1",
     "title": "Berita Terkini Harian Kopdes Pakai Dana Desa Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92THVtYjVXSzlEak9TelJFTFJKMUtMYzg3dXd4b1daUDh5WGpuR3RJTTJKdjBsYk5uTUVZMUx2enVnTl9GWlY5bmNpQVR6dmZQbjhEUURhTkg4X0tfcXc",
@@ -133375,6 +133388,19 @@
     "desc": "Kejagung dan Kemendes PDTT Teken MoU Koordinasi Tugas dan Fungsi&nbsp;&nbsp;detikNews",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5af82f56b78b",
+    "title": "Bumdes maju, Umbul Ponggok miliki wahana baru - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTzNKb18weEJGeWoxYW52SVk5bkRMZ3hDdll4bWNfenFGMGFqMUFRLWYxTWNOVENBR2c0dUxDZGNTSzFYdWZEbmw3Z183TjlrWnEweUo2QTBhNS1yalJCdGtIOXhfQXQwZXdVZVdkQ3RMVkhwSEIxQnpqd2d0SEJMSnp0djhIbWUwaUp4S09OQXl2LTN3UEhFSG1RWm5Gb05zV2NUS2pWOGc0SDhUcDBfX2g2V2pScUd5VVlPbDNNQVJvRjUwTFR2ZDl5WWlDWGZOZHNuNFBZRDV0MWIxZkk5dkZaa1ZhRVNCS3J6eQ",
+    "source": "ANTARA News",
+    "pub_date": "2018-03-07T15:00:00+07:00",
+    "desc": "Bumdes maju, Umbul Ponggok miliki wahana baru&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
