@@ -52,6 +52,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "05c9472e7c9e",
+    "title": "Inspektorat Aceh Timur Panggil Keuchik Terpilih Gampong Tualang, Tegaskan Pemeriksaan Tindak Lanjut Audit Dana Desa - Suara Indonesia News",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3RPTU4xVzVrQVBqUUlpTEE4emNpUjlXZ0VQWTNNS2F4bXZTUDd2dFBsdFpSVVgyZng1WDQ4ZXBmZTZ2UW9UbjlBZDlrLWE1Y1dsV25PSF9pZG1vZ0VibkZCMS1ETldVaXpDUi02cXNUNGJDOU9VSHhDMjZQNU1ZX19pRm54aVFDN19RU3JPV2pvTS1TZWhhNG5aWEluLXJ6MmF4Mm55Zk9NTDF0SEJ4b0dwV0RpMjdMX09sNnJxdm5rTUFyYjBELU91cG5oTDg3U0gtSU1Hdks0RTVVVi1CbA",
+    "source": "Suara Indonesia News",
+    "pub_date": "2026-12-07T20:26:33+07:00",
+    "desc": "Inspektorat Aceh Timur Panggil Keuchik Terpilih Gampong Tualang, Tegaskan Pemeriksaan Tindak Lanjut Audit Dana Desa&nbsp;&nbsp;Suara Indonesia News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f3838c71f7e1",
+    "title": "Berita Terkini Harian Kopdes Pakai Dana Desa Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92THVtYjVXSzlEak9TelJFTFJKMUtMYzg3dXd4b1daUDh5WGpuR3RJTTJKdjBsYk5uTUVZMUx2enVnTl9GWlY5bmNpQVR6dmZQbjhEUURhTkg4X0tfcXc",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-07T19:59:30+07:00",
+    "desc": "Berita Terkini Harian Kopdes Pakai Dana Desa Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "453908c3ad14",
     "title": "Pengumuman Hasil Seleksi Administrasi TPP Kemendesa 2027, Cek Link dan Cara Melihatnya - infotoday.id",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3RiT3lwY2RZNWUzalBDZ2F0VDBKeFI0TUZ5SHNWenhieDlyNzRXN0RFZFVFQTFMMlU5ZUsyMUc4Z2V0d1F1ZnNtRjNHM3lkUnk4eHlmVWlEWDU3Q0liM0JOa2duMlhrbXhGcFJ0a1pITjBOWXY1ZkNPWXhUYnZjb3BIcFpNUUIxcUwzLWdHQjJNZzlKOGFHQnYycUt3bHdpaTBDTXZ4VlhuRU05TFZJ",
@@ -134075,6 +134101,19 @@
     "source": "Kompas.com",
     "pub_date": "2017-08-16T14:00:00+07:00",
     "desc": "Irjen Kemendes Didakwa Menyuap Auditor BPK Rp 240 Juta demi Opini WTP&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c42506a7bf05",
+    "title": "Foto : Uang Suap untuk Auditor BPK Hasil Patungan 9 Unit Kerja Kemendes PDTT - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkRic09DS29zQ3gteTZfSXpDRERrU1o4d0o0bzlaWGMtNjI2a1lNaGN5eTdtZUlzWWp0YUwwMHVNNnUtbEhwWGhkcGVaM2NJRTBYdW16TTM1aS1qd0htX0ZadlZ0VDJicTdCRjhPeUpCRHJfSlZJZkNIUTFqZHdQVEdYM2lRdjFmSVZzRmdkMnJnbG5RcVdGNVBOeUdzYWk5RGtqVGlUQVFXc2NXUkZsbkFmdTVzakptbVdpQXBPWHk",
+    "source": "Kompas.com",
+    "pub_date": "2017-08-16T14:00:00+07:00",
+    "desc": "Foto : Uang Suap untuk Auditor BPK Hasil Patungan 9 Unit Kerja Kemendes PDTT&nbsp;&nbsp;Kompas.com",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
