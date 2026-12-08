@@ -13,6 +13,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "a06fcf2b60eb",
+    "title": "Kemendes PDT Sebut Makan Bergizi Gratis Wujud Intervensi Penanganan Stunting - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVm5DNUxWT29XcGZLd3VNSWRveHFYQ215TklXN1JzU0hERk5Jamo3SDFqWU5fZnpqV1ROOXozcHdzQ09Mal81ZE82eGVUaTNJNWNjQ1htY2pmeGF4aHVXS3ZfdlJ4dVItZmdIYV9wVzJTY21BdmtUZEFHLXYxSVYyOFFDSk5OaFRSd1NWbXcwbGNhRWx3by10V2lQT1EzRlZvQkJUV1BtUWlCNGZlNHl2TWpVQjB0THpD",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-08T08:38:34+07:00",
+    "desc": "Kemendes PDT Sebut Makan Bergizi Gratis Wujud Intervensi Penanganan Stunting&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a7bd092fb287",
+    "title": "KPU Gandeng TNI-Polri Salurkan Suplai Logistik Pemilu ke Wilayah 3T dan Rawan Konflik - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb2ZpZmRvVFNkNWVGbWJ5NDl5am5nbkZORzZ6RU83aUtyQWE3OWY0SS05QXpxeVd3V1N6SVBkby1FZ3RQekJaNVRWYTRMMnBzOGVPdHZiN0RkQmYwMmZTYUtMWWNEMGdiNXJ5N1ZtSUFDV0JsaUJBTm1nR3J0N0RkRUtBV3FLYnZtRld3SkJmVmh6anMzTWt3WnI0aVBReW43U2dZTFJ4MGppTzJyMzlldWFTU0FsX0NrbkVjSjI5aF9RTzlk",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-08T08:31:31+07:00",
+    "desc": "KPU Gandeng TNI-Polri Salurkan Suplai Logistik Pemilu ke Wilayah 3T dan Rawan Konflik&nbsp;&nbsp;Tribratanews",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
     "id": "f6d4a93f40c9",
     "title": "Diduga Korupsi Dana Desa 2019–2023, Kades Pasir Putih Konkep Dijebloskan ke Rutan - Pena Faktual",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmdvc0I2d0hMODc2SzZFektRZ2VSeXZ4ZmxpVW51VnJwLVUtT3RWM21GQ0YwNkJXWF92QkE4c1pidHBDcWxSa1ZWeVpxWUhBcFlEajdHaVBENVFTTU1HWUUwWDBFUlQzZUVfeDdpcC1zUFdPaUFtd3dtcjlYdEdINkIxQmxPTGNtNmFfX1Rnak45VGZBb0xjYnpjLXhlT0tiNWtmT0lXOWs",
@@ -118337,6 +118363,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "65b590517365",
+    "title": "Arang batok kelapa Bumdes Desa Uling tembus pasar global - ANTARA News Sulteng",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmtTRnBFTTRDQTVROC0tTGFrNjdjaVNrZmNnMndQSE9fMGJtRXNJcmFzbndoNldhT1BzMnhTSktnX1M1a1hhMFBGdlFCdFUxYjBaWjNBOVZlZTlZbGx6YVB6TXZTR2dHQklGd0RMb0Vnbk81RnZLdzBzeUQ4dnI2QllwY0ZzbWZKcFpoOWozX3hIeThXbG4zaDJSX3VXeWhnOHd3",
+    "source": "ANTARA News Sulteng",
+    "pub_date": "2024-08-12T14:00:00+07:00",
+    "desc": "Arang batok kelapa Bumdes Desa Uling tembus pasar global&nbsp;&nbsp;ANTARA News Sulteng",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 3,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "2c64b9af622a",
