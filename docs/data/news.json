@@ -312,6 +312,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "184e900bd661",
+    "title": "BUMDes Pasarkan Tempe hingga Sayur, Desa Banjarsari Jombang Raih Juara",
+    "link": "https://jombangbanget.jawapos.com/desa-kita/2612080014/bumdes-pasarkan-tempe-hingga-sayur-desa-banjarsari-jombang-raih-juara",
+    "source": "Jombang Banget",
+    "pub_date": "2026-12-07T16:19:00+07:00",
+    "desc": "BUMDes Banjarsari Sejahtera Barokah membantu pemasaran produk warga, mulai tempe hingga sayuran. Inovasi ini mengantarkan desa meraih penghargaan Unesa.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4691e88b33b8",
     "title": "Kemenkop: Lebih dari 30 ribu Koperasi Merah Putih selesai dibangun",
     "link": "https://www.antaranews.com/berita/5904095/kemenkop-lebih-dari-30-ribu-koperasi-merah-putih-selesai-dibangun",
@@ -110846,6 +110859,19 @@
     "desc": "Aturan Lengkap Pembiayaan Kopdes Merah Putih, dari Pinjaman Himbara hingga Alokasi Dana Desa&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f23a4c737740",
+    "title": "Pemkab Manokwari sesuaikan harga pembelian beras ASN di BUMDes - ANTARA News Papua Tengah",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFNjLVN4YndUM1ZRUEpka2VpNlprMDdLTTN4TGxoNXFqR0lwbENBdVlUS1lBWWtUM0kwOHQ0dGRmd1p0SUw0bEplWmVwVmZaQ1FjV1dyRkJmd1prQU5FNUhxdUJIRjVVTEt0TXYwZmNGVjk0SmYxNVduVHoydVVtT0hZQjFiajhTTEhWRTNQOWJBUnVoRTZVbkIxWEZUQTAyWnZJVldNamUwclJXY00w0gG0AUFVX3lxTE5VU3p1LXN5amRpRV9fNlBUTW1HeTdWUnl3VEVXdkJXaDdrb29xcWFsNmpKdkdQV2g3bmN2eURqRzctS19qNUtsRU5PMXlRSzJ0N1B5Zm9ybU5VOUVZWl9MeVg1T2JCSFVudG1fLWdaQUQxOXlKdkt1TTFJaEZQaW1TektHUXdoSG1GcC1PdDUtQWJWYzEzYU9SWVlmUnZpaTZYaEhOcWxRYV9MbzhDbGFRYWthdA",
+    "source": "ANTARA News Papua Tengah",
+    "pub_date": "2025-08-14T14:00:00+07:00",
+    "desc": "Pemkab Manokwari sesuaikan harga pembelian beras ASN di BUMDes&nbsp;&nbsp;ANTARA News Papua Tengah",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
