@@ -130,6 +130,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "f69cc04916e8",
+    "title": "Kumpulan Berita menteri desa mendes pdt yandri susanto - ANTARA News Jambi",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vc2hRRmlCbUdhdmlJejhWZVYxMjJtdk5YdmRmQmRVeEdkQ1JQZ2VuQ2xTQUs4X0RUVkx4NTBDRWY1MWM5ci1kRS1vaGhiZmRUY28zV1k4LWhpekNDcWJPd2xDeE9jZE5oU0lwSTM5REswTWxVMnM3WE5adHJBUQ",
+    "source": "ANTARA News Jambi",
+    "pub_date": "2026-12-08T15:31:22+07:00",
+    "desc": "Kumpulan Berita menteri desa mendes pdt yandri susanto&nbsp;&nbsp;ANTARA News Jambi",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ad9089c7f84c",
     "title": "PSO angkutan laut 2027 diarahkan perkuat konektivitas wilayah 3TP - ANTARA News Sultra",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONV9NUUJsemo4aGxyQXlzekt2aXQ0enZPWjVVUFo3TzRVa1cyZkxLNkgyVDlVVG5OSkpMZHRIS2lVQ0h5OFoyZnlrbU16Vk5jN1Z5cWI0dHdkNkFINnp6VVBTUkpieVFoaklzYzhqbUJhaVpLTm5CVjhZSmdLeDNFaEgyQm9yeWd4RjNJYndXclZUNFFRM2lZMXVPVWdJU09GamhxV1c5NEtqWEx3T0E",
@@ -127229,6 +127242,19 @@
     "sentiment": "negatif",
     "sentiment_score": -14,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "cb1330886821",
+    "title": "Anggota DPR RI Dapil Ponorogo Bawa Rp 30 M untuk Bedah Rumah hingga BumDes - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajYxR0JmRGMyVWgzUEdjT3l4UV9aNnktRF9UZmJhV3RGN19LOENmSnh3dW9nbzBvVENfbXFlLVo3N1FaaUZuTkg0c0J2T1A4VlVBMWp4ZHJiTXVaT19LY1dpMDBkZzNveGZwZk84OUJlaHpSbi1lOFdhdkwtbFhfMl9hMkNhTFgzdk1falBJbjJsV0R6aXVWOHBTbjBIVklQZGVkRnoyMzkwZ0dVNU92MUd0NWJJakdxclRF0gHAAUFVX3lxTFB3Tkt4OGp1WE11a0xXekp5LWJqNmtfX3FRakR1d3c2QWFxZVBIdUtiRXNRdjM4QlowMDF6NnJDNkwzRVRzUjZGWEVtRUNzc1RTTThqcWZ5SC1HS2F1Y21aR1JUbF85TW9WTkJ5d01BRWpveUhtWjdQQ2NHaWZGTGRZVE14TlMzR3dsUWxKOHYySXI4V1J2NVIyb0lta243ZXB6NWpER0ZkakdMREpUZFY5RDk2NDM2OGZ4V1VGYWFJcg",
+    "source": "detikcom",
+    "pub_date": "2022-02-19T15:00:00+07:00",
+    "desc": "Anggota DPR RI Dapil Ponorogo Bawa Rp 30 M untuk Bedah Rumah hingga BumDes&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "a50433f3a67b",
