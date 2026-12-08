@@ -1,5 +1,18 @@
 [
   {
+    "id": "cea6c3bc8628",
+    "title": "Camat Bataguh Pimpin Monev APBDes 2026 di Desa Terusan Baguntan Raya - Berita Seputar Borneo",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzgxUlpDMTRXTVI5QWp3STAtaG1FenZuU3F6cUs1Zm9IUGRRYTZ0aGRTVmdCQ25RVFNtVG1POURtRE1ld2dlLWpCdExVMG0yNjUzVjVMRl9mcW5UbnRsOGNBU3k5aTRrQ3J3Q1cxV2Fzb3h5X1lkWE0yeFpWbTl1UUF5c1FZQzRRS1IwY0piaFp5OUN5SzVJVTVfS2JmNi11ZU1tX01pa24zMk5JY01v",
+    "source": "Berita Seputar Borneo",
+    "pub_date": "2026-12-08T22:31:00+07:00",
+    "desc": "Camat Bataguh Pimpin Monev APBDes 2026 di Desa Terusan Baguntan Raya&nbsp;&nbsp;Berita Seputar Borneo",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "cd78dac5af0f",
     "title": "Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke Jepang",
     "link": "https://www.antaranews.com/video/5908087/kemendes-pdt-bantah-isu-pungutan-rp80-juta-untuk-beasiswa-ke-jepang",
@@ -531,6 +544,19 @@
     "sentiment": "negatif",
     "sentiment_score": -6,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "d411bb2a281b",
+    "title": "Plt Bupati Kuansing Muklisin Ajukan Sejumlah Program Pembangunan ke Kemendes PDT",
+    "link": "https://pekanbaru.tribunnews.com/riau-region/1124157/plt-bupati-kuansing-muklisin-ajukan-sejumlah-program-pembangunan-ke-kemendes-pdt",
+    "source": "Tribunpekanbaru.com",
+    "pub_date": "2026-12-08T07:44:00+07:00",
+    "desc": "Upaya yang dilakukan Plt Bupati Kuansing, Muklisin yakni menemui Wakil Menteri Desa dan Pembangunan Daerah Tertinggal RI, Ahmad Riza Patria ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "3ff1cf7a9b18",
