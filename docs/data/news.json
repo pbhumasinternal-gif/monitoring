@@ -1,5 +1,18 @@
 [
   {
+    "id": "f001c45954cf",
+    "title": "Usaha Penggemukan Sapi BUMDes Muji Berkah Desa Margorejo Kendal Kebanjiran Pesanan Luar Daerah - Joglo Jateng",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWJ6X2VIQ1FFRGRoX05VSU9rY1YxVnJSN3JKdm5NREIxblpVSHhhc0preF9Qc0VzZm0wUml2dlB2eGQ1c3J3R0ZEaExSM1g3cUhyam01VFJqMTBRemkxSmxIX0hOQWRsUnkyT0I0QnJreG9KVHZwR1VsdnRDT25ycWYwZXloSjdoR2JsSTU4UDk0SV8zQlc4bWpBZnp3YWI1M3dRZWRmbGhpN3hiNDRQZnp1am9aVlgtbDVVTlhweEtncjRxWmRuU3JR",
+    "source": "Joglo Jateng",
+    "pub_date": "2026-12-09T08:40:36+07:00",
+    "desc": "Usaha Penggemukan Sapi BUMDes Muji Berkah Desa Margorejo Kendal Kebanjiran Pesanan Luar Daerah&nbsp;&nbsp;Joglo Jateng",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7f2e5ce07cd0",
     "title": "Kemendes PDT Bantah Isu Pungutan Rp80 Juta untuk Beasiswa Jepang - CaraPandang",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzUzUHFtZDBUaHJ2anBRdU0wbzUwVWF5Y0FWaHJORzlrN2RpWE1sRVdNdnpsUzBsMnJxdkYtZXBoTUlCUW92S29LeFpJeUViOUNRUGpLNEYxSmJHTlVRQjc3ckxEUmVhd3hlNFJ2QURjVnZrTWlwT0Y3cXU1cUQ2QTBzdkZjZWhzRUUyZUJDV0VZaDhQQ0p2enJ5MjNtRkU",
@@ -91,12 +104,38 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "0cdf06ad278f",
+    "title": "Komitmen Hadirkan Layanan Transparan Bawa Kemendes PDT Raih Peringkat Ketiga Badan Publik Terbaik",
+    "link": "https://www.tribunnews.com/kilas-kementerian/7922496/komitmen-hadirkan-layanan-transparan-bawa-kemendes-pdt-raih-peringkat-ketiga-badan-publik-terbaik",
+    "source": "TribunNews.com",
+    "pub_date": "2026-12-09T01:12:00+07:00",
+    "desc": "Kemendes PDT meraih peringkat ketiga Badan Publik Terbaik 2026 berkat komitmennya terhadap keterbukaan informasi dan peningkatan kualitas pelayanan.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "24f289c1a5f7",
     "title": "Ditanya Soal Dana BUMDes Rp99 Juta, Kades Maju Belum Menjawab - KLIK7TV",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjN2X0lCTDVKaFNsOE43TU5YdXl4cmVMbWhUcnQ5Z1BBZWdXZmlxamt3eVlSS1pzUk1Hb0Ftc2JvUWhZUi1tOEZESEVael9WZk45TjcxMTdtV3BOLUk4emVtdmJNYjg1QVI3MzZxd3loc01ZU1ZId0VPSkRUeTJCQWEyZXNjVlM2cl84",
     "source": "KLIK7TV",
     "pub_date": "2026-12-08T23:50:14+07:00",
     "desc": "Ditanya Soal Dana BUMDes Rp99 Juta, Kades Maju Belum Menjawab&nbsp;&nbsp;KLIK7TV",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "15350bb1588a",
+    "title": "Gubernur Syamsuar didaulat jadi Pembina BUMDes Riau",
+    "link": "https://riau.antaranews.com/berita/307049/gubernur-syamsuar-didaulat-jadi-pembina-bumdes-riau",
+    "source": "ANTARA News Riau",
+    "pub_date": "2026-12-08T23:01:00+07:00",
+    "desc": "Selama kepemimpinannya, Gubernur Riau (Gubri) Syamsuar konsisten dalam kemajuan ekonomi desa, yakni melalui Badan Usaha Milik Desa (BUMDes) dengan Bantuan Keuangan Khusus (BKK) ANTARA News riau 1 ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
@@ -723,6 +762,19 @@
     "desc": "Berita Video - Efisiensi Dana Desa 2026, Pembangunan Fisik di Desa Terhambat&nbsp;&nbsp;RRI.co.id",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8fdd42a4211f",
+    "title": "BUMDes Tampung Produk Hasil Wirausaha Warga, Desa Banjarsari Jombang Raih Juara - Jombang Banget",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVBUUVdEbUFaNGlnbE9WV3ZqOTRtME8xbDMtRGFZMjFKdExtVWx1NmNKVFByLUI4U2xOelR6LU1KQUcxRmdUblVqZmlwdk1VRmdSVktYa3NlQ1JveW5WZkVBZjlDNnF4QjZmWGpVemhjTFZtMW5rMTRlM2FWRUp2Ymd5eWl0aDhRTXA3UjhTVkNxSnJiOFpzdWttQW5sOG9GSHo0OHI3TTBfS3BtYmZ1aHJabTBRQXdSNmw0elliaXRYRmloMEQ5aEpaZzFWZ9IB0wFBVV95cUxPRzI1U3VCS2VjZE5WTXo5MENsYUpMQTZabGJtU0hoQmItX25VR1dRQVdiMDJvQUV1YVpwcDc5Mm5jejUwa2dIcDljekxneFJFb2hlSlhGWFAxOVRJT3BZTXVQQ0VYTXljTHVEZnp2YlR6RkZ4Tm1KdUZyekpRM28xSU40Y25ZenphWGpuUVJfZTFvenBuWHZaMmdsYmNOVUc5ekRHNVpjU0RabnoxM19KQkZKQU9QWWtQSF9DYkVpMjBCNkVKWWtFU1NObGpVdXg4UWh3",
+    "source": "Jombang Banget",
+    "pub_date": "2026-12-08T07:18:10+07:00",
+    "desc": "BUMDes Tampung Produk Hasil Wirausaha Warga, Desa Banjarsari Jombang Raih Juara&nbsp;&nbsp;Jombang Banget",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -110298,6 +110350,19 @@
     "source": "Kompas.com",
     "pub_date": "2025-10-20T14:00:00+07:00",
     "desc": "Wilayah 3T di Maluku Terima Penyaluran BLT Via Pos Indonesia&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "031d69d11ccd",
+    "title": "Foto : Wilayah 3T di Maluku Terima Penyaluran BLT Via Pos Indonesia - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFM5ZGFiQmNVQUtKNmNzcTdCUHJaNzBIOFI5dXZlcXFiZnlHRHItYnZyNmF1Q183c1FYdDdJWkF6WmJLbnNfMkhFMFFfWjVEa01BS1FyZC1BQVZfZjYxWGhEdTk4QVpGRHlvVjVIMEc5aXRNU0lnTV90S3h6SktRblZ4UHdDbGJteU9wRXhtaFluTVlnWXhfU0FkWUhIak53UjRGdjNMc05MelJwWnlRMjZfa3hXUQ",
+    "source": "Kompas.com",
+    "pub_date": "2025-10-20T14:00:00+07:00",
+    "desc": "Foto : Wilayah 3T di Maluku Terima Penyaluran BLT Via Pos Indonesia&nbsp;&nbsp;Kompas.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
