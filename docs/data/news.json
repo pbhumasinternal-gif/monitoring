@@ -1,5 +1,18 @@
 [
   {
+    "id": "9c4004d1eb1b",
+    "title": "Staf Pemerintahan Kecamatan Busungbiu hadiri kegiatan Bimbingan Teknis (Bimtek) Aplikasi Sistem Keuangan Desa (Siskeudes) Versi 2.9.0.1 Tahun Anggaran 2027 - Kecamatan Busungbiu",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQV0JaZ2tOWWo5d2NUQXYxV3ZoZEJ4R20tY1hab0FRenpRUDVQWGc2WHNJeHBHbkwyN0FFa0UxVWJEdmhrUWF3UWk4dGQ4aFZUSkZ1Z25KWHRpenN4TGRrVXFNdHVmckkwOUxFOExRWGwwZFBZTEhxQXpqUGliSUo2Z1hyYUlYZWNMZG00UUF6ZTZuTHU5Ny1GV3ZwS2FqOEUtMERyMzBtMzl1bkxCcUd3NnpTdnFQajdIQVh1UVY5QzA2eHRJTzF5MmpFZXpPOVNWS005eHRDLWhDQ01nNWwwcnJ0OWt5Vk4zZ2RkWThraUxMMnV6SUVLQkFFZjJLZkcxa0hEMVE1RHBGa19FNUJsNlk2cUZVUWRFeV85VDd6TXY3TldWTFFwOEp6d3NSdmZuT0llQTBR",
+    "source": "Kecamatan Busungbiu",
+    "pub_date": "2026-12-09T16:40:35+07:00",
+    "desc": "Staf Pemerintahan Kecamatan Busungbiu hadiri kegiatan Bimbingan Teknis (Bimtek) Aplikasi Sistem Keuangan Desa (Siskeudes) Versi 2.9.0.1 Tahun Anggaran 2027&nbsp;&nbsp;Kecamatan Busungbiu",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "715a6f813789",
     "title": "Mendes Yandri Dukung Program Budi Daya Ikan Tematik - TVRI News",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaW5XZ0lyNDM5MER1RktkUnhoYm05SnB1N3JFeExUcGIzcmlEVU1vcnRtbWZLaTFwT2x1d3J5dHRJclpBSU1Gb3MtZ0RvU2tUUnAxOVdiZDBlbXZBVVJsVTJqMElyNW9BRUhoWjByd0l3UVE5RTF3azVfTGI3dG1lU0w3VGFHUm4xYUZUYVRJOVFUcnlZVm9XcDZLRTY",
@@ -364,6 +377,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "8cd43fc2f4d0",
+    "title": "Kemendes PDT Percepat Pemenuhan Kebutuhan Dasar Masyarakat di Daerah Tertinggal melalui Penguatan Infrastruktur dan Pangan",
+    "link": "https://www.pantau.com/nasional/384491/kemendes-pdt-percepat-pemenuhan-kebutuhan-dasar-masyarakat-di-daerah-tertinggal-melalui-penguatan-infrastruktur-dan-pangan",
+    "source": "Pantau.com",
+    "pub_date": "2026-12-09T08:12:00+07:00",
+    "desc": "Kemendes PDT Percepat Pemenuhan Kebutuhan Dasar Masyarakat di Daerah Tertinggal melalui Penguatan Infrastruktur dan Pangan ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "0fada2d32773",
     "title": "Potensi Desa Paledah di Pangandaran belum maksimal, peran kades dan BUMDes dipertanyakan",
     "link": "https://www.msn.com/id-id/berita/other/potensi-desa-paledah-di-pangandaran-belum-maksimal-peran-kades-dan-bumdes-dipertanyakan/ar-AA2jb3f7",
@@ -453,6 +479,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
+    "id": "25c2f6b966b4",
+    "title": "Kemendes sinergikan BUMDes dan Kopdes tingkatkan ekonomi desa",
+    "link": "https://www.antaranews.com/berita/5909767/kemendes-sinergikan-bumdes-dan-kopdes-tingkatkan-ekonomi-desa",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-09T01:56:00+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) menyinergikan peran Badan Usaha Milik Desa (BUMDes) dan Koperasi Desa (Kopdes) Merah Putih ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "d463bfdb4852",
