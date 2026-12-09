@@ -39,6 +39,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "e02e769372c8",
+    "title": "Kumpulan Berita Menteri Daerah Tertinggal Paling Banyak Di Papua - ANTARA News Sumbar",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1d2RG9EZHkwemVsTVJvT0hscHg3cDFkWHMyazFsY2tSTHRXZTlSV0Z6MUg2U1lFSTlOUk1BR3hMVXhpNFVjUGJrdWVWcmo2X2pSNFluR3F4d1VYTG9qTUF3SGFqYmw2ZkFjTVdEcTVIeWo3WWJzRV9FVUF2V2c0dFFBMTMyMFZmZ0pMUFRR",
+    "source": "ANTARA News Sumbar",
+    "pub_date": "2026-12-09T19:36:52+07:00",
+    "desc": "Kumpulan Berita Menteri Daerah Tertinggal Paling Banyak Di Papua&nbsp;&nbsp;ANTARA News Sumbar",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "9f28ba00bdc3",
     "title": "Dana Desa 2027 di Aceh Barat Dilarang untuk Bangun Kantor Desa dan Tempat Ibadah - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjVQZlY2cWV2NXR4TjU3eUtZT090NWdDaWlmQl9PaEN4Rm1STDE3MlpiNm1PdzFsMTlMSDBkQ2hNdm43bWRhRWJPRkdUYkdWR28yd1hqMGJHbzJyOGVyWF91X25oc2QybDE5dzVaQ3N4MHJ6aVVZMVM1UFdzNk0xSlNxVG92OEhWT0c2Tmhoa2t1Vm1ESUdiRUM1czAzZ0Z2WVdadXFUVmNCbXNTWWlNcHZoU3pZci1SRlZMcjk3U1RGeVdjTWc",
@@ -622,6 +635,19 @@
     "sentiment": "netral",
     "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "3219899c2f75",
+    "title": "Anggaran Ketahanan Pangan Rp 160 Juta Tersisa Kandang Kosong, Ketua BUMDes Berkah Sepakat Nursari Bungkam: Siapa yang Akan Mengembalikan? - Teropong Indonesia News",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMnJnVUJOSHktTGtZazFLOEFEYm5UTWYtTUFBWjcydTFHNW14UWdUWnktTmc3VkJuVk1qT01oTkYxenhxN0tLZ1pBX05jNEtVUm1KOVBEZDVobDRfQjhJX3RWU2VUT3d3TkZPN3lyZkVYb2thd0E4SUtXbzE5NFB5V1FHdU13OFJUc1J1SVNDS3ZYN0xxNnRDTmZac2RQUEZzTjVjUjRkNUJPRVE4NjRnTkp6cVRvUHd1UmJZdnFKelNmTFRueXdjR3l1ckg3Sk1NeXc3NDd3RlQwQTIzcnp2WEJEeDBwYnUtUWxmVVVHMk9HYWxJMEdOSFlXbW0zMWZhYjJINVZ4ZlNfVks0Z0lSMFpn",
+    "source": "Teropong Indonesia News",
+    "pub_date": "2026-12-09T07:00:05+07:00",
+    "desc": "Anggaran Ketahanan Pangan Rp 160 Juta Tersisa Kandang Kosong, Ketua BUMDes Berkah Sepakat Nursari Bungkam: Siapa yang Akan Mengembalikan?&nbsp;&nbsp;Teropong Indonesia News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -3,
+    "sentiment_tag": "Sorotan Transparansi"
   },
   {
     "id": "0fada2d32773",
