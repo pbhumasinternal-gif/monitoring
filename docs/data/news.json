@@ -1,5 +1,18 @@
 [
   {
+    "id": "f920065430f9",
+    "title": "BAZNAS Banten dan UKP Presiden Kolaborasi Salurkan 1.000 Android TV untuk Masjid di Wilayah 3T - PPID Kota Serang",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmRLVERHUHFVZWNIeUpEMUU1SXJpcEp0TEUtWTF5bzYxQmJHNDdZb2Z0SE16YzFVMWk1TWZ6WDVFQ1hfbmV0OU84dlFxRlRVQkNfNGtEUXdUUmxqbHZHdXdfQzJTVVc0ZExhNFgyTnlqdXdzWXRaZ09uRGdyMjkwUXU1S3VWbkMzSVI0c3ZCVjJ4WVRwWXJzUTBWM0I2enFVMHpWVGhPY08tSlZONGRTcFJjd1NVOUNDYkJ5aGotMkxlanlSMXgxLTlFYUE5T1Fn",
+    "source": "PPID Kota Serang",
+    "pub_date": "2026-12-09T14:59:01+07:00",
+    "desc": "BAZNAS Banten dan UKP Presiden Kolaborasi Salurkan 1.000 Android TV untuk Masjid di Wilayah 3T&nbsp;&nbsp;PPID Kota Serang",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "70f06c9bb922",
     "title": "Pastikan Dana Desa Tepat Sasaran, Camat Katingan Hulu Turun Langsung Pantau 22 Desa - Berita Seputar Borneo",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDcxZWdGQldYTlpLUnNXVlFVVl8yUGtPWngyX0IzXzVpRFVnQ3lKSUFUbXF6ZEp6VXloMWliZk5qOVdXMjhaR05XRVM3cDgxZlZBVUFxcGp3UXZWVmlrSktvX2cxMkJxOV9lTGNTUlk2bmhQRVV0a0hLZmM4ZXppWWdBTnlpbXBLaTFtbFBaZUUxNWR0dEw3NXJLU3V3YTVoSnRTa2pZa21UY1YxU2hESXpQbDIyeGJ5RThGTEw1OUdGQQ",
@@ -58,6 +71,19 @@
     "source": "Infopublik Kabupaten Banjar",
     "pub_date": "2026-12-09T12:56:28+07:00",
     "desc": "Pastikan Akuntabilitas Dana Desa, Tim Kecamatan Karang Intan Gelar Monev APBDes 2026 di Desa Mandi Kapau Timur&nbsp;&nbsp;Infopublik Kabupaten Banjar",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f01c0a01b061",
+    "title": "Foto : Alokasi Dana Desa 10 Persen, Cukupkah? Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcHp3SGIwaTl1R294dXdDNEZWUmxBODNFS0REcGdtU1BPUzVMVVRiZUxIYlpEaTFqVV92X05qeUlVVUxHbDFFODFPeFAxODNHRlpfcVFwMllLRWNlbFhpYkx6Sjg3WURwelllbnQwTExmRDRkUTJXVGFvX3ZsR0hfMjJ2QUt1N2dGN0kwcVo4Y3lYVFR3XzJVdk0yNmRjSW8",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-09T12:49:23+07:00",
+    "desc": "Foto : Alokasi Dana Desa 10 Persen, Cukupkah? Halaman 1&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -310,6 +336,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0fada2d32773",
+    "title": "Potensi Desa Paledah di Pangandaran belum maksimal, peran kades dan BUMDes dipertanyakan",
+    "link": "https://www.msn.com/id-id/berita/other/potensi-desa-paledah-di-pangandaran-belum-maksimal-peran-kades-dan-bumdes-dipertanyakan/ar-AA2jb3f7",
+    "source": "Kabar Priangan on MSN",
+    "pub_date": "2026-12-09T06:30:00+07:00",
+    "desc": "BUMDes dan Karang Taruna bukan sekadar organisasi formal, melainkan memiliki peran strategis dalam mendukung pembangunan.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi Publik"
   },
   {
     "id": "7f2e5ce07cd0",
