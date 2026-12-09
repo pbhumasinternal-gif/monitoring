@@ -52,6 +52,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "2dc05eef8a7a",
+    "title": "Cegah Stunting, Pemdes Klabat Salurkan PMT Alokasi Dana Desa - RRI.co.id",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcDRKbjBTZEdpblNtU2gwZnZpSUViWXE4SU9RUTFaaVFOMjZMazVQc0J1WVZLVU5oLUJ5YWNzbm9oT21LTEdSOF9rV0dPYnE0QXB3Rm0zZ3ZiWHBEZDM3UXFsTUVKN3hfTExOS0hEX3I0aXY5UGRNaGZGMTFndGlxV054Zl9SM3pvdGJvUmVlMkRmd0hxbG1FT00yejh6NGtrczZKWA",
+    "source": "RRI.co.id",
+    "pub_date": "2026-12-09T23:26:00+07:00",
+    "desc": "Cegah Stunting, Pemdes Klabat Salurkan PMT Alokasi Dana Desa&nbsp;&nbsp;RRI.co.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Pemberdayaan Masyarakat"
+  },
+  {
     "id": "512ba673bc6a",
     "title": "DPD LSM Gmas Langkat Dampingi Masyarakat Desa Karang Rejo di Kejaksaan Negri Langkat Desak Laporan Dana Desa Segera Diproses - Buser24",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdW4tNXFySmI1c2M5dlpfdlNENmFzR0p1dnZIM3ZRcFhPRktORTlQenM2eXhpNUdwbjRXX0pxd2Q3aWloMlVpalA5Ukt0OUhBTnNRY1YxbXAxYkNzSTBLWHg2SnAxZlZMc2JpSm9VZThEU01MbHlBSjRSMXJxUkVpTXlEdkwxVDVhSUR5dmdqXzJqcVgyTHMyV3ZIMlc1U0ktNEttalFyTUJYT1JDbEhNNDhuTHRmeWp2MVM4b1JyTHVpZ3Nmc01zbC1HdlN2OFU0THlZQmpyalFnSTdtTjlodFktSQ",
@@ -63,6 +76,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8aef2c2cbdb8",
+    "title": "Kumpulan Berita ungkap mantan kades korupsi dana desa - ANTARA News Banten",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmZDN3YVYtdmpIZFJoZ3hnR0N5VHFNd3lRSFlpd3lXQVR0T2hlcVF5LTBhRzd3emdJWVloNk5JdjZ1Z3paNVVVTmRkVWZMaWkyWTNVT1MtSTQwcXU4U2E1X3JuODVqWkpVZDFFeF9XUzJlQXZ6RDMtQjhxTQ",
+    "source": "ANTARA News Banten",
+    "pub_date": "2026-12-09T23:18:59+07:00",
+    "desc": "Kumpulan Berita ungkap mantan kades korupsi dana desa&nbsp;&nbsp;ANTARA News Banten",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "52c54454ab4d",
@@ -297,6 +323,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
+    "id": "1181210a62d6",
+    "title": "PT Oddell Indonesia Evaluasi Uji Coba Hauling, Bersama Forkopimcam, Kades Dan BumDes di 10 Desa - Redaksisulut.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzFpUy1fLWxqcDg3eW92NE1UVVVibzJxUkZHNXlUbE8tXzdCR3FhR0lkNU5BUWZKLWROUEtxdnhpZC1VQU1sR1hpSElWY01pMmF2VVgwbXRmWWdRcmI5MFFuUmxRb1JGR2x3UnAtdmFzdVpHTEUzUnR0SkFTWUcyOHU2eWFuQnBtSUpLalpaemdGeUZTUEdyU0ZTQ3hnMTY2Yy1fZ2ZMN1c3b0RXM3Vzck4wbFB5Rl9VNU5B",
+    "source": "Redaksisulut.com",
+    "pub_date": "2026-12-09T17:42:44+07:00",
+    "desc": "PT Oddell Indonesia Evaluasi Uji Coba Hauling, Bersama Forkopimcam, Kades Dan BumDes di 10 Desa&nbsp;&nbsp;Redaksisulut.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7f36e96ccd40",

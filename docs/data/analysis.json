@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10 05:31 WIB",
+  "last_updated": "2026-12-10 06:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2333,
-  "dominant_topic": "Dana Desa (835 berita), Kemendesa PDT (556 berita), BUM Desa (498 berita), Daerah Tertinggal (444 berita)",
+  "total_checked": 2335,
+  "dominant_topic": "Dana Desa (837 berita), Kemendesa PDT (555 berita), BUM Desa (499 berita), Daerah Tertinggal (444 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -19,10 +19,16 @@
         "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
       },
       {
+        "title": "Kumpulan Berita ungkap mantan kades korupsi dana desa - ANTARA News Banten",
+        "source": "ANTARA News Banten",
+        "topic": "Dana Desa",
+        "core_issue": "Kumpulan Berita ungkap mantan kades korupsi dana desa&nbsp;&nbsp;ANTARA News Banten..."
+      },
+      {
         "title": "Dana Desa Dipangkas, DPRD KBB Sarankan Pemkab Bandung Barat Ambil Alih Perbaikan Jalan Desa - Satumedia.id",
         "source": "Satumedia.id",
         "topic": "Dana Desa",
-        "core_issue": "Dana Desa Dipangkas, DPRD KBB Sarankan Pemkab Bandung Barat Ambil Alih Perbaikan Jalan Desa&nbsp;&nbsp;Satumedia.id..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
       },
       {
         "title": "Cabjari Dumoga Ungkap Penanganan Dua Kasus Korupsi Dana Desa, Satu Naik Penyidikan - detotabuan.com",
@@ -34,13 +40,13 @@
         "title": "Kejari Bondowoso Tangani Sejumlah Kasus Korupsi, Dana Hibah hingga Dana Desa Jadi Sorotan - KilasJatim.com",
         "source": "KilasJatim.com",
         "topic": "Dana Desa",
-        "core_issue": "Kejari Bondowoso Tangani Sejumlah Kasus Korupsi, Dana Hibah hingga Dana Desa Jadi Sorotan&nbsp;&nbsp;KilasJatim.com..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
       },
       {
         "title": "Anggaran Ketahanan Pangan Rp 160 Juta Tersisa Kandang Kosong, Ketua BUMDes Berkah Sepakat Nursari Bungkam: Siapa yang Akan Mengembalikan? - Teropong Indonesia News",
         "source": "Teropong Indonesia News",
         "topic": "BUM Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Anggaran Ketahanan Pangan Rp 160 Juta Tersisa Kandang Kosong, Ketua BUMDes Berkah Sepakat Nursari Bungkam: Siapa yang Akan Mengembalikan?&nbsp;&nbsp;Teropong Indonesia News..."
       },
       {
         "title": "Potensi Desa Paledah di Pangandaran belum maksimal, peran kades dan BUMDes dipertanyakan",
@@ -53,12 +59,6 @@
         "source": "surabaya.kompas",
         "topic": "BUM Desa",
         "core_issue": "Bumdes Pamekasan Kerja Sama 4 SPPG Buang Limbah MBG di Pemukiman, DLH Bilang Dilarang var keywordBrandSafety = \"PAMEKASAN, KOMPAS.com - Badan Usaha Milik Desa (Bumdes) Desa Branta Pesisir, Kecamatan T..."
-      },
-      {
-        "title": "Kejari Bireuen Selidiki Dugaan Penyimpangan Dana Desa Namploh Krueng - AJNN.net",
-        "source": "AJNN.net",
-        "topic": "Dana Desa",
-        "core_issue": "Kejari Bireuen Selidiki Dugaan Penyimpangan Dana Desa Namploh Krueng&nbsp;&nbsp;AJNN.net..."
       }
     ]
   },
@@ -71,6 +71,12 @@
       "Menyusun rubrik khusus 'Kabar Desa Mandiri' di kanal media sosial resmi Kementerian."
     ],
     "cases": [
+      {
+        "title": "Cegah Stunting, Pemdes Klabat Salurkan PMT Alokasi Dana Desa - RRI.co.id",
+        "source": "RRI.co.id",
+        "topic": "Dana Desa",
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+      },
       {
         "title": "Kemendes perkuat pengawasan pemanfaatan dana desa agar tepat sasaran",
         "source": "ANTARA News",
@@ -111,13 +117,7 @@
         "title": "Cegah Korupsi Dana Desa, Kejari HSU Luncurkan Buku Saku Trilogi Desa Bangkit - Radar Banjarmasin",
         "source": "Radar Banjarmasin",
         "topic": "Dana Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
-      },
-      {
-        "title": "Transparansi dan Akuntabilitas Dana Desa, Desa Penyambaran Sukses Jalani MONEV APBDes 2026 Bersama Tim Kecamatan Karang Intan - INFOPUBLIK KABUPATEN BANJAR",
-        "source": "INFOPUBLIK KABUPATEN BANJAR",
-        "topic": "Dana Desa",
-        "core_achieve": "Transparansi dan Akuntabilitas Dana Desa, Desa Penyambaran Sukses Jalani MONEV APBDes 2026 Bersama Tim Kecamatan Karang Intan&nbsp;&nbsp;INFOPUBLIK KABUPATEN BANJAR..."
+        "core_achieve": "Cegah Korupsi Dana Desa, Kejari HSU Luncurkan Buku Saku Trilogi Desa Bangkit&nbsp;&nbsp;Radar Banjarmasin..."
       }
     ]
   }
