@@ -65,6 +65,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "52c54454ab4d",
+    "title": "Kumpulan Berita Bumdes Hadakewa - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WktZaDRjbFdJMXJkWUJ3QlY4STBLcTlSTHdmU0o0OGlDeXkwMVdkQktOV1ZZOExkUGRNeVlUdzF0N1ZabjhIUTJjMVhyVHp5QWttWTVSMHNlMkxqX3ZvSkxn",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-09T22:30:57+07:00",
+    "desc": "Kumpulan Berita Bumdes Hadakewa&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "359e0230113b",
     "title": "Pemdes Marga Mukti Gelar Musdes Pembahasan RAPBDes Tahun Anggaran 2027 - Media POLRI",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1JJeXc5OUQzMmZTN05zUVVET3Fyb2dpZThpZ093eFlRUEc3OHhIdTNORmxaN0hQVUZfWlUyTGQ5ZWt4aTJHdWNINHZxT3FvRnIwaUN2WWl5cS04S014Q0RVeUpvUEFYTHF2Q2d0SXh3LWRjbWNPdS0wSTExSVpHQXNWeGlTNXdFQVZIYUZaZ2tIT2RtVmtNMlpNNnVqdw",
@@ -374,6 +387,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f349cb37895f",
+    "title": "Empat Jurus Pemerataan Infrastruktur untuk Daerah Terpencil ala BNPPDT",
+    "link": "https://www.tvonenews.com/berita/nasional/482858-empat-jurus-pemerataan-infrastruktur-untuk-daerah-terpencil-ala-bnppdt",
+    "source": "tvOneNews",
+    "pub_date": "2026-12-09T14:00:00+07:00",
+    "desc": "Badan Nasional Pengelola Perbatasan dan Daerah Terpencil (BNPPDT) menyiapkan empat klaster program pembangunan guna mempercepat pemerataan infrastruktur serta - ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
