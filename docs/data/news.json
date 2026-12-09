@@ -1,11 +1,37 @@
 [
   {
+    "id": "359e0230113b",
+    "title": "Pemdes Marga Mukti Gelar Musdes Pembahasan RAPBDes Tahun Anggaran 2027 - Media POLRI",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1JJeXc5OUQzMmZTN05zUVVET3Fyb2dpZThpZ093eFlRUEc3OHhIdTNORmxaN0hQVUZfWlUyTGQ5ZWt4aTJHdWNINHZxT3FvRnIwaUN2WWl5cS04S014Q0RVeUpvUEFYTHF2Q2d0SXh3LWRjbWNPdS0wSTExSVpHQXNWeGlTNXdFQVZIYUZaZ2tIT2RtVmtNMlpNNnVqdw",
+    "source": "Media POLRI",
+    "pub_date": "2026-12-09T21:01:34+07:00",
+    "desc": "Pemdes Marga Mukti Gelar Musdes Pembahasan RAPBDes Tahun Anggaran 2027&nbsp;&nbsp;Media POLRI",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "8bca933d7326",
     "title": "BNPPDT Siapkan 4 Program Prioritas, Fokus Bangun Infrastruktur Perbatasan - detikNews",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZUFjTjhzZjJMRE9tTXg5aHp6TGk5T0RrS1BBTHk3OXdMdHFIdmpLNUU4TDM3UGlUdU03VllQS3lkQUwtWFhzbGV1X2IyX3luajlNWjdNcHhVSmlWX1hIdF8xUzAta0s1Zm1QZG13MGNYaU1QeE1RaU16RS1JcDRoY1Q3em92YnpwUm0tWkhWak1WU3lidDFaVnZoRlpGQ2JPUFFMaEdqc20yU3BWdjRoV3VB0gG3AUFVX3lxTFBqLTN1eDVCOVcwVkhQY0R2T1BqUXcwbVpSaFJha2h5YU5mUktZSTJRNjZmMDRoZEg4LWFOY0pNUGg5aWtJbG1nd3NXS1ZRMVR2VmFzWW45TUVNYjlRWjhvUFJPelItaW9tT2daMXRWWGpsVl90RDhJNlZJazBDbG52dWhMdXZnTzkyRHhaWV9NRGhpa0NKRklNUDhVdWJRRTB5UzJOWnlSZUZ4dDZiWnprWXV6UTF6bw",
     "source": "detikNews",
     "pub_date": "2026-12-09T20:08:22+07:00",
     "desc": "BNPPDT Siapkan 4 Program Prioritas, Fokus Bangun Infrastruktur Perbatasan&nbsp;&nbsp;detikNews",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "fe2f5ac1449e",
+    "title": "BAZNAS Banten Salurkan 1.000 Android TV untuk Masjid di Wilayah 3T - Radarbangsa.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONFFobTFfM1hPSThPN050VGhEdm85SGpUMWVhSEh2a3R6MjFxSnBhZlFUbDMwa1lQaVZ3M0ZBek9ZelF1ZDZEOTQ4bFQxY2k0bWVOdVB1THQtamxrUzhBNnZfWFpMSk8zcFR2QlBENnhfTGRDZFUzcTZSTnF0NDhaTGZqeS1oUlhCWEJPajFfQ3huWTlrY1NZNWF1eHZrUGJYeE5JSW5HWQ",
+    "source": "Radarbangsa.com",
+    "pub_date": "2026-12-09T20:02:00+07:00",
+    "desc": "BAZNAS Banten Salurkan 1.000 Android TV untuk Masjid di Wilayah 3T&nbsp;&nbsp;Radarbangsa.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
@@ -596,6 +622,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
+    "id": "130cf8fa1376",
+    "title": "BNPPDT Fokus Bangun Infrastruktur Perbatasan dan Daerah Terpencil",
+    "link": "https://www.metrotvnews.com/read/KvJCyQD8-bnppdt-fokus-bangun-infrastruktur-perbatasan-dan-daerah-terpencil",
+    "source": "Metro TV News",
+    "pub_date": "2026-12-09T06:03:00+07:00",
+    "desc": "BNPPDT menyiapkan empat klaster program pembangunan untuk mempercepat pemerataan infrastruktur dan pelayanan dasar di kawasan perbatasan serta daerah terpencil.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7f2e5ce07cd0",
