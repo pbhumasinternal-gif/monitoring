@@ -78,6 +78,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "4e5971445605",
+    "title": "Dana Desa Menyusut, Pemkab Kendal Siapkan Skema Bantuan Keuangan Khusus untuk Desa - Suara Merdeka Kendal - Suara Merdeka Kendal",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaG8wX3RaTkNLbzM3M09yNHJGRTEzRlZ1Q19BM3k2UGhQSjlPM2JoS0F1SmM4a0J1WldpcU1PQmdhRG43d1lUcXU5SzA4ek5DS2NwT0U1ZDQ5TWNfUUJZeHpHTWN3TUdLMDRrOENyekpuX052UFotNWlqZy1LOXZDSkZhSkttcWVwNHhqSUR6a2lXaVBfSFBRelEtTnh3SHB6Y0ZUMjFXVXVoSjdLa2ZpZjdRU0xHTFVaN0lGTFJPYnJsZEZhOHZ4TVRFcXB1R3BNVEdLNNIB2gFBVV95cUxOSHJSTF9yVFZiUlY4T050WUotVVRoWWpCRnFRX3A3bHpTenVwUWhXaTZ3TUxPcGxyREFxWXdWZktNd21lNjlUcDJFSzdLX1UwWVZlaFNsYjNnTDZPOW1VOG5DLXBRdTcxb3Q5YWotaDdqc1ptT0VLZTlJbFM2VURzVnVIdGxKX0VmODVaUzF3RGZTVlZjWV9tcjRkT3RhU2phUEp4RDc0UW1idEdoeGQ1Q0JCc0ltTC1nR2p3Sms1MmRHei0yYTdUSDVCSHdveTZHVE41YUpXd1JHQQ",
+    "source": "Suara Merdeka Kendal",
+    "pub_date": "2026-12-09T08:29:02+07:00",
+    "desc": "Dana Desa Menyusut, Pemkab Kendal Siapkan Skema Bantuan Keuangan Khusus untuk Desa - Suara Merdeka Kendal&nbsp;&nbsp;Suara Merdeka Kendal",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7f2e5ce07cd0",
     "title": "Kemendes PDT Bantah Isu Pungutan Rp80 Juta untuk Beasiswa Jepang - CaraPandang",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzUzUHFtZDBUaHJ2anBRdU0wbzUwVWF5Y0FWaHJORzlrN2RpWE1sRVdNdnpsUzBsMnJxdkYtZXBoTUlCUW92S29LeFpJeUViOUNRUGpLNEYxSmJHTlVRQjc3ckxEUmVhd3hlNFJ2QURjVnZrTWlwT0Y3cXU1cUQ2QTBzdkZjZWhzRUUyZUJDV0VZaDhQQ0p2enJ5MjNtRkU",
@@ -128,6 +141,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "03ee826985cf",
+    "title": "Muklisin Temui Wamendes PDT Usulkan Pembangunan Desa",
+    "link": "https://riaupos.jawapos.com/berita/2612090019/muklisin-temui-wamendes-pdt-usulkan-pembangunan-desa",
+    "source": "Riau Pos",
+    "pub_date": "2026-12-09T02:39:00+07:00",
+    "desc": "Plt Bupati Kuansing Muklisin mengusulkan program penerangan, pengaspalan jalan, ketahanan pangan, dan internet desa ke Kemendes PDT.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
   },
   {
     "id": "d463bfdb4852",
@@ -201,6 +227,19 @@
     "source": "ANTARA News Riau",
     "pub_date": "2026-12-08T23:01:00+07:00",
     "desc": "Selama kepemimpinannya, Gubernur Riau (Gubri) Syamsuar konsisten dalam kemajuan ekonomi desa, yakni melalui Badan Usaha Milik Desa (BUMDes) dengan Bantuan Keuangan Khusus (BKK) ANTARA News riau 1 ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "60a38394c3d7",
+    "title": "Tegas! DINAS KOPERASI: BUMDes Wajib Bermitra dengan KDMP, KOPERASI Miliki Anggota Bukan Milik PEMERINTAH",
+    "link": "https://antero.co/tegas-dinas-koperasi-bumdes-wajib-bermitra-dengan-kdmp-koperasi-miliki-anggota-bukan-milik-pemerintah",
+    "source": "antero.co",
+    "pub_date": "2026-12-08T23:01:00+07:00",
+    "desc": "JAYANTI, KABUPATEN TANGERANG | Antero.co -* Suasana Gedung Serba Guna Kantor Kecamatan Jayanti pada Rabu (09/12/2026) terasa hidup saat narasumber dari Dinas ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
@@ -335,6 +374,19 @@
     "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8439d5d0317b",
+    "title": "Bendahara BUMDes Agung Karya Peguyangan Kangin Dituntut 5 Tahun",
+    "link": "https://www.balipost.com/news/2026/12/09/603643/Bendahara-BUMDes-Peguyangan-Kangin-Dituntut...html",
+    "source": "Bali Post",
+    "pub_date": "2026-12-08T20:32:00+07:00",
+    "desc": "DENPASAR, BALIPOST.com - Bendahara BUMDes Agung Karya, Desa Peguyangan Kangin, terdakwa I Wayan Buda Arsana, dituntut bersalah. Oleh JPU Dewa Semara Putra, ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
