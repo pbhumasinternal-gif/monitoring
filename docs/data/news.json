@@ -325,6 +325,19 @@
     "sentiment_tag": "Penguatan Ekonomi"
   },
   {
+    "id": "a0e45cf1d4dc",
+    "title": "UPDB Kabupaten Tangerang Siap Bantu Permodalan BUMDes dan Koperasi Desa Pete - Indopolitika.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGtxMmY2V2RiQ01NQTYzY0FOal81RzN3S1d4Zk5Wb0gzM2JWYy1HU2wxV01hWmhhclUxaWtkSENJNXRyNmhUM0UtaFRVczJ3ZlRHTVhzbWZSbnFzcFBfcmkyTVZoSUhOTHh5RUlCckVleDZFYUNxRm55SW4tUXQ3MGV1a3JrYjFOUkF2YnFGa09YVzJZLTU3cDdmRkVoMGtkVHRNSA",
+    "source": "Indopolitika.com",
+    "pub_date": "2026-12-10T13:35:00+07:00",
+    "desc": "UPDB Kabupaten Tangerang Siap Bantu Permodalan BUMDes dan Koperasi Desa Pete&nbsp;&nbsp;Indopolitika.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "efda27963e39",
     "title": "Musdes Cikole Bahas Perubahan APBDes 2026, TNI-Polri Kawal Transparansi Pengelolaan Dana Desa - SUARA PAKTA",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTgyNVZfc3piRkJ5Tk5kRFdTNUpJQlpaVHpROEFoOEhNWEkxQ3gxMjNwMlVwM0xHVUw2Zkt2WnVnNHJfeTN4dlc3TzdqeF9fUklvUlU0YWNuNi05enlfWS1OcmFfcG44QVMtN3YyWEMxVmxRZkJwVWxTUUFnTFl0QW9R",
@@ -619,6 +632,19 @@
     "desc": "Kumpulan Berita Rencana Aksi Kemendes&nbsp;&nbsp;ANTARA News Sumbar",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "dcad9bd98d6a",
+    "title": "Layani Bayar Pajak, Sepuluh BUMDes Aktif di Jateng Dapat Sepeda Motor",
+    "link": "https://rri.co.id/semarang/regional/2970287/layani-bayar-pajak-sepuluh-bumdes-aktif-di-jateng-dapat-sepeda-motor",
+    "source": "RRI.co.id",
+    "pub_date": "2026-12-10T05:11:00+07:00",
+    "desc": "Sepuluh Badan Usaha Milik Desa (BUMDes) di Jawa Tengah mendapat hadiah sepeda motor dari Pemerintah Provinsi Jawa Tengah atas kontribusinya memperluas layanan pembayaran Pajak Kendaraan Bermotor (PKB) ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
