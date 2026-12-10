@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10 18:31 WIB",
+  "last_updated": "2026-12-10 19:01 WIB",
   "days_analyzed": 30,
   "total_checked": 2336,
-  "dominant_topic": "Dana Desa (846 berita), Kemendesa PDT (552 berita), BUM Desa (499 berita), Daerah Tertinggal (439 berita)",
+  "dominant_topic": "Dana Desa (847 berita), Kemendesa PDT (551 berita), BUM Desa (498 berita), Daerah Tertinggal (440 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -16,13 +16,13 @@
         "title": "Inspektorat Sampang Akui Potensi Penyimpangan Dana Desa dan BUMDes Masih Tinggi - Klik Madura",
         "source": "Klik Madura",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Inspektorat Sampang Akui Potensi Penyimpangan Dana Desa dan BUMDes Masih Tinggi&nbsp;&nbsp;Klik Madura..."
       },
       {
         "title": "Dugaan Korupsi Dana Desa Rp825,9 Juta, Mantan Penjabat Kepala Ohoi Yamtel Ditahan - TitaStory",
         "source": "TitaStory",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Dugaan Korupsi Dana Desa Rp825,9 Juta, Mantan Penjabat Kepala Ohoi Yamtel Ditahan&nbsp;&nbsp;TitaStory..."
       },
       {
         "title": "Kasus Korupsi Dana Desa Sumberteguh Jombang P21, Mantan Kades Segera Diserahkan ke Kejari - Radar Jombang",
@@ -34,25 +34,25 @@
         "title": "Foto : Bumdes Pamekasan Kerja Sama 4 SPPG Buang Limbah MBG di Pemukiman, DLH Bilang Dilarang Halaman 1 - Kompas.com",
         "source": "Kompas.com",
         "topic": "BUM Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Foto : Bumdes Pamekasan Kerja Sama 4 SPPG Buang Limbah MBG di Pemukiman, DLH Bilang Dilarang Halaman 1&nbsp;&nbsp;Kompas.com..."
       },
       {
         "title": "Dana Desa Dipangkas, Kades Jatim Berjuang dengan Rp200-350 Juta",
         "source": "IDN Times Jatim",
         "topic": "Dana Desa",
-        "core_issue": "Dana Desa Dipangkas, Kades Jatim Susun Strategi Anggaran :root{--font-poppins:'Poppins',sans-serif;--font-poppins-extra:'Poppins',sans-serif;--font-nunito:'Nunito',sans-serif;--font-nunito-extra:'Nuni..."
+        "core_issue": ":root{--font-poppins:'Poppins',sans-serif;--font-poppins-extra:'Poppins',sans-serif;--font-nunito:'Nunito',sans-serif;--font-nunito-extra:'Nunito',sans-serif;--font-albert-sans:'Albert Sans',sans-seri..."
       },
       {
         "title": "Kumpulan Berita ungkap mantan kades korupsi dana desa - ANTARA News Banten",
         "source": "ANTARA News Banten",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Kumpulan Berita ungkap mantan kades korupsi dana desa&nbsp;&nbsp;ANTARA News Banten..."
       },
       {
         "title": "Diduga Korupsi Dana Desa 2019-2022, Sekdes Guworejo Sragen Jadi Tersangka - Tribunsolo.com",
         "source": "Tribunsolo.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_issue": "Diduga Korupsi Dana Desa 2019-2022, Sekdes Guworejo Sragen Jadi Tersangka&nbsp;&nbsp;Tribunsolo.com..."
       },
       {
         "title": "Dana Desa Dipangkas, DPRD KBB Sarankan Pemkab Bandung Barat Ambil Alih Perbaikan Jalan Desa - Satumedia.id",
@@ -72,6 +72,12 @@
     ],
     "cases": [
       {
+        "title": "Pembakal, Lurah dan Camat di HST Dibekali Pengetahuan Hukum Cara Cegah Korupsi Dana Desa - Barito Post",
+        "source": "Barito Post",
+        "topic": "Dana Desa",
+        "core_achieve": "Pembakal, Lurah dan Camat di HST Dibekali Pengetahuan Hukum Cara Cegah Korupsi Dana Desa&nbsp;&nbsp;Barito Post..."
+      },
+      {
         "title": "Mendes PDT Ajak Kades Jatim Perkuat Ketahanan Pangan Desa - detikcom",
         "source": "detikcom",
         "topic": "Kemendesa PDT",
@@ -87,7 +93,7 @@
         "title": "Sinergi BUMDes dan Kopdes Merah Putih Perkuat Ekonomi Desa - Kompasiana.com",
         "source": "Kompasiana.com",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
+        "core_achieve": "Sinergi BUMDes dan Kopdes Merah Putih Perkuat Ekonomi Desa&nbsp;&nbsp;Kompasiana.com..."
       },
       {
         "title": "Musdes Cikole Bahas Perubahan APBDes 2026, TNI-Polri Kawal Transparansi Pengelolaan Dana Desa - SUARA PAKTA",
@@ -105,19 +111,13 @@
         "title": "Kapolres Ngada Bekali 96 KadesTerpilih Cegah Korupsi Dana Desa - RRI.co.id",
         "source": "RRI.co.id",
         "topic": "Dana Desa",
-        "core_achieve": "Kapolres Ngada Bekali 96 KadesTerpilih Cegah Korupsi Dana Desa&nbsp;&nbsp;RRI.co.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
       },
       {
         "title": "Kemendes perkuat pengawasan pemanfaatan dana desa agar tepat sasaran",
         "source": "ANTARA News",
         "topic": "Dana Desa",
         "core_achieve": "Kemendes perkuat pengawasan pemanfaatan dana desa agar tepat sasaran - ANTARA News {\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Kemendes perkuat pengawasan pemanfaatan dana desa ..."
-      },
-      {
-        "title": "BGN Benahi Tata Kelola MBG Cegah Korupsi, Dapur di Wilayah 3T Jadi Prioritas - NusantaraTV",
-        "source": "NusantaraTV",
-        "topic": "Daerah Tertinggal",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x50218, 0x8010, 0x3009a018, 0x180440, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://..."
       }
     ]
   }
