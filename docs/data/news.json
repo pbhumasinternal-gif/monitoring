@@ -1,5 +1,31 @@
 [
   {
+    "id": "7e48b842a8c7",
+    "title": "10 BUMDes di Jateng Raih Sepeda Motor - jatengpos.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUGN3c20tOUIydXhXdTU2ZlF4N01YTW91RWktRlVpZnVnVy1zWDFreUozY0wzS1B4ZFNaRVRvaXh3MGxfVFdJMVdzLWZaOXIyUWpoU2dTM3dTMnVpQVN0SGZQdkFXZy1WVnhNZjJvU2VDd0lVdFZkTnZ0MHBVX3hSb1FWTDVjWS02NEE",
+    "source": "jatengpos.co.id",
+    "pub_date": "2026-12-10T17:14:04+07:00",
+    "desc": "10 BUMDes di Jateng Raih Sepeda Motor&nbsp;&nbsp;jatengpos.co.id",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f8a03836e9d1",
+    "title": "Mendes PDT Ajak Kades Jatim Perkuat Ketahanan Pangan Desa - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzB4UFdMdTZBM0ZZbV9XdHczelFSSm9aZVdOZmJQTE8zR043aWExSjNYUVZaZE9FSVZZWWF4UFFRMXlvblRteDQ2RlFxR19MQ0lPd2pObElLeHgxclk5SnBGeUxMRzh5SFViandtemwwQkJMMUd2bTBGSHF6U3FwZHN6d2dUR0xKTmVKZzVhcTAzc01zczBwUkhaQVYtdEhqYl9PMdIBqgFBVV95cUxOclpIbmdoT3ZhZXdNY0dVeU02VlJlMmo3MHg1SzhQekpIbmJmWVJPalBKWVdNM01Wb01uMUtGUko3WE1JWkNWcDFpU2VyLUxOd0MxWnRIYjVMcEZhMzNPN2tSa3lwbl81eXRrQktQZXduR25Sd2FtbXJmbWgwM0o0bkFGMFpObG9WTldiS01oVEFjWVZncEJELVh1dUo0LWxJR3FvbUhfSmtxQQ",
+    "source": "detikcom",
+    "pub_date": "2026-12-10T16:57:14+07:00",
+    "desc": "Mendes PDT Ajak Kades Jatim Perkuat Ketahanan Pangan Desa&nbsp;&nbsp;detikcom",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
     "id": "628c63f5d6e2",
     "title": "Kemendes PDT menjadwalkan sosialisasi hasil pemeringkatan BUM Desa dan BUM Desa Bersama Tahun Kinerja 2025. - https://www.pendamping-desa.com/",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVViUUl6NlhwVDg2MGVHNjZJVU82Y2ZuSnpLZkYyOVJnR0hTa3Z3OHRBenYwdHIyZ0xURlZEdFJqaTFZdGpldDRVdlRwQm1pWmVxNVc0LXd1U0g0dHk3UThOZlJUeEI0dWFMSXJ4bkdTMXRQNVlrQUtBZ2NCTE5EYXdFQ01TMGxaT0E",
@@ -34,6 +60,19 @@
     "desc": "Camat Kubutambahan Hadiri Musdesus Tamblang, Bahas Tindak Lanjut LHP Inspektorat dan BUMDes&nbsp;&nbsp;Kecamatan Kubutambahan",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d77facffa9d1",
+    "title": "Tuntas Salurkan BLT Dana Desa 2026, Pemdes Candi Serahkan Bantuan kepada 10 KPM - Mandala POS",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQby12czExcG9hbjljXzM3OVpIUFNoUS0xdzZmSFgxeXBsT2NMMFBDZFlxOW9iWjRRWk9qQndzbzlRLTJSZkg5WHc1NHR4cGxvb211SUdoN19FZklaa0tWbjNPTzhCNVlXSjNxNHZfOEJZekcxN2p5OE9ROVgtYUM2U1JqV2FYOFBRd2JYMTRuYW5maV8xWWwwOGFFZkZJcmNkd1QxRWNLU2JmR01S",
+    "source": "Mandala POS",
+    "pub_date": "2026-12-10T15:36:27+07:00",
+    "desc": "Tuntas Salurkan BLT Dana Desa 2026, Pemdes Candi Serahkan Bantuan kepada 10 KPM&nbsp;&nbsp;Mandala POS",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -100641,6 +100680,19 @@
     "desc": "Pemprov Papua Barat proyeksi Rp194 miliar Dana Desa untuk Koperasi Merah Putih&nbsp;&nbsp;ANTARA News Papua Tengah",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "84178df436bb",
+    "title": "Pemprov Lampung integrasikan BUMDes dengan dapur SPPG optimalkan ekonomi desa - ANTARA News Lampung",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ05acHVGXzJPZTVCVEZrNnc5aTdWN3NJYlRUR1dkSURqNXFpODExWFpSZjRmS2oxdzBFXzJEa3RycmpYZHFZbU9xaG5jOEhwRFh1dVBxZC1rMXdHdnczdEtlUlJJT2VtMi1MdmJqRXkwVHppcHRoeVI0U2RvZXdRTEdEb3hjWlZsQ19PU3ROQ08wVGMxQVpFU0NEWEpPMnhQbzA1V1RoVzdYZ3V0ekZR",
+    "source": "ANTARA News Lampung",
+    "pub_date": "2026-06-22T14:00:00+07:00",
+    "desc": "Pemprov Lampung integrasikan BUMDes dengan dapur SPPG optimalkan ekonomi desa&nbsp;&nbsp;ANTARA News Lampung",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
