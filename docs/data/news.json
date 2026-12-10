@@ -26,6 +26,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "9e9e1aeb2b72",
+    "title": "Didakwa Korupsi Dana Desa, Cik Ani Jalani Sidang Perdana di PN Tipikor Palembang - Warta Terkini News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEx4R0RjWlJDTXFvUUhpRGhGdm50c0E1QmZjRUlFZnFwWUw5bTJHV3VIamM5dUJpMUk5WmRwMFRZMzl5R0E4T0RWcXdOQXExVHRuTlp1NFdVXzVRYnFmNkJpRG1sTTdteFFTZmVoWGFLcmoxd0k2bkEyb3BTOTZaWDlNTjVBT0x5NENvRFEzTmNHaWN5QjdHRUtaZm5JSmxWUkFQX2ZLemRLUQ",
+    "source": "Warta Terkini News",
+    "pub_date": "2026-12-10T21:15:29+07:00",
+    "desc": "Didakwa Korupsi Dana Desa, Cik Ani Jalani Sidang Perdana di PN Tipikor Palembang&nbsp;&nbsp;Warta Terkini News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "d1204f3b5f6d",
     "title": "Kemendes Akan Evaluasi Program Beasiswa ke Jepang Jika Ada Pungli - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWdoWWcwSkpwSG5JOTdfUk1lcDdKUjh0cjV3cmtNczNlNWtpcXpLN2ZaR3J1RkdwVExJb3d3UV9seFRhY2pyaDJBd2RxSmcybF9UV2FrdFJMT3FYTjFubDhVNElTc2pDT3hLS3MxR2xVWkpRTEVlZFJ4RXVEQjhteTZLc3pfRDBTNW5Wb3c2Ni1VV0hpYWRESktSRmNJczRDVzdXZ0V4R3E1QXpjR0JMVVdYTDU3VTc0VXc",
@@ -229,6 +242,19 @@
     "desc": "Kemendes PDT menjadwalkan sosialisasi hasil pemeringkatan BUM Desa dan BUM Desa Bersama Tahun Kinerja 2025.&nbsp;&nbsp;https://www.pendamping-desa.com/",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "830edbf27bff",
+    "title": "Perluas Bantuan Keuangan Desa, Pemkab Kendal Susun Skema Baru Bankeudes - Harian Muria",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmotV3Nza0I3UjRUWTh0aThveVh6MG54QlNuSmNfYTkyM0pZdWJxWkdDeTZXMGdZaWdsNzNlQ2ljSHpWc0RBQzE0YTFSRTFpVXhYajNXMGJZdjZhbnBNUjh3R1BkMENTTjR3Uk5ZRE4xczZwVWtVa2NvWS10NWtmNFpPOF9QZ0dtVmRWWnJuSFU0d1lBNTlSNDFLcVFLbTRXU090ZQ",
+    "source": "Harian Muria",
+    "pub_date": "2026-12-10T16:38:51+07:00",
+    "desc": "Perluas Bantuan Keuangan Desa, Pemkab Kendal Susun Skema Baru Bankeudes&nbsp;&nbsp;Harian Muria",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -1623,6 +1649,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ffe6b0e7d849",
+    "title": "Korupsi Dana Desa, Kejari Konawe Tahan Kades Pasir Putih - HaloSultra.com",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXQzUmdaZ2R5a1VKSExNWnZDNEZBVUxnam9zc0Vadm1nbURTaFgxWVk5UUpILWsxQmRTbVE3ZjJPVXhIcFpXSHBXZmp6Sjlfb29rcG0wZWNwZVRIdUhaaXlKTURxYWQ0TU1QNkRWWWZNT0tUUUtEN0E1VDgzX2NiMEtHTnpvVmtOaG5nS2pxMVRUR1dwaE5uMkQxdw",
+    "source": "HaloSultra.com",
+    "pub_date": "2026-12-09T08:32:09+07:00",
+    "desc": "Korupsi Dana Desa, Kejari Konawe Tahan Kades Pasir Putih&nbsp;&nbsp;HaloSultra.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "4e5971445605",
@@ -7587,6 +7626,19 @@
     "desc": "Kemendes PDT Dorong Kepala Desa Jadi Juru Damai dan Garda Terdepan Kesadaran Hukum&nbsp;&nbsp;the OPINI",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c803a8b1b78b",
+    "title": "Kementerian UMKM perluas akses kewirausahaan di wilayah 3T - ANTARA News Gorontalo",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmZjTFRtVjNRZkR6NHM2cFZUVmx2blB3TFVhalB5Y3FkdnZrQkF0YnFZUTJ2RWoySTRXMEFwc01rOFRkeVF3MUNnbURBZm4wWGhvNk0xV1ZwbTVvS01tWi1yaF90dEdNMXRvaHRGQmpiel9pZV8xSFlaZnNVQ194aGg5Vm1EZFFZS2g1azFwZ0FlT09JM1hMUjJIVlNDR01KM0p5TmxDa3fSAa4BQVVfeXFMUEhIUWxxaTA2dHlFMThmTG1qcGtWQWZSZlZPMzFmcllNcDFNOThrRGdMNUJLendPNE9rb000U1l2Q0thazJHc1BETHhzYVVXVjI4TUxGcnY2YVIyNEdlSEhSTUNwc19Ybm05bzhnRXJsTU1XQVVBRDNvMHJJZV9wajQwV045MHF4ZzZQaGdYXy1wVlltM1FiYS04cUZEQXRsSXdDT3JsOER6V3p1cXB3",
+    "source": "ANTARA News Gorontalo",
+    "pub_date": "2026-12-02T08:37:49+07:00",
+    "desc": "Kementerian UMKM perluas akses kewirausahaan di wilayah 3T&nbsp;&nbsp;ANTARA News Gorontalo",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -110825,6 +110877,19 @@
     "sentiment_tag": "Polemik & Aksi Massa"
   },
   {
+    "id": "caac7b919a53",
+    "title": "Kemendes terus dampingi desa atasi soal Dana Desa",
+    "link": "https://jatim.antaranews.com/berita/1010947/kemendes-terus-dampingi-desa-atasi-soal-dana-desa",
+    "source": "ANTARA News Jawa Timur",
+    "pub_date": "2025-12-04T16:11:00+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) menyatakan kesiapan untuk terus mendampingi desa-desa di tanah air, khususnya guna mengatasi ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "010977bd67a4",
     "title": "Kemendes PDT Koordinasi Lintas K/L Pulihkan Desa yang Hilang di Sumatra Akibat Banjir-Longsor - Tribrata News",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS0xZbk94QUF0QUdFblltN3paQXdzMXZqVWJpOWdNTkJTcjhMblFNSzEtYlg0QWlsRmxra3VnUktvTE56RldndVE1ZFBMMUVRMUVKekYzTEVpUTVvbHJxZW9TcnY0VXE4Rk1kc2NrVkVFMkRxbE9fbjMtOEFVdTZLdERodlNuNi1SWXpib0V4a3RHbnV5bW16QzhSaUFfOUxTbGZieDd1RFAyZkJxalB5eFNzOE9jLWFoZ0xyNjBWRlIwc3JaVGNDWUZNUllFbENycHRNNk5iZ05YN3U1bm9WRjdn",
@@ -115594,6 +115659,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
+    "id": "8c5994494be9",
+    "title": "Bupati Ratu Zakiyah intruksikan Kades gunakan dana desa tangani sampah - ANTARA News Banten",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlhhcTJoRkdRc1JHRkFLLU15MTlmSWpCb2hvTWlZVEVpNDFGUF9NVEsyNTBRZGJDX29oVFVGNFB3ZHJBRFhyTklzbUN4cnRHYTJBVUtzS2tRZW92ZEtYWXdHSnNkWnJPY24wOElrZ0hZT3RCMFRNWUM0VjVPbEdmd0lwMk9UR05YZjc5VHlvYWQ0VllyYm10cHlmUlAwR0toRVk2ZVNfTkQxbDZkeHJWNFF2YzTSAboBQVVfeXFMTzhNVm9Na1dHUW0tbTJsdlpJVjBDUG9qMXFqb1MyMFhVX3NvNkFKMkIwZUZYdjh2MS01YWlEN1pmcFNzckw4Ymd3WlBRSnpudldOM3VkUDRSajlET3Z0WVE5QjJQYndJS3FCeVFUNDNFQVNwOHhxVUpRZUFoOXlTY2pTLXd5dlZqa2dTU3BGOUpxd1VWTVgzejRRMEp5Y1BhbmdtM0ZyWHI1RzYyaUVKSFJITkdVRjJweHZR",
+    "source": "ANTARA News Banten",
+    "pub_date": "2025-06-13T14:00:00+07:00",
+    "desc": "Bupati Ratu Zakiyah intruksikan Kades gunakan dana desa tangani sampah&nbsp;&nbsp;ANTARA News Banten",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "fa61f2caec23",
@@ -130812,6 +130890,19 @@
     "source": "detikNews",
     "pub_date": "2021-11-12T15:00:00+07:00",
     "desc": "Pembentukan BUMDes Bersama Dinilai Selamatkan Aset Eks PNPM Rp 12,7 T&nbsp;&nbsp;detikNews",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6b316fcdde02",
+    "title": "Jalankan Desa Peternakan Terpadu Berkelanjutan, Kemendesa PDTT Modali BUMDes Bersama Rp 500 Juta - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTkRHQ01RLXNLbTBJazZNWjA1dU1TS0V5Uml2dGFIX0VuVllDQmV0aFRTcEIyODZDbThFclJpbXIxeGpUZnhneG5WcU5BTzZ5ZVZQdzMwbFZaaEdSbkdjLW5aVk0tU1F1eE9pNERRdFpiLU5HaVQtY1dpRWNCZ0hmRkFrcWtlZHlRZm9mYkU4N0hBMFl3WGpNbGI0cV9aMDFfdVZ5cmJsbElIbHQ2WUdVRDIzNm15NEpaNk9LeXlZbk5SZVUzNENsVGZweVR4SHFVanFF",
+    "source": "Kompas.com",
+    "pub_date": "2021-11-12T15:00:00+07:00",
+    "desc": "Jalankan Desa Peternakan Terpadu Berkelanjutan, Kemendesa PDTT Modali BUMDes Bersama Rp 500 Juta&nbsp;&nbsp;Kompas.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
