@@ -1,5 +1,18 @@
 [
   {
+    "id": "22c1928ff0e7",
+    "title": "Pangdam Bukit Barisan sebut 128 gerai KDKMP di Sumut telah beroperasi",
+    "link": "https://www.antaranews.com/video/5911943/pangdam-bukit-barisan-sebut-128-gerai-kdkmp-di-sumut-telah-beroperasi",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-10T14:24:13+07:00",
+    "desc": "ANTARA - Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa menyebut sebanyak 128 gerai Koperasi Desa/Kelurahan Merah ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "04ef45a94190",
     "title": "Sinergi BUMDes dan Kopdes Merah Putih Perkuat Ekonomi Desa - Kompasiana.com",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeExncnNOU3BaNUZtX1VSWk41cG9HdkFvMEtDcXF4emlEdWN3XzcwRXlIaDNpZUp3VEZlT2QyRV9WcVB4ZUdEb2VnV0Nyc3J4RmRtTjNFakpOQkpmVWdZM3Y3SFZnb3VBWVhMTXR6VGlDT0NWNDRmQ2dzU1lwN1p5d3hlbXoyQWt1c0JoRGt5blBjellCR3FiVnlTcWx3QlhRTWZkZWQwRWdGbTlsR19ZVzV5OFUxLXBiSlVB",
@@ -325,6 +338,19 @@
     "sentiment_tag": "Pemberdayaan Masyarakat"
   },
   {
+    "id": "1da6c8ba456c",
+    "title": "Dana Desa 2027 Rp71 Triliun, Desa Diminta Tak Bergantung APBN",
+    "link": "https://jatim.idntimes.com/news/jawa-timur/dana-desa-2027-rp71-triliun-desa-diminta-tak-bergantung-apbn-00-w15v1-m3y0kc",
+    "source": "IDN Times Jatim",
+    "pub_date": "2026-12-09T23:25:00+07:00",
+    "desc": "Dana Desa 2027 disiapkan sebesar Rp71 triliun. Yandri Susanto menyebut tata kelola anggaran diserahkan kepada musyawarah desa sesuai kebutuhan.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "512ba673bc6a",
     "title": "DPD LSM Gmas Langkat Dampingi Masyarakat Desa Karang Rejo di Kejaksaan Negri Langkat Desak Laporan Dana Desa Segera Diproses - Buser24",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdW4tNXFySmI1c2M5dlpfdlNENmFzR0p1dnZIM3ZRcFhPRktORTlQenM2eXhpNUdwbjRXX0pxd2Q3aWloMlVpalA5Ukt0OUhBTnNRY1YxbXAxYkNzSTBLWHg2SnAxZlZMc2JpSm9VZThEU01MbHlBSjRSMXJxUkVpTXlEdkwxVDVhSUR5dmdqXzJqcVgyTHMyV3ZIMlc1U0ktNEttalFyTUJYT1JDbEhNNDhuTHRmeWp2MVM4b1JyTHVpZ3Nmc01zbC1HdlN2OFU0THlZQmpyalFnSTdtTjlodFktSQ",
@@ -349,6 +375,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "34311de42b75",
+    "title": "120 Contoh Soal Pemerintahan Desa 2026, Kisi-Kisi, dan Kunci Jawaban untuk Latihan",
+    "link": "https://www.kompas.com/skola/read/2026/12/10/135942469/120-contoh-soal-pemerintahan-desa-2026-kisi-kisi-dan-kunci-jawaban-untuk",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-09T22:59:00+07:00",
+    "desc": "Berikut 120 soal pemerintahan desa 2026 dan kunci jawaban tentang regulasi, Dana Desa, perangkat desa, serta tata kelola desa untuk belajar.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "52c54454ab4d",
