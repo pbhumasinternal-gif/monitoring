@@ -1,5 +1,18 @@
 [
   {
+    "id": "04ef45a94190",
+    "title": "Sinergi BUMDes dan Kopdes Merah Putih Perkuat Ekonomi Desa - Kompasiana.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeExncnNOU3BaNUZtX1VSWk41cG9HdkFvMEtDcXF4emlEdWN3XzcwRXlIaDNpZUp3VEZlT2QyRV9WcVB4ZUdEb2VnV0Nyc3J4RmRtTjNFakpOQkpmVWdZM3Y3SFZnb3VBWVhMTXR6VGlDT0NWNDRmQ2dzU1lwN1p5d3hlbXoyQWt1c0JoRGt5blBjellCR3FiVnlTcWx3QlhRTWZkZWQwRWdGbTlsR19ZVzV5OFUxLXBiSlVB",
+    "source": "Kompasiana.com",
+    "pub_date": "2026-12-10T13:51:33+07:00",
+    "desc": "Sinergi BUMDes dan Kopdes Merah Putih Perkuat Ekonomi Desa&nbsp;&nbsp;Kompasiana.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 3,
+    "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
     "id": "f16719d04355",
     "title": "Pengawalan Polisi Pastikan BLT Dana Desa Di Lembang Diterima Utuh, Warga Terima Rp900 Ribu - SUARA PAKTA",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3pya01WZjNGcEVpZTNKbV9GYzFoT3dlNFVUTWhLSXJ4NkxtbzA3WGFrNlhHblQ4T295VEJvb1dXcUtqdU9hRGhoeHByZ3pSSG4tc1paZE5qR2VrQno3TWFleEwtZm1XeWJwVXAyMWlkTi1QQ01mYTNMbmxaYW44eg",
@@ -8,6 +21,19 @@
     "desc": "Pengawalan Polisi Pastikan BLT Dana Desa Di Lembang Diterima Utuh, Warga Terima Rp900 Ribu&nbsp;&nbsp;SUARA PAKTA",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "124a523e3814",
+    "title": "UPDB Kabupaten Tangerang Dukung Permodalan BUMDes dan Koperasi Desa Pete - Banten Ekspres",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2FtOFNJbjhHQlJkcm5JUnRSYUF1WVp0SEZYMDlweVJYYnhqOWVWTXc0Mk1fQzVrZkwycy1BTGRoQi1oLS1yUUJlZzU3Rkp2YkVFdEtGaG1YMHBKNVZXMmI4bklFNy1jTDh2OERwYTZfWVdTZzFmQW1jcUdDUC15Zll6UmdSZHZfVHNudlJvMWZLbGVKWXo4LXVtUU5OSEJZLXd6dWYzdFp5Tk1xQmNtS3ZZc1o0bW8",
+    "source": "Banten Ekspres",
+    "pub_date": "2026-12-10T12:59:38+07:00",
+    "desc": "UPDB Kabupaten Tangerang Dukung Permodalan BUMDes dan Koperasi Desa Pete&nbsp;&nbsp;Banten Ekspres",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -124990,6 +125016,19 @@
     "desc": "Yandri Susanto: Terima Kasih Para Ulama&nbsp;&nbsp;mpr.go.id",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ccccc0058d61",
+    "title": "Resmikan 29 Penyalur BBM Satu Harga, Kepala BPH Migas Harap Wilayah 3T Dapat Nikmati BBM Harga Setara - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzRHOVJQUlJRMVVvSmR5aEVrS0NkY0lpeVVaVjlpbmlBbWZDdU51cHJFTk9ySG03YWp4N3hOcXZFY0JzX2xjM2wzVTl2RGFqRzJabXJGYnE1U3A1U1EzMlFnaVR4eEthY3NzWjl2akQ4NlY1clJlZHNkV2FnbFFncWNPb0NqcjBZVkExVEM1akVpeE10RVZjc0tjdEkyYzY2b3d0TlJYU3ZnRjBENU8wMUFXU1B5RFF3NGZNTEdzRkh3U1lidWpLM2x0NTBRSHlZd1RR",
+    "source": "Kompas.com",
+    "pub_date": "2023-08-24T14:00:00+07:00",
+    "desc": "Resmikan 29 Penyalur BBM Satu Harga, Kepala BPH Migas Harap Wilayah 3T Dapat Nikmati BBM Harga Setara&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
