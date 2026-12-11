@@ -1,5 +1,18 @@
 [
   {
+    "id": "1d08c3b6a3e7",
+    "title": "Kemendes gandeng Kadin Jatim perluas pasar produk desa",
+    "link": "https://www.antaranews.com/berita/5916267/kemendes-gandeng-kadin-jatim-perluas-pasar-produk-desa",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-11T22:26:46+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) menggandeng Kamar Dagang dan Industri (Kadin) ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4d33b72474ae",
     "title": "Prabowo Sebut Dana Desa Bisa Tembus Rp5 Miliar per Tahun - Bisnis.com - Ekonomi",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnNKS0UtYkhKdjExcElnNXVPMWY3ZXdLUWRlVTdkc2UxNHJaTFVYcnRSby1OcENhR2xQTktIUDVnVmYtbm9vb3VSVW1tQ0hhWGJiVG5UQWY3SHowRHJiRDRiQzZVNm41TVExeE5EOElHUkhNS2lkV3lOU2xWZ2UxRkJZclJkeTZXMEhlRDBFZUM4TFM2Wjg4enJlQVF4eDVid2c1bk9GQXVrXzQ",
@@ -1165,6 +1178,32 @@
     "desc": "Sebanyak 2.484 KDKMP telah menerima pasokan 8.222,1 ton pupuk bersubsidi untuk mendukung penyaluran kepada petani hingga November 2026.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d1465fbdcb43",
+    "title": "Bau Kandang Ayam BUMDes Ganggu SDN Sarirogo, Dua Kali Disomasi; Relokasi Tak Kunjung Jelas - Berita Keadilan",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzFnU05yZXo5ZUc1b0RYT0s4NXUzb2NBeTlCZm9waGdYZW4xOVhKR2dTUGxQUUc2X0pXSldqalF4NjhteUhKVERPMHhGalNLUlJ2MG1iaDd3T1lFNjFPWENWRTNwaWdVZTZqMkhNNUtyeEVBWmRoaElRWW8yMl96VDcwdldLbGFIUVEwMkRyZm9LLU4zdTF1TGVpb1pNLWRUTEhFUlpaOHVJQXl0bHBtVDBTeFIwMEU",
+    "source": "Berita Keadilan",
+    "pub_date": "2026-12-10T07:10:44+07:00",
+    "desc": "Bau Kandang Ayam BUMDes Ganggu SDN Sarirogo, Dua Kali Disomasi; Relokasi Tak Kunjung Jelas&nbsp;&nbsp;Berita Keadilan",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "10c80439b72f",
+    "title": "Kandang Ayam BUMDes Ganggu Kegiatan Belajar Siswa SDN Sarirogo 304 Sidoarjo - Berita Keadilan",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPalh3a3BLWHU5Nkk0U0FrSzJIaFNwalk1YVlMR0xOVWYwdTJRcVRzXzczd0JMd2Nhdl9rTHgzLU15Yko2bzFPUjZxOGFrNVdYRGdGS2d1a0xfU29fcE5PUmtkSmI1RnZSeHlWc1lkUC1UOVhoWmNlbktJdERNMm0zSW04X2NJNnFjRV9ydS1fNTBqVkNtRlZ6bG1hTnRvTkNXLWFJWWVn",
+    "source": "Berita Keadilan",
+    "pub_date": "2026-12-10T07:10:44+07:00",
+    "desc": "Kandang Ayam BUMDes Ganggu Kegiatan Belajar Siswa SDN Sarirogo 304 Sidoarjo&nbsp;&nbsp;Berita Keadilan",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
