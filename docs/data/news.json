@@ -1,5 +1,18 @@
 [
   {
+    "id": "6536d97c4f81",
+    "title": "Mendes PDT: Penurunan Angka Stunting Dimulai dari Desa - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWEJzRUZ1bWdDVDJNcUF6ZTBYTHdiZkRWenNuNVUxZndfRFg1ZWJVU0dPQUM1bjkxZUREdWlTYWxvRU0wTGNFY1NNZWdEYld1UGt1aFczMEdvZTlNcEV5RUtQRFRfcWJrVkl6M0c5MEtINVd2eEV2STVkUHJyRTd6V3BVWTZodl80TlBIMzl1em54ZUg1MUxxTVV3",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-11T04:14:13+07:00",
+    "desc": "Mendes PDT: Penurunan Angka Stunting Dimulai dari Desa&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "122076a4fe89",
     "title": "25 Desa di Ngawi Belum Terima Penyaluran Dana Desa Tahap II - JTV Madiun",
     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB0UF9OcDJ5RThqS2VvQXIyM2xuaUlHY2FzOVpYc3NEeVV0SEE2SDM3UVhVRHgtMmI0dmRZRk1lV1VTT3M",
@@ -110147,6 +110160,19 @@
     "sentiment": "netral",
     "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "1e9c14c31c42",
+    "title": "Korupsi Dana Desa Rp 1 Miliar, Kades di Lampung Ditangkap",
+    "link": "https://www.tempo.co/hukum/korupsi-dana-desa-rp-1-miliar-kades-di-lampung-ditangkap-2101020",
+    "source": "Tempo",
+    "pub_date": "2025-12-21T15:10:00+07:00",
+    "desc": "POLRES Tanggamus, Lampung, menangkap Kepala Desa (Pekon) Atar Lebar, Kecamatan Bandar Negeri Semuong, berinisial FH, atas dugaan korupsi dana desa miliaran rupiah. Ia ditangkap pada Sabtu, 13 Desember ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "b89172f2eed4",
