@@ -182,6 +182,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "464ebafabc3f",
+    "title": "Kemendes PDT Dorong Pengembangan Talenta Digital untuk Atasi Kesenjangan Teknologi di Daerah Tertinggal",
+    "link": "https://www.pantau.com/nasional/385036/kemendes-pdt-dorong-pengembangan-talenta-digital-untuk-atasi-kesenjangan-teknologi-di-daerah-tertinggal",
+    "source": "Pantau.com",
+    "pub_date": "2026-12-11T12:01:00+07:00",
+    "desc": "Foto: Ilustrasi: Pengunjung mencoba menggunakan fasilitas asisten pintar dalam pameran dan kompetisi bertajuk Final Showcase and Demo Day Malang AI Innovation Sprint 2026 di Malang AI Connect, Kota Ma ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "282f40c86803",
     "title": "Pembangunan Desa Arjowilangun Jadi Sorotan, Warga Pertanyakan Pemerataan Penggunaan Dana Desa - satupena.co.id -",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUtvVW5DRjdBMW9ybU9id0RCX2l3UXhoSHFOTlVkSUZjZUFPSnowLU9meEZzZFBJcVd5d0VCdWZkUS1rRWNhSXN3S0dzR0RMTEktcVh0WWxjeU5pc000N0pMZnZCcnpfNU5LazlCMEVuV3FjVjRycDljMUZjUkwwOVl4emx3U1hDOHEySWVzcElPcFl0d2dXVmczcWtDZ192YXRSTWZ5N2R5YmQxT3hSMnA0M1IwOUk",
@@ -292,6 +305,19 @@
     "source": "Bali Post",
     "pub_date": "2026-12-11T05:17:00+07:00",
     "desc": "BANGLI, BALIPOST.com - Dana Desa (DD) yang akan diterima Kabupaten Bangli pada tahun anggaran 2027 mengalami kenaikan dibanding tahun sebelumnya. Jika pada ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c3dc85dafbd4",
+    "title": "Prabowo Minta Kepala Desa Tak Munafik, Dana Miliaran Sudah Dikirim",
+    "link": "https://www.idntimes.com/news/indonesia/prabowo-minta-kepala-desa-tak-munafik-dana-miliaran-sudah-dikirim-00-vdzm7-lny3kf",
+    "source": "IDN Times",
+    "pub_date": "2026-12-11T05:02:00+07:00",
+    "desc": "Prabowo menolak klaim pemotongan dana desa dan menyoroti desa yang telah menerima dana selama 10 tahun tetapi masih kekurangan infrastruktur seperti jembatan.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
