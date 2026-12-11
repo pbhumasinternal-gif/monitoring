@@ -1,5 +1,18 @@
 [
   {
+    "id": "d2f913dd420d",
+    "title": "Prabowo tegur pejabat soal dana desa, ingatkan pemenuhan infrastruktur",
+    "link": "https://www.antaranews.com/video/5916363/prabowo-tegur-pejabat-soal-dana-desa-ingatkan-pemenuhan-infrastruktur",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-11T23:25:37+07:00",
+    "desc": "ANTARA - Presiden Prabowo Subianto dalam sidang kabinet paripurna di Jakarta, Jumat (11/12), membantah tudingan ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "1d08c3b6a3e7",
     "title": "Kemendes gandeng Kadin Jatim perluas pasar produk desa",
     "link": "https://www.antaranews.com/berita/5916267/kemendes-gandeng-kadin-jatim-perluas-pasar-produk-desa",
@@ -396,6 +409,19 @@
     "source": "ANTARA News Papua",
     "pub_date": "2026-12-11T08:23:32+07:00",
     "desc": "Penyaluran Dana Kampung&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e4daf6df2f73",
+    "title": "Prabowo Singgung Dana Desa, Ingatkan Jangan Sampai Rakyat Dibohongi",
+    "link": "https://www.liputan6.com/news/read/8352916/prabowo-singgung-dana-desa-ingatkan-jangan-sampai-rakyat-dibohongi",
+    "source": "Liputan6",
+    "pub_date": "2026-12-11T06:03:00+07:00",
+    "desc": "Prabowo mengklaim dana yang dikucurkan ke desa mencapai Rp5 miliar per tahun, tetapi masih mendengar keluhan soal jembatan dan akses sekolah.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -124969,6 +124995,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "417403ea6633",
+    "title": "Mobil Plat Merah Angkut Baliho Ganjar-Mahfud di Simalungun Milik BUMDes - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkx1TmpwbHAwNnB1SXhvVmFXLUdoOG9URnVZZEZlcDBuR2haNkRxSEVza09jV0xSdndQaVRLMUFZZC1CUE1ZNnJxS19XZFhqclE2WktvUUhSYXp6cmd5TzQzMU5NYWlCNUxtUTV3OTFvWXN4M1d0NHZpWWdQZlBhdG9tdkVOY2hWWjJZVjU4NXpxZjdjSUZBZ21rTW9VeXRua0Y4czRwa1lJMkUwU1V6a1Q3S2hfLTjSAbwBQVVfeXFMT01acHRtaGtFYTA4RW82OEsyWGJ2aXhXTXBvSVFSVDdtdkIxUElmc1I2VklKa0w0b3Y3VFBfRWZoc2lyVXhZR1FISWZSdHI3QURGSGhnRzJFdDRYUjZoeGlpX1ctTnJFWl9RQjdLNjgtMVVKT2NfX0pjTUNLZGdFUEFuYi1ZSzdsMFFTcnhBWmFnOWpMLVc1YVhESDItRmxUX3NNX1V4c0JhX1lJclV0YUoxYV9ubnJ6eEdmSWI",
+    "source": "detikcom",
+    "pub_date": "2023-11-27T15:00:00+07:00",
+    "desc": "Mobil Plat Merah Angkut Baliho Ganjar-Mahfud di Simalungun Milik BUMDes&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7318077e0bc5",
     "title": "Pajak Tabanan Adakan Edukasi BUMDes yang Belum Miliki NPWP - Direktorat Jenderal Pajak",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSTVzV0NTWWNmNUM5Mmo2SndMT0ZrX1dpSl9LVFF5VUtudDFlVFRkbVZzRlh6SDVhY3R3TUFWWWFYX2xuTGNwTnVEWHlMUS1nNE15a1RZWmNTeHVDRmhUeVdiV3dSVFVma2E4NEo3UFBtUlQ5TllMcEJJS3puUE9wV09mOUdQZTRLLU9ZNlpiMF9OSS0tTlRB",
@@ -128994,6 +129033,19 @@
     "desc": "Kemendes Gelar Rapat Bahas Permen Dekonsentrasi & Tenaga Pembantuan&nbsp;&nbsp;detikNews",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e50f8f50f476",
+    "title": "Kantor Digeledah-Diperiksa, Ketua Bumdes Kerta Buana Kembalikan Uang - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcUpmTkM4REV3VDVsX09tQ3UwTGxNWlZGdVBKVVRKeU54cmtROHpoVjdfQjdlWjNycEhWZ1VLY19KOVdFa09aaWRlaDQ3SmhvbnFubGZOQnhvRlR5dnMyZDJXQ2h0YjFrV1dnc2xEalhZMVYzVzZycHlnY3pfaXpBaTNEY01XNDRFVUFOTUJ2OE1nMlJPOTR4QVV0M2k4X1pIVU91ckY4RFlXdkNzc0RheDFxOUhld216OGh3dUNkQW7SAcYBQVVfeXFMUGVHTUsxTG5raWtDdTdnRUxzaWVDYnpONlptYVdNS3ZtVGdWRXo1cWw2MFBqR2hFMS1qdnQ2eXBqenR4dnltSlpGaVBabXN4NTltVDFhMmlIWDItY1NOVUxwWklzQ243SHZxX0dXNkRHak9tU0c1MlhSZmFwdEpyWmVieEFJZmN2S0VONXdQMVBlOVg0TVM5emZMZjNlZkxCNnRieHY4cDRrd2dITGI2YmFJcVZLajMtbWV5Z2dfR09EcjZRUXlR",
+    "source": "detikcom",
+    "pub_date": "2022-10-03T14:00:00+07:00",
+    "desc": "Kantor Digeledah-Diperiksa, Ketua Bumdes Kerta Buana Kembalikan Uang&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
