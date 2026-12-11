@@ -78,6 +78,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "08c3e16ea9f8",
+    "title": "Kumpulan Berita sdm daerah tertinggal - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lZ0wtNHpBak5jZEpNQWN3czc1dWpJX1dUWGd1VXhDakN5WU1rSFRYa3NvUzR4REw2dmUtSkc1UVdVYk9STC1acG9Fa1UteFdoNTlBRWlLaHBfSjVhNW9CbGNR",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-11T16:33:19+07:00",
+    "desc": "Kumpulan Berita sdm daerah tertinggal&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "218bb48ceb89",
+    "title": "Kumpulan Berita digitalisasi daerah tertinggal - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1dnVJMU81SGVvQWktQmhYejF1ZjdmQ2gxbDhqdHl2bU5pV1V0alhGaGtGTXJINDNudExTTUJIVnQyYTZSd2xVTHBoRWdPVVByazM0c0NZVDdsbHl2NjZFbEI0dGtXaXpCYVZJWVZB",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-11T16:31:41+07:00",
+    "desc": "Kumpulan Berita digitalisasi daerah tertinggal&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "df48b611a8bc",
     "title": "Kemendes pacu peningkatan talenta digital di daerah tertinggal - ANTARA News",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnprVFoyQ1cxRE91bm1sT09HS0tKTWdnbUMzbl9neTF2bFdQTG5IMHhCQXVjdVpORXJCSmh3cGdxc2ZQRU1iTl9DejgybHRTUVpTU2RKTzVwMWJ2UTF2RTNZN1VWREpkYW54Rmg5dEhMMkJLNGJKYXVwN2MxNjhyZHlIS1paRU15S1FuTlhwbUtwaFFBQUdJQ25RU3E3elBiQmtLd241SdIBqgFBVV95cUxNczFaa2plNWJlSldVWlY3YmdUUzdfVExQWEF1cFdJODVLWkVRU1pkRTBiQ3lXNk9JeWVmeG9meU56VXJMVFpobU9MTVViLXhkcmxpclVOdjFQRHhpaUEwNjV3Wm82ZEpJTGNoYXpCcXYzOFRPUFBBaEJhdm1oOXQ5UHZ1ajNwX2R2NTE4Ty12d1JOTkNEVmFNQXdMaUhNbUlJYl9aTG1sV3BaUQ",
@@ -331,6 +357,19 @@
     "source": "ANTARA News Papua",
     "pub_date": "2026-12-11T08:23:32+07:00",
     "desc": "Penyaluran Dana Kampung&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "bd631f6ac804",
+    "title": "Prabowo: Pemerintahan Kita Paling Banyak Kirim Uang ke Desa",
+    "link": "https://nasional.kompas.com/read/2026/12/11/20594441/prabowo-pemerintahan-kita-paling-banyak-kirim-uang-ke-desa",
+    "source": "Kompas.com Nasional",
+    "pub_date": "2026-12-11T05:59:00+07:00",
+    "desc": "Prabowo Subianto mengeklaim bahwa di bawah pemerintahannya, dana desa dikucurkan dengan nominal paling besar setiap tahun.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
