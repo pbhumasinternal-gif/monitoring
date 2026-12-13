@@ -39,6 +39,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "4cd15d888b5a",
+    "title": "Prabowo Sentil Pengelolaan Dana Desa, Minta Kepala Desa Jangan Bohongi Rakyat - Pos Sindo",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81YXBPMDVPQThHR1E2enBnbVBLZDh3LXl5TnRKSk5XZm4wbi1reUtFaU5panFaM3U1VnZlTC1FRlhsTnVSbUhockdvcFZKd2pZQ3ZYVFJ1LWg4M2NEb2VBbHp4SUx5TVJBNjJ5bHRFdFctU2RLamtQWGgtd0daX2s",
+    "source": "Pos Sindo",
+    "pub_date": "2026-12-13T11:30:00+07:00",
+    "desc": "Prabowo Sentil Pengelolaan Dana Desa, Minta Kepala Desa Jangan Bohongi Rakyat&nbsp;&nbsp;Pos Sindo",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "5e6e2fb02f64",
     "title": "Abraham Liyanto Nilai Wapres Amran Pekerja Lapangan, Titip Wilayah 3T",
     "link": "https://news.detik.com/berita/d-8795905/abraham-liyanto-nilai-wapres-amran-pekerja-lapangan-titip-wilayah-3t",
@@ -73,6 +86,19 @@
     "desc": "Bupati Waropen Awasi Penyaluran Dana Desa Tiga Distrik&nbsp;&nbsp;RRI.co.id",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "71eb39a7c315",
+    "title": "KP2KP Tembilahan edukasi BUMDes tingkatkan kepatuhan pajak",
+    "link": "https://riau.antaranews.com/berita/249985/kp2kp-tembilahan-edukasi-bumdes-tingkatkan-kepatuhan-pajak",
+    "source": "ANTARA News Riau",
+    "pub_date": "2026-12-13T08:02:00+07:00",
+    "desc": "Kantor Pelayanan Penyuluhan dan Konsultasi Perpajakan (KP2KP) Tembilahan melaksanakan penyuluhan perpajakan secara perorangan (one on one) guna memberikan edukasi ANTARA News riau 154 ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -111226,6 +111252,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b3dc0214b8e0",
+    "title": "Foto : [HOAKS] 700 Kepala Desa Ditangkap KPK karena Penggelapan Dana Desa - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFR4QkZod2pfMF9vWTZuelBSQTBmWTluVWVQYkd5dDRXeWcwU2JIdjQ5NHh4ek5HdnlTd2VFN3lRY1BCTW43ajUwM2paTHJrb3VRZFR4THJVUDVaR3g4NnFBSTBGYXJadlA2UEFIdmZ6V0dfa1FtZGNFaGNQa2VjZmE4N1JqUmMzN3lsUVluck9md0w1cC1IWi1hc0Rtb2xGQUlBWWRBMnFUbF9nZmVkcnEwbmpDQTZSTGFRUGszZ1lyZw",
+    "source": "Kompas.com",
+    "pub_date": "2026-01-02T15:00:00+07:00",
+    "desc": "Foto : [HOAKS] 700 Kepala Desa Ditangkap KPK karena Penggelapan Dana Desa&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "b3bf24edee2e",
