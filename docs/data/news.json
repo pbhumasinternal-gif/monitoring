@@ -1,5 +1,18 @@
 [
   {
+    "id": "853b6ac74a8c",
+    "title": "Dinas PMD Labuhanbatu Utara Kembangkan SIMORA DESA, Dorong Monitoring Realisasi Dana Desa Berbasis Digital - JurnalPost",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVRibVlRRE9Fbl9KWUEtV3FzZVZySGpIY0trMzNTZ2hVZTVsY1QzNFhfMzdPMW1udlNKQ29aTGN5ZXNuYTU0THJfVGxSUUFKUnI0cDBpUGxUaEl0SXBQVmNSQXJKd3ZfVG1hTXIydFdxbERSb2xUdEtWOEdiRXY2MV9KQnBUQnc",
+    "source": "JurnalPost",
+    "pub_date": "2026-12-13T22:21:39+07:00",
+    "desc": "Dinas PMD Labuhanbatu Utara Kembangkan SIMORA DESA, Dorong Monitoring Realisasi Dana Desa Berbasis Digital&nbsp;&nbsp;JurnalPost",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "dee1e052b5ba",
     "title": "Gandeng Kadin Jatim, Kemendes Buka Akses Pasar Industri bagi Produk BUM Desa - Harian Bhirawa",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbi1SM2dmWW9aci11eG9uMENGSzcwdVlNR0ROMVF2LWs0VFFwWFhMZ2NBMTFmLWVGM2Q4ZFlFWkJFazRkRkxrd2Nqb0RuamN3cUgxVWdOUUFzNVFxdm9HbDZQYmdTTjJVSkpSSVFRc2JfeU51LXpteXlCMW11cWZSellRekpqSmUwWV84ejF3NDhsZTdSSUFDSWhIY0J3OWp0dHZfQVN2MA",
@@ -180,6 +193,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "594fd3441192",
+    "title": "Rekrutmen TAPM Kemendes PDT Memanas! GMBI Soroti Kandidat Yang Beririsan Dengan PAN",
+    "link": "https://lampungtoday.com/rekrutmen-tapm-kemendes-pdt-memanas-gmbi-soroti-kandidat-yang-beririsan-dengan-pan",
+    "source": "lampungtoday.com",
+    "pub_date": "2026-12-13T13:45:00+07:00",
+    "desc": "PESISIR BARAT—(LT)—Rekrutmen Tenaga Pendamping Profesional (TPP) Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT), khususnya […] ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "538c67d653c6",
