@@ -1,5 +1,18 @@
 [
   {
+    "id": "df3b44db3ba9",
+    "title": "Yandri Susanto Raih Penghargaan Pemimpin Publik Inspiratif - شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VWk1FSDFnc1NNUXplSzlneUxfZ1F5Q2ZGYUhvcE5POE0zZTFaS3JfN1dvYXRxeTV3TUE0bS1oMTM4VkdTOXd1dHlGSFptWDRSaVU4",
+    "source": "شبكة تواصل الإخبارية",
+    "pub_date": "2026-12-13T18:00:47+07:00",
+    "desc": "Yandri Susanto Raih Penghargaan Pemimpin Publik Inspiratif&nbsp;&nbsp;شبكة تواصل الإخبارية",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 5,
+    "sentiment_tag": "Apresiasi & Penghargaan"
+  },
+  {
     "id": "051d5dc7b93c",
     "title": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa - detikNews",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQW9wMVY1ajZtRV90Y01mQU83R083X3NBT0VQTHJXNWNOQ0hRVHFhdmhXc01jU3RQRllYbW9md0wxZGFrbkliVkZrZWhqV0o2cVpXT3NIRmJObldZcWRKd0hZNnpDTVBBT3BxWWxqVmx1YUV3a2pOZ0dhNmdvQl9uNDRYeU9fcmR4d2NKcVRjNERqRjdYckRNZklheVQ5QXVlSTBhazRFdXLSAa4BQVVfeXFMTUNRS0QtRFMwcWtoYjhFb1lzMEM5TDJ5UXo2NlJnMy1Pa2NxUDI1Q3Y2YTVfM29ySFotSkpFQ3JtVjhYRERkWUpnRVhWRnpNaXBXMU4waTFsS0tyam1obkRwakNHVHpHY1l5ZnJ3ZXV4Z3JZbVVadFhhT2RGZUN6SGVUUDdObENva09XcVJGUUlST2tVSURIVzZqZlBVZGVibWM5UGl1MkE1TDc5UF93",
@@ -177,6 +190,19 @@
     "desc": "Konsultan Dana Desa Di Tidore Ditangkap Di Jayawijaya&nbsp;&nbsp;ANTARA News Papua",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a35f3cac931b",
+    "title": "BUMDes dan Koperasi Merah Putih Jadi Motor Baru Ekonomi Desa",
+    "link": "https://www.medcom.id/ekonomi/bisnis/aNr1rpzK-bumdes-dan-koperasi-merah-putih-jadi-motor-baru-ekonomi-desa",
+    "source": "Medcom.id",
+    "pub_date": "2026-12-13T03:09:00+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) mendorong sinergi Badan Usaha Milik Desa (BUMDes) dan Koperasi Desa Merah Putih (KDMP) untuk memperkuat perekonomian desa.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
