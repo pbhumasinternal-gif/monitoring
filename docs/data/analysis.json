@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14 16:01 WIB",
+  "last_updated": "2026-12-14 16:31 WIB",
   "days_analyzed": 30,
-  "total_checked": 2214,
-  "dominant_topic": "Dana Desa (832 berita), Kemendesa PDT (494 berita), BUM Desa (476 berita), Daerah Tertinggal (412 berita)",
+  "total_checked": 2215,
+  "dominant_topic": "Dana Desa (834 berita), Kemendesa PDT (494 berita), BUM Desa (476 berita), Daerah Tertinggal (411 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -22,13 +22,13 @@
         "title": "Dana Desa Belimbing Disorot! MARKAS Seret Dugaan Penyimpangan Rp826 Juta ke Kejati Sumsel - Harian Rakyat",
         "source": "Harian Rakyat",
         "topic": "Dana Desa",
-        "core_issue": "Dana Desa Belimbing Disorot! MARKAS Seret Dugaan Penyimpangan Rp826 Juta ke Kejati Sumsel&nbsp;&nbsp;Harian Rakyat..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
       },
       {
         "title": "Dana Desa di Jembrana Anjlok Drastis, Program Fisik Terpaksa Direm - Radar Bali",
         "source": "Radar Bali",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
+        "core_issue": "Dana Desa di Jembrana Anjlok Drastis, Program Fisik Terpaksa Direm&nbsp;&nbsp;Radar Bali..."
       },
       {
         "title": "Polemik Dana Desa Rp5 Miliar: Narasi Besar vs Realitas Aturan - Kompasiana.com",
@@ -58,7 +58,7 @@
         "title": "Prabowo Bantah Anggaran Desa Dipangkas dan Klaim Dana Naik - CentralBatam",
         "source": "CentralBatam",
         "topic": "Dana Desa",
-        "core_issue": "Prabowo Bantah Anggaran Desa Dipangkas dan Klaim Dana Naik&nbsp;&nbsp;CentralBatam..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
       }
     ]
   },
@@ -75,13 +75,19 @@
         "title": "Cegah Korupsi Dana Desa, Kejagung Beri Penyuluhan Hukum di Ogan Ilir - www.trawlmediaindonesia.id",
         "source": "www.trawlmediaindonesia.id",
         "topic": "Dana Desa",
-        "core_achieve": "Cegah Korupsi Dana Desa, Kejagung Beri Penyuluhan Hukum di Ogan Ilir&nbsp;&nbsp;www.trawlmediaindonesia.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
       },
       {
         "title": "Cegah Korupsi Dana Desa, Kejaksaan Beri Pendampingan Hukum Lewat 'Jaga Desa' - detikNews",
         "source": "detikNews",
         "topic": "Dana Desa",
-        "core_achieve": "Cegah Korupsi Dana Desa, Kejaksaan Beri Pendampingan Hukum Lewat 'Jaga Desa'&nbsp;&nbsp;detikNews..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
+      },
+      {
+        "title": "Dana desa Cilacap Rp97,998 miliar tersalur 100 persen, pemkab perketat pengawasan menuju APBDes 2027",
+        "source": "Portal Purwokerto on MSN",
+        "topic": "Dana Desa",
+        "core_achieve": "if(matchMedia(\"(prefers-color-scheme:dark)\").matches){const s=document.createElement(\"style\");document.head.appendChild(s);s.type=\"text/css\";s.appendChild(document.createTextNode(\"body{background:#242..."
       },
       {
         "title": "Yandri Susanto Raih Penghargaan Pemimpin Publik Inspiratif - شبكة تواصل الإخبارية",
@@ -93,7 +99,7 @@
         "title": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa - detikNews",
         "source": "detikNews",
         "topic": "Kemendesa PDT",
-        "core_achieve": "Mendes Yandri Raih Penghargaan Berkat Program 12 Aksi Bangun Desa&nbsp;&nbsp;detikNews..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
       },
       {
         "title": "UNIDA Gontor Serahkan 5 Kolam Lele ke BUMDes Jebeng, Dorong Ketahanan Pangan",
@@ -112,12 +118,6 @@
         "source": "TribunNews.com",
         "topic": "Kemendesa PDT",
         "core_achieve": "Mendes Yandri Susanto meraih Beritasatu Awards 2026 kategori Pemimpin Publik Inspiratif atas kontribusinya bagi kemajuan desa...."
-      },
-      {
-        "title": "Pemdes Sirnaresmi Sukses Salurkan BLT DD Terakhir Tahun 2026 - | Sukabumizone",
-        "source": "| Sukabumizone",
-        "topic": "Dana Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x20, 0x20134030, 0x300881, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https:/..."
       }
     ]
   }
