@@ -117,6 +117,19 @@
     "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
+    "id": "9f2ad261c9e0",
+    "title": "Presiden Prabowo diminta jelaskan rincian dana desa Rp 4-5 miliar",
+    "link": "https://www.msn.com/id-id/ekonomi/ekonomi/presiden-prabowo-diminta-jelaskan-rincian-dana-desa-rp-4-5-miliar/ar-AA2jyANN",
+    "source": "Tribun Medan on MSN",
+    "pub_date": "2026-12-14T21:41:02+07:00",
+    "desc": "Ringkasan Berita: Presiden Prabowo Subianto diminta memberi penjelasan rinci mengenai klaim dana desa Rp 4-5 miliar. Ketua PABPDSI Simalungun, Buyung Tanjung, menuntut transparansi anggaran desa agar ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "acda5c43726c",
     "title": "Distribusi MBG ke Wilayah 3T Halmahera Selatan, 1.976 Paket Disalurkan Lewat Jalur Laut - Bisnis.com - Foto",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbUhwVzlXWkxCV19YNlB5QXhRWEVETmplRy1PZnFlNG1Md2hRMXVfREhTRU9oWnZvUENYY09rN3FvS2k0SS1yeE9Tb3RzV3B2SEFSWjhlOFZqaW1KLVY1S2o2anU4V3p5cnRMVEhxY3JhMENTemliOU5heVdOOTVKOXhNZ2J4b2VYQWZaVnJuS0l5MkpTNXFUMGhSbFI1ZkNJcjBSUTdJRU1Lb0d6RHNBcWtzQkxzbXBfeW03VG1DNkZlNWZfNkRLWk1tMA",
@@ -1011,6 +1024,19 @@
     "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e235b18ed101",
+    "title": "Kemendes PDT Perkuat Sinergi BUMDes dan Koperasi Desa - CentralBatam",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRVlvRmNYbE9UbTBKRHNwazljUUx6cEFiNHZselFTcnFwWU56dW0zd3dEZG5MRWRtNjl1UUhQa0taQkJXemJFbDhtQl9MckpKd2t1enlPdDlMTEpmZTZxN2I4RFdSMnE0bDZ1VTZLRVFxSXQ1Y1E",
+    "source": "CentralBatam",
+    "pub_date": "2026-12-13T18:37:44+07:00",
+    "desc": "Kemendes PDT Perkuat Sinergi BUMDes dan Koperasi Desa&nbsp;&nbsp;CentralBatam",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
