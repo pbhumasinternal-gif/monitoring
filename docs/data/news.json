@@ -1,5 +1,18 @@
 [
   {
+    "id": "a4cb1a389c6c",
+    "title": "Kemenkop bakal revitalisasi gudang KUD jadi pusat distribusi KDKMP",
+    "link": "https://www.antaranews.com/berita/5921023/kemenkop-bakal-revitalisasi-gudang-kud-jadi-pusat-distribusi-kdkmp",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-15T00:58:18+07:00",
+    "desc": "Kementerian Koperasi (Kemenkop) bakal merevitalisasi gudang-gudang milik koperasi unit desa (KUD) untuk dijadikan pusat ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "0e18026427dd",
     "title": "Menkop usulkan KUR barang untuk dukung fungsi \"offtaker\" KDKMP",
     "link": "https://www.antaranews.com/berita/5921007/menkop-usulkan-kur-barang-untuk-dukung-fungsi-offtaker-kdkmp",
@@ -102422,6 +102435,19 @@
     "desc": "Bakom: Digitalisasi pembelajaran diperkuat di wilayah 3T pada 2026&nbsp;&nbsp;ANTARA News Yogyakarta",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "7bcf6cf63322",
+    "title": "Kumpulan Berita bumdes desa kandolo - ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOV3JaSHV6VUNOZmktX1ZvRFRYcFNkQXBzc3hQY1pFZHpfa3BqaGJYYXRDZm9JN180NEMyMDBzeHQ2SUdOa3JTV0NKY2tCZEQxU29jbjluNHBfT2gxTnZuSENoSQ",
+    "source": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur",
+    "pub_date": "2026-07-02T13:44:33+07:00",
+    "desc": "Kumpulan Berita bumdes desa kandolo&nbsp;&nbsp;ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
