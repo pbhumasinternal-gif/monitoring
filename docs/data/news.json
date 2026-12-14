@@ -105092,6 +105092,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "64d971a5d6b1",
+    "title": "Kemendes dorong pengembangan desa wisata kawasan Anyer-Carita-Cinangka",
+    "link": "https://www.antaranews.com/berita/5570980/kemendes-dorong-pengembangan-desa-wisata-kawasan-anyer-carita-cinangka",
+    "source": "Antara News",
+    "pub_date": "2026-05-18T08:59:00+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto saat menghadiri pembukaan Movenpick Resort Carita di Kecamatan Carita, Kabupaten Serang, Provinsi Banten Minggu (17/5/2026).",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "c997546b700d",
     "title": "KPP Denpasar Barat Edukasi BUMDes Dauh Puri Kaja - Direktorat Jenderal Pajak",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Hc3lNRWVMTjV0SkppS2t4UC1yU0VWWEp3RzNmUjJJbnRYaVIxa2J5SlZ5dEFhVW5nQl9MZDdVMTJIanpiV01ubw",
@@ -118605,6 +118618,19 @@
     "source": "bgn.go.id",
     "pub_date": "2025-05-08T14:00:00+07:00",
     "desc": "Kuatkan Peran BUMDes, BGN Luncurkan SPPG Tridadi&nbsp;&nbsp;bgn.go.id",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f6b173d6dc38",
+    "title": "Forum BUMDes se-Yogyakarta segera luncurkan 15 SPPG dukung Program MBG - ANTARA News Yogyakarta",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnMwdXJjWVo0WURYLWZ3Y1dWUXdCemo3d2tCQ0ZSc09JbEpUWUZhZG96aGhzQUpNRjZHTFJBcUQxUjRDOEVTSWh1cTRmMlpYVFNwbkpuV2tPdnFCN3Y5NE5ScGZtbjNXQm5hUWJqVlZfbFBZVkE0LXllWVdwY19WRGxiU3ZfTHVjOXBvQ3VGajdoMldIM3hPb2tWOVRfWlU4T08zXzRlVTRfdzZwODRFNEVfSQ",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2025-05-08T14:00:00+07:00",
+    "desc": "Forum BUMDes se-Yogyakarta segera luncurkan 15 SPPG dukung Program MBG&nbsp;&nbsp;ANTARA News Yogyakarta",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
