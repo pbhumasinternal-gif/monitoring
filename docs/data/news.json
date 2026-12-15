@@ -1,5 +1,18 @@
 [
   {
+    "id": "9294be432261",
+    "title": "Kades Bantah Dana Desa Rp4-5 Miliar - Berkatnews TV",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2b3ZNSk9TenNzX2M2LXdrLU9WWk9GcEVCWXR2LWV3M2Fqa3ozdWhwVktaRnRDNE5vWGcwY28wRzYzUmVQYUNwVHhpTTZ3R1JIdGdlWFN0bENLSWsyUzNIRW9mVi10dU5qUmxOSzkxZlpYRGhmaUFMOHB2Z1E",
+    "source": "Berkatnews TV",
+    "pub_date": "2026-12-15T19:03:01+07:00",
+    "desc": "Kades Bantah Dana Desa Rp4-5 Miliar&nbsp;&nbsp;Berkatnews TV",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "2f166fff988f",
     "title": "Jawab Keresahan Warga, Bupati Siak: Sudah Kami Cek, Tidak Ada Dana Desa Rp4-5 Miliar - Media Center Riau",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcW00T3B1MUlRdU9tbHNJTDBRZ0RUSzB3a3hqVjVrTUdTRGRVWWNiNHhlOFJFUnEzM3ExVWpCRm9DYjkwTWpJemdGU1RQdjZaOTNaOHRtOUVKbWV6TUFqYTZIQl9fV1dEczVDQVVxd3ZtV3c0TWhFRFBpQ3MxaTlmb2l6U2hwcUIwMG1feEhKNndaWEl4cnNVeGxGdVZPN1ZyMmw1QjYwRF95WjdOd0pMT3E2NmNwN051",
@@ -398,6 +411,19 @@
     "desc": "Kenalkan Wisata Umbul Bandung Randualas, BUMDes 5758 Tamanmartani Gelar Jalan Sehat dan Zumba&nbsp;&nbsp;Media Center Sembada",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "7eb156051317",
+    "title": "Prabowo Sebut Rp4–5 Miliar Mengalir ke Desa Setiap Tahun, Mendes: Bukan Hanya Dana Desa - BITV Online",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWFtUnJtZzVzX0hUSmlhNmtKWkFyZzR1QVRPTlUtZHZoS21DY0RWVmptcGhlQ19LM2daOFNUNDJaTmszOWFGQmlOSndCcWxCQ3F2bkEyNzNvZE1wUEJhZ3ZuR0k0UkNLR2ZYQjd6dGgwMGZBZUw5RU1ORk5QdXlITUlGTVIzVVVETlhxMW5Kd2k2alVmd3ZpR09BU2w3QU5JN0ZiYkV2ZV9lX3ViM1ZkUDIwVjhpS21zWFlnaGVqQUdlc0lsUDU4OWVCVdIBywFBVV95cUxOeEFoSXkybEJuRkNBV05DYXlkWGVHSzA4MVZqX0VrSmhtYU1rb2NNeFVxb0VmRnVyMlNTcGNTMk9tOEhpandMTTVVTlRSSm9VVVZZcE1kN3Nob3BLNVZPeXZrd3VyWXkyZUdwMUtiZ3Q1czc4Rnc0RFZySkRIX3FTRGEzY0k3OGpMcGZqZUZ6RV84WGMwVEd1U1ItRG95VkJ4UVBwRjBaNVR3RnF0U0JCOXhLYjZ2SnJoT3J6Qzc5aWZ2MVF0ZFBmLV9IWQ",
+    "source": "BITV Online",
+    "pub_date": "2026-12-15T14:13:00+07:00",
+    "desc": "Prabowo Sebut Rp4–5 Miliar Mengalir ke Desa Setiap Tahun, Mendes: Bukan Hanya Dana Desa&nbsp;&nbsp;BITV Online",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -934,6 +960,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi Publik"
+  },
+  {
+    "id": "6ae4e757a7dc",
+    "title": "Bengkulu Dapat Rp37,82 Miliar dari Kemendes, Jalan hingga Air Bersih Jadi Prioritas",
+    "link": "https://bengkulu.tribunnews.com/nasional/109768/bengkulu-dapat-rp3782-miliar-dari-kemendes-jalan-hingga-air-bersih-jadi-prioritas",
+    "source": "Tribunbengkulu.com",
+    "pub_date": "2026-12-15T03:13:00+07:00",
+    "desc": "BANTUAN-Provinsi Bengkulu mendapat dukungan bantuan pembangunan desa senilai Rp37,82 miliar dari Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) RI.Menteri Desa dan Pembangunan Daera ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "9bd1283b92ae",
