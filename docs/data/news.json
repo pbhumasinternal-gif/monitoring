@@ -1,5 +1,31 @@
 [
   {
+    "id": "6b9621b0e5e7",
+    "title": "Dugaan praktik Mar'up anggaran dana desa ( ADD) Tahun 2024 - 2025 kembali mencuat di kabupaten Mandailing Natal, kali ini, dugaan tersebut terjadi di desa Hutapungkut Julu. kecamatan kotanopan - Kicaunews",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQbmN5Z2R2RXhaX3hGZ0tJakc4X2l5anBlemhDVGR1aHY1bUgwRUNxX0d5SmZXSlA3ZUkwQzFiRWwxQ0VzU2JoQWxjV3RCWVdwd1NlMk1yWEdoMVlOamtrMzg0cXJDWi1Eejg2Sk84RDhHREZ2VHRwblB1M1hTdHRBNlJLMkxUT1l4UWRXb3lZMFFmMHJQazMyZFRva3JUaGtJbjVIQnhQZndoSURWall5dzZuQTNuamh6dGo5SGFqazdHbGwxNlRqUlpocVRhSTl5RmFMNDlLdjlfTlJVMzgzUUZITDd6WnBEUVVhblhiTEhtX3h6dElBNTg1RmN5M01wT3ZxVEVQaVpSeEI0RUZxbm9uVTVXRGZCT0JVWlk0dko3ZGk1Zk5kVFRkWFBJeWJVbGhVOGNJeElXN0N6T1E",
+    "source": "Kicaunews",
+    "pub_date": "2026-12-15T15:10:38+07:00",
+    "desc": "Dugaan praktik Mar'up anggaran dana desa ( ADD) Tahun 2024 - 2025 kembali mencuat di kabupaten Mandailing Natal, kali ini, dugaan tersebut terjadi di desa Hutapungkut Julu. kecamatan kotanopan&nbsp;&nbsp;Kicaunews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e7d5a803d41f",
+    "title": "Dana Desa Rp5 Miliar: Papdesi Karawang Masih Menunggu - Radar Karawang",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGZVUjdxVTlJS0ptVW1DZjk4eXlLdTAtbjRSTHpzcVQyVFJIVVp3MzROcmpjTUxLYUtfWEkyN3VrSVZVd011V2ZuV2prQkZBcXFtZmtnbzlKWWxtYlcwR2JmUTYxcVh4QnBJOTdDNkk1bTZlMVJZZUc5V0pPTGlIWlcxSnc",
+    "source": "Radar Karawang",
+    "pub_date": "2026-12-15T15:08:05+07:00",
+    "desc": "Dana Desa Rp5 Miliar: Papdesi Karawang Masih Menunggu&nbsp;&nbsp;Radar Karawang",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "19099c1ea79e",
     "title": "Kemendes minta pemerintah desa petakan kerawanan narkoba",
     "link": "https://www.antaranews.com/berita/5921771/kemendes-minta-pemerintah-desa-petakan-kerawanan-narkoba",
@@ -440,6 +466,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "59b070723b1c",
+    "title": "Kemendes Gandeng 10 Asosiasi Desa Garap Budidaya Ikan, 40 Ribu Titik Ditargetkan pada 2029",
+    "link": "https://suaradesa.co/kabar-desa/kemendes-gandeng-10-asosiasi-desa-garap-budidaya-ikan-40-ribu-titik-ditargetkan-pada-2029",
+    "source": "suaradesa",
+    "pub_date": "2026-12-15T07:04:00+07:00",
+    "desc": "Suaradesa.co - Desa embali ditempatkan sebagai salah satu ujung tombak program ketahanan pangan nasional. Kali ini, Kementerian Desa dan Pembangunan ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
   },
   {
     "id": "e4ba54351b24",
@@ -1534,6 +1573,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "65d38e1e524a",
+    "title": "KPK Sebut Ada 851 Kasus Korupsi di Desa Sejak 2015",
+    "link": "https://www.hukumonline.com/berita/a/kpk-sebut-ada-851-kasus-korupsi-di-desa-sejak-2015-lt6b20edc6c9b5b",
+    "source": "Hukumonline",
+    "pub_date": "2026-12-13T23:00:00+07:00",
+    "desc": "Modus 973 pelaku korupsi dana desa umumnya sama, yakni korupsi pengadaan barang dan jasa, mark up harga, laporan fiktif, nepotisme, dan pemotongan honor pekerja ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "853b6ac74a8c",
     "title": "Dinas PMD Labuhanbatu Utara Kembangkan SIMORA DESA, Dorong Monitoring Realisasi Dana Desa Berbasis Digital - JurnalPost",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVRibVlRRE9Fbl9KWUEtV3FzZVZySGpIY0trMzNTZ2hVZTVsY1QzNFhfMzdPMW1udlNKQ29aTGN5ZXNuYTU0THJfVGxSUUFKUnI0cDBpUGxUaEl0SXBQVmNSQXJKd3ZfVG1hTXIydFdxbERSb2xUdEtWOEdiRXY2MV9KQnBUQnc",
@@ -1943,6 +1995,19 @@
     "source": "RRI.co.id",
     "pub_date": "2026-12-13T10:03:00+07:00",
     "desc": "Bupati Waropen Awasi Penyaluran Dana Desa Tiga Distrik&nbsp;&nbsp;RRI.co.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5c345cb16b59",
+    "title": "Dana Desa Rp 1 M, Prabowo Heran Warga Masih Tak Punya Jembatan - law-justice.co",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEUzODBCd2t6VE1kX1g2WWtYUFlELU0zaWd5elNBM1pkbVBXRUw3bE93RC13VGY5VWMyNHdwRkxQUDdxWFhXVFMxcXYzY0VfN3pUYXJPLTZaSEVZY0xibjM0Q01hY2JCU0RUeXlHeDBvSS1WVndHZlNmbTBHTUU5eVl4WlJEeUl0aURGQVZtOERXeVR4R2NoNXgtcTNXNGVQNG5aQ3Q4WQ",
+    "source": "law-justice.co",
+    "pub_date": "2026-12-13T09:13:00+07:00",
+    "desc": "Dana Desa Rp 1 M, Prabowo Heran Warga Masih Tak Punya Jembatan&nbsp;&nbsp;law-justice.co",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
