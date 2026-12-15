@@ -1,5 +1,18 @@
 [
   {
+    "id": "6af409702935",
+    "title": "Kodam Bukit Barisan terima sarpras dan perlengkapan KDKMP",
+    "link": "https://www.antaranews.com/video/5922872/kodam-bukit-barisan-terima-sarpras-dan-perlengkapan-kdkmp",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-15T22:49:49+07:00",
+    "desc": "ANTARA -&nbsp;Pangdam I Bukit Barisan menerima Distribusi Primary Sarana dan Prasarana Koperasi Desa Kelurahan Merah ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "195d912ab471",
     "title": "Kemendes Gelontorkan Rp 38 Miliar untuk 100 Desa di Bengkulu - detikcom",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQi1lazY1b3pfR09LYm5FOTAyT3BRSnJDb2xCbkFUbFp1eldpTzFWMGFYZURpLTZZX2VMdG12RWdnRVdTRjlZNlo4RzNrTFV0dzBBejJHUTJ0VzAwaE8wTUtGcDZDU3lIcTJJZFp5d3pHZ3gwaENvcmF3cGxlQmZGTXFKNlVaV1Z6X1dFeGNxUURBd0VEbHNrVkU4anF3czRIMjNUb2VYcXV2LXNzcHfSAbMBQVVfeXFMUGVPa2NQRWNzZDBBQVdyc2VwTGVGQm5QLWtmQWNyNjFRYkNPTEpJbHRpS09pNkJEMHlmdlloZzBXSWtpbklZUDhsaWlQLXk5UVZUSFQ4TUNvS3BsVTd0dVlJWXFKTU9hck5OeXBBMTdDMWxrVTNyX0UxNEs2d3RYbWo1LVhuYjZGenFGMDF2enEwT3NYeEFlQWh4U1pnY0dWSFNCRmVBcG9xcEQ4Yi02RXNBVHM",
@@ -21,6 +34,19 @@
     "desc": "Kemendes Gandeng TNI AD Bangun Ratusan Desa di Bengkulu, Siapkan Anggaran Rp38 Miliar&nbsp;&nbsp;MetroTVNews.com",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "592a60134caf",
+    "title": "Akhid Kritik Klaim Dana Desa Rp5 Miliar per Kalurahan, Realita Hanya Rp373 Juta - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54MGc4MmhBSTlqdUxxbWhSVHVqZFB5dl9lS2NwX2swVk5MUU1NbGEwUEtnMWp4d2ZzblQw",
+    "source": "Howl.Link",
+    "pub_date": "2026-12-15T21:57:02+07:00",
+    "desc": "Akhid Kritik Klaim Dana Desa Rp5 Miliar per Kalurahan, Realita Hanya Rp373 Juta&nbsp;&nbsp;Howl.Link",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -60,6 +86,19 @@
     "desc": "Matahukum Soroti Program Jaga Desa Kejagung, Pengawalan Dana Desa Dinilai Masih Rapuh&nbsp;&nbsp;Teras Media",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f333d4b9f14a",
+    "title": "Berita Terkini Harian Beasiswa Kemendes Ke Jepang Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vbXpwQzVTR3FnYURWRUdSTzNQOVpmejBTV2JvRFFUMlBPMmlTUTdSVHd5UXkxQnZ2TjRpa3o4bUNjZ1hrZ1VPb0VaUjlxc2hZclBzNTZKMDRXT2JsQjhCd3Fvb0E",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-15T20:35:24+07:00",
+    "desc": "Berita Terkini Harian Beasiswa Kemendes Ke Jepang Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
