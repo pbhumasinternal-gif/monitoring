@@ -1,5 +1,18 @@
 [
   {
+    "id": "408def41c445",
+    "title": "Korupsi Dana Desa Bungaiya 2022-2023 Divonis 5 Tahun Penjara - Mitra Sulawesi",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd01wNnlDaThfVmZncHZjcjlvSkRIeVpVMHpfUS0xU25wZUUzT2czV0t1Z2dWOEdadEdtTENUVUNkamFEYXBhNUtTdDJzc3ZNcjk2dE5PQUZnRVBkSWJ0ZXpSOUlSWG1FX25EOEZVcncwcXl4eFFfTU55WENDcWU0UlgyenFRVzFPMzB4V2VVVlBxT0EwSkk1cUVCR3pFdw",
+    "source": "Mitra Sulawesi",
+    "pub_date": "2026-12-15T19:52:24+07:00",
+    "desc": "Korupsi Dana Desa Bungaiya 2022-2023 Divonis 5 Tahun Penjara&nbsp;&nbsp;Mitra Sulawesi",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "9294be432261",
     "title": "Kades Bantah Dana Desa Rp4-5 Miliar - Berkatnews TV",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2b3ZNSk9TenNzX2M2LXdrLU9WWk9GcEVCWXR2LWV3M2Fqa3ozdWhwVktaRnRDNE5vWGcwY28wRzYzUmVQYUNwVHhpTTZ3R1JIdGdlWFN0bENLSWsyUzNIRW9mVi10dU5qUmxOSzkxZlpYRGhmaUFMOHB2Z1E",
@@ -50,6 +63,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
+    "id": "75eba7a34ac7",
+    "title": "Berita Terkini Harian Prabowo Dana Desa Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IQ0ViZWZhRWVZVWpDcV80R19taVpvUkR6dU1VWHlqOWFCNnU4LXFiR201TVpZWDBxS0ZaMDhmTW9PRW5acFdzX1RUQ1VybWZWNEJfSW9XZw",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-15T17:45:11+07:00",
+    "desc": "Berita Terkini Harian Prabowo Dana Desa Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "ff6e787dafec",
@@ -164,6 +190,19 @@
     "desc": "Menteri Yandri Susanto menyiapkan desa tematik di Bengkulu untuk hilirisasi pisang Enggano. Rp 38 miliar dialokasikan untuk 100 desa mulai 2027.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c73acf94ca33",
+    "title": "Edy Wuryanto Soroti Ketimpangan MBG, Dapur di Wilayah 3T Belum Terbangun - Suara Merdeka - Suara Merdeka",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV1BjUnFDY0ZBMXF6S0I4LXFERkhmQ0p5X180NTNuay14bjZvaHQyNHNVNU1qUzB1SXBCYUo1T19qdExCRmtzYnBGaGVra3pSZE5WZXF0dGItOXE3WjhOb01Lbk1kRmFzSkhBMlFRZXVZTVBNTGd2MTZPa2R2bmVZOWZoSEZqendjUl9LTmVDcFZzSmtQOE1IYVRDNzRRdkEzLTVtbEZsV0JyRmp0ZDliZlB1WVVGalJyVDBSbdIBwgFBVV95cUxOQnI4VHVlUWM4UlhyMElybU1jczhEdGF6M0k2YXhZX0ZCZGVweVhKeE5xclhZamlabnV3ZnV5eXZqRkdBTFB1S2NtMThVcUhlVGI2SmhRa0JUdWhyRVVRSnk2U1JyVXBVS0JUMTZhX093OGI2R2QzTEtHUTc3bmJTTTQ5U1owMXBHM3NQTUwzc0trSUxmVDctTHJRb1g4VGJtZlhzdC0xVFUxclpNZkVYTGxuR2ZTeG41YkZPTXFfZUo4dw",
+    "source": "Suara Merdeka",
+    "pub_date": "2026-12-15T16:30:00+07:00",
+    "desc": "Edy Wuryanto Soroti Ketimpangan MBG, Dapur di Wilayah 3T Belum Terbangun - Suara Merdeka&nbsp;&nbsp;Suara Merdeka",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -104037,6 +104076,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5544b0a7c50e",
+    "title": "Kumpulan Berita korupsi bumdes - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3YW55TWMyem9UTm1TZzVLaS1DUklLYzA0TlZfTnVab3h6aDNhNWdqbVY3MlZYOFI3eHJjbVVmVG9MeHhrQXhUbW8yTi1DcWVpLWpxZkFWbVIzODcy",
+    "source": "ANTARA News",
+    "pub_date": "2026-06-29T05:32:49+07:00",
+    "desc": "Kumpulan Berita korupsi bumdes&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "2f0ad2e4e7b7",
