@@ -1,5 +1,31 @@
 [
   {
+    "id": "90bbce79a41b",
+    "title": "Kades Hutajulu Apresiasi Bantuan Kemendes untuk Infrastruktur Desa - Tekape.co -",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUZuTDRHLU5peV8waTFWLU1mSzJWanpaTTlUZnFZXzhPV1dPbXA3RzNyaUQxWTZpNGRwc3NWNE5MUXlQWmdYbUpYM2U1WmNRaTQ0OUwydjFCaHVlaWJHWDhWMVBqSFNfb1pPUW80Q05Pc0xCUEpTTjFDM1JFX2ptdzIyYlc0M1BZR293bDJ3",
+    "source": "Tekape.co -",
+    "pub_date": "2026-12-15T10:16:47+07:00",
+    "desc": "Kades Hutajulu Apresiasi Bantuan Kemendes untuk Infrastruktur Desa&nbsp;&nbsp;Tekape.co -",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
+    "id": "6c10f38a048a",
+    "title": "Bukan Transfer Tunai! Mendes Yandri Luruskan Pernyataan Prabowo soal Dana Desa Rp4-5 Miliar - Lingkar TV",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXY0MVZMNk9WUWs3VlJYVC1aMFJDSWZEeVppenhqVXg3cGFCTEVibFAwRWxkRTI1Szl5eXBkZHdydVNVelFMZVBTLXg0eUZoaHRuelZKQjJxOVUwS1BNbVZjVUFTTzY1VUlsbU4zOVZCb19LTGplSUdBWmJHUUpwZkNwUVFmV1AwQzZyYzdUS3hDNmZiVmE5ZkVuMWVpZEdXV3BTdlBsNUZYX2NlUkhubUNsUQ",
+    "source": "Lingkar TV",
+    "pub_date": "2026-12-15T10:08:13+07:00",
+    "desc": "Bukan Transfer Tunai! Mendes Yandri Luruskan Pernyataan Prabowo soal Dana Desa Rp4-5 Miliar&nbsp;&nbsp;Lingkar TV",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4f09beab5f70",
     "title": "BUMDes Marga Bhakti Bersada Targetkan PADes Rp414 Juta, Perkuat Ketahanan Pangan dan Pasok Beras untuk Tiga SPPG - deJurnal.com",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ0pGNXF2NzNua3V4WEJiZVJmanFyZzBDb0xPUTVTX09oWm9aRVA5Mi14ek12NWtMYnVPc1pzcnlNa1hjLVFhVEp6eHlwbHRvb1pGMTR3RHZmcTlHWHd6QWlvSkNadXNKZmFsQW9jWmdJelBiUmZkR3gxOWQzQnZhM1VvTkZ3cVRnWmcyN1dVY29KTjFPX21kMDlfX1dZOEp0OXBBVzc4eTROUjFtRkdTYWt2c0t5MFhET0VKM3JNWW1GcklpWUhFbEtYSi0xVjFYemtkbGVISE4",
@@ -312,6 +338,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "59f98d8b48d9",
+    "title": "Belajar Pertanian dan Perikanan di Green House BUMDes Sura Pekerjan",
+    "link": "https://www.kompasiana.com/mangib0997/6b200bacc925c430b4782f0a/belajar-pertanian-dan-perikanan-di-green-house-bumdes-sura-pekerjan",
+    "source": "Kompasiana",
+    "pub_date": "2026-12-14T21:30:00+07:00",
+    "desc": "Green House BUMDes Sura Pekerjan menjadi salah satu contoh bagaimana fasilitas desa dapat dimanfaatkan lebih luas, ruang belajar Alam ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "47201e72b7fb",
     "title": "Prabowo Sebut Dana Desa Rp 4 Miliar, Perbekel di Gianyar Sebut Rp 374 Juta - Pos Merdeka",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0RaeGswaHBBTFFoTllUOEoxRWFTWU1oS2c5Z1YtTS1NVGloMUJuNFByR25UUS1lUndpaDlNaDJlYTBERUdlaGNSWmZIYXZkYjl3VVV5Wk5vcGpsMnR4NG55c3pVcHZidDkydktPaVlZc2JubGpES1hockVGTVJQcDdreDlIWGZCVUNnUkFaU3JEaXBsNE14NVM5d0xQUQ",
@@ -398,6 +437,19 @@
     "desc": "Edy Wuryanto Bongkar Persoalan MBG di Wilayah 3T, dari Dapur hingga Distribusi&nbsp;&nbsp;Lingkar TV",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "858cbb8d6faf",
+    "title": "KWT dan BUMDes Jadi Penggerak Hilirisasi Ubi Kayu di Pemenang Barat",
+    "link": "https://lombokpost.jawapos.com/tanjung/2612150028/kwt-dan-bumdes-jadi-penggerak-hilirisasi-ubi-kayu-di-pemenang-barat",
+    "source": "Lombok Post",
+    "pub_date": "2026-12-14T19:00:00+07:00",
+    "desc": "LombokPost – Kelompok Wanita Tani ( KWT) dan Badan Usaha Milik Desa (BUMDes) disiapkan menjadi penggerak pengembangan potensi ubi kayu di Desa Pemenang Barat, Kecamatan Pemenang. Keduanya diharapkan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
