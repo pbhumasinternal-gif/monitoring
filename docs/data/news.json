@@ -1,5 +1,44 @@
 [
   {
+    "id": "f6d87ae5a8be",
+    "title": "HRB Buka Pelatihan Pratugas 33 Kepala Kampong, Tekankan Transparansi Dana Desa - Penarakyat.Com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWlpYWNpUmRiSFR6eE1UY2RPekRWRnphTWpzN212V3Q4MlExbnVJNldMcVJlYXI3RDdRNURDZHdGQlFQZE5kRUgzalpJT2RhSzhmRWhIME94dDFmVWs1Nzdla0hkZ2RpN2NNWGhjcUhrY3kzblVLc1JfTmpXZHZxOWRtazA3WTlzRWxlUk1tZzFCSFdsUzVkY3hsakM0RGMyVUtR",
+    "source": "Penarakyat.Com",
+    "pub_date": "2026-12-16T20:48:40+07:00",
+    "desc": "HRB Buka Pelatihan Pratugas 33 Kepala Kampong, Tekankan Transparansi Dana Desa&nbsp;&nbsp;Penarakyat.Com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "eef5ff965051",
+    "title": "Kuwu Desa Pekantingan Cirebon Jadi Tersangka Korupsi Dana Desa - Media Cirebon",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUhPTlczVzlxcWpiSmlSZzlxNmN2YTN5SzBtX1pvZ1otUXhTcEdFNlN4YzVRRndsZjVDSUYtTEt2Y3lCYTNmLWMtWjFwQS1uTU9PbU1hTmFDVHI4T2VtODFVNHhmUGw4VHlMazd0X3FzNTdGajRXX0NON2tkSzdVdllBY3Z6LVY3QmExRHdyWjc",
+    "source": "Media Cirebon",
+    "pub_date": "2026-12-16T20:39:09+07:00",
+    "desc": "Kuwu Desa Pekantingan Cirebon Jadi Tersangka Korupsi Dana Desa&nbsp;&nbsp;Media Cirebon",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -14,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "b55c3c1ee51d",
+    "title": "BSI Hadir dalam Festival BUMDes Klaten 2026, Perkenalkan Layanan Keuangan Syariah - Fokus Jateng",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFVRV1J1V2dJYWNpcXFzallHQU1odWt0TUVWTE5GQUJWR3NIRFRZdXVjWUtqcjlDc0lqZy1qZUNYR3FoZ25yNTh0OUJob3B4SWRENzFJSU9LVHJsZTVhZnAyT2M5ZjBrczZ1Q1RWVkUwUW82SU9IcmJjS3VlVGZXSVBQVFFBYlNWeW52eTYtNFduUkJ2ODJNTDFTTGJ3RWRxQUJhbUc3SFVYUEFLdzRGRFEzMzcwQzJnZGpoMQ",
+    "source": "Fokus Jateng",
+    "pub_date": "2026-12-16T20:23:15+07:00",
+    "desc": "BSI Hadir dalam Festival BUMDes Klaten 2026, Perkenalkan Layanan Keuangan Syariah&nbsp;&nbsp;Fokus Jateng",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "a72d7b6131cc",
     "title": "Klaim Dana Desa Rp 4–5 Miliar Dikhawatirkan Picu Konflik Sosial, Kades di NTB Beri Klarifikasi - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWURvbFE4YWNwVWx0VUFzNzJqWFlicElVZElvZ0RtSndITE1FMm1RTFBBdTVLRFIwbXc5M3d3elhUSFhYbjN4TUg5bW03dTZNMjVka1Jha1ZURk56cWF4WmhRTXJERnBXSjhKOUdXNmg1b1hURGttSWtRTllOY0k4UG1DRTlwTjlfdGpHSWhYWVhVSE1pTVp4UzBfX1FtQlA0VmtvOVRpajkwRGtndzUwMkRncW1ySGFRS1RMWXRlNDJpdkZtcnE2Tg",
@@ -1038,6 +1077,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "6d223b4340ef",
+    "title": "Kades di Pamekasan Keluhkan Dana Desa Rp 373 Juta: Tak Cukup untuk Bangun Desa",
+    "link": "https://surabaya.kompas.com/read/2026/12/16/203949978/kades-di-pamekasan-keluhkan-dana-desa-rp-373-juta-tak-cukup-untuk-bangun",
+    "source": "surabaya.kompas",
+    "pub_date": "2026-12-16T05:39:00+07:00",
+    "desc": "Kepala desa di Pamekasan menepis pernyataan Prabowo soal Dana Desa. Mereka mengaku hanya menerima Rp 373 juta, jauh dari cukup untuk membangun desa.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "faf12592469e",
@@ -3884,6 +3936,19 @@
     "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f381bb238065",
+    "title": "Solok Selatan menunggu surat keluar dari status daerah tertinggal",
+    "link": "https://sumbar.antaranews.com/berita/276886/feature",
+    "source": "ANTARA Sumatera Barat",
+    "pub_date": "2026-12-13T18:31:00+07:00",
+    "desc": "Kabupaten Solok Selatan, Sumatera Barat, hanya menunggu surat resmi dari pemerintah pusat untuk lepas dari status daerah tertinggal. \"Semoga dalam waktu dekat ini ANTARA News sumbar 21 ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
