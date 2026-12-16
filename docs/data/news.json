@@ -1,5 +1,83 @@
 [
   {
+    "id": "09d54b1b78fa",
+    "title": "Menko Pangan harap 30 ribu KDKMP beroperasi setelah Lebaran 2027",
+    "link": "https://www.antaranews.com/berita/5923643/menko-pangan-harap-30-ribu-kdkmp-beroperasi-setelah-lebaran-2027",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-16T14:28:13+07:00",
+    "desc": "Menteri Koordinator (Menko) Bidang Pangan Zulkifli Hasan berharap 30 ribu Koperasi Desa/Kelurahan Merah Putih (KDKMP) ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "059280fee3fa",
+    "title": "Pakar UMY Soroti Penyempitan Anggaran Desa, Layanan Dasar Perlu Dijaga - UMY",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45RE1iQXlSRE1OdXdwdHRLUDlkemZrbjE3M09vcjlKbk1wbjA1cUdoYUVXOXNvczFvVFZZMWxqcEZhUjZIUmFMMG1jclZrZll3VjBhSmxoUnIwaFZI",
+    "source": "UMY",
+    "pub_date": "2026-12-16T14:21:00+07:00",
+    "desc": "Pakar UMY Soroti Penyempitan Anggaran Desa, Layanan Dasar Perlu Dijaga&nbsp;&nbsp;UMY",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "26bc9ea30504",
+    "title": "Anggaran Desa Rp5 Miliar, Tak Semua Dikelola Kepala Desa - UMY",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6Z0tMVUptLVkzdHpmQUdHUmVPT294Y2VsTF84NGlIVExHUGoyMFNlczNudF9HOW9FbE5fekhVdjdHcmhVdE5aNzdyNDVPZEdFWHV3Y2hld08zeUtN",
+    "source": "UMY",
+    "pub_date": "2026-12-16T14:16:00+07:00",
+    "desc": "Anggaran Desa Rp5 Miliar, Tak Semua Dikelola Kepala Desa&nbsp;&nbsp;UMY",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e9d60b38a503",
+    "title": "Polres Maluku Tengah Targetkan Kasus Dana Desa Hatu Segera P-21 - Radio DMS Ambon",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTVuZW5qQjlaUzFfU3FPZkdhUVk1ejhVT2NKdkhEb0RCVzYtc0w3N2VOZjZ1T1NTOU9vRzI1NUlYcUtsNUIwNXVKY2lKcGlNektJSnNfdTV5VExHb282cnJIRFR2a1N3cnE0dGhMUFAxU3Y2eHJSSkpJd0F5R3VuTElHbUxKa2w0WC1tOXBR",
+    "source": "Radio DMS Ambon",
+    "pub_date": "2026-12-16T14:12:57+07:00",
+    "desc": "Polres Maluku Tengah Targetkan Kasus Dana Desa Hatu Segera P-21&nbsp;&nbsp;Radio DMS Ambon",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "48ca4e5152d7",
+    "title": "Percepat Pencairan Alokasi Dana Desa, Pemkab Belu Lantik Penjabat Kepala Desa Rinbesihat - InfoPublik",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXhiMURJZXJrdHNBeUNzZHhBblFBRUw1VWw0UGNlSlphTF9saG5zUlB4UUoxYVN0cnplWEJPZkotY2x1a0tqNnNMaTNVX0sxV0tJYUJ0aDhRdTZqQjJnbWY0N01pQ3liOVdkOGZ6cUE0Tmo2ODYxRUZfYlJQZmZ4a09jUHBKc1Z3bWswNy1Hc1lRMlBwczBUZ3BUaHppQjRLTkV5VUVKS3hKdmtJeGhBWmRZU084bU9HQmMxRDdsUXEzTFB3UEF1Q3Z0UzJJbXhaMmc",
+    "source": "InfoPublik",
+    "pub_date": "2026-12-16T14:06:00+07:00",
+    "desc": "Percepat Pencairan Alokasi Dana Desa, Pemkab Belu Lantik Penjabat Kepala Desa Rinbesihat&nbsp;&nbsp;InfoPublik",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "3f7fe1051c79",
+    "title": "Perkuat Ekonomi Desa, Pakar UMY Dorong Koperasi Merah Putih Bermitra dengan BUMDes - UMY",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kSjJ6SzNIUEJmMG9YY18wR0hhRGpqMFk4UzhXRjczQ3Z3c0dyU1owcnhfVWtNT0k1SzhJNXBPQjcyb3VHSHlvOWZxdVJySTMtN1dpclhaTkc",
+    "source": "UMY",
+    "pub_date": "2026-12-16T14:04:00+07:00",
+    "desc": "Perkuat Ekonomi Desa, Pakar UMY Dorong Koperasi Merah Putih Bermitra dengan BUMDes&nbsp;&nbsp;UMY",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
     "id": "edce320571d2",
     "title": "Dana Desa dan Politik Kewenangan - Mimbar Umum Online",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rT0NkTFVpM2JzcHQ5Tnk5SU9mTWdVZndzVkxCcTJKY0R0a2VXOVhWSzF1d3FhZGRQeGxwUVlVMzBzZWZBUWE3TWpzV0VWdTBPbzlXdkYydlZWTE9GMlJtanRXdG9HX3NmVXc",
@@ -8669,6 +8747,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b4e7e2e89045",
+    "title": "Menteri Yandri Susanto Sebut Segera Terbitkan Permendes Dana Desa Ketahanan Pangan - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUNBRWQyR2NPcW1PaDkwNnZiZnBiUERZRW52QXRzVTFQZWUyQzkzUG1TZjNPYXFtSXB5TDZJWFY4azRxYmtUYjg5SWhfTWlQNFVZUXNsbUxaTFRWVDRKa1JPNnBCR1pqdk1UVTJob2ljTTFhOWRtSGNzU3JIb2FlVE51REtPY3lBZXFWMm4tWEl2aXlRa1ZQTzBweGdRM0JlbTg5WkJaaEpnWk9PcTN1UjFXa3dfbFE5OGhMcGtrb2k",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-05T20:51:36+07:00",
+    "desc": "Menteri Yandri Susanto Sebut Segera Terbitkan Permendes Dana Desa Ketahanan Pangan&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
   },
   {
     "id": "484042d43a51",
@@ -127892,6 +127983,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "764137d22dc0",
+    "title": "Suripno nyatakan BUMDes dapat bantu pergerakan ekonomi masyarakat pedesaan - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDQ4dGNBelZhaGJkUmRuNzhFdngtNzJMZXVwZ0RNZVhLeTRUYXhTTENTTEQ1bHFVMWl4M2cwVWpLdVluWG9lRUl2aUg0bW9BYWlMa2U2TmVxVm5kTmJuLVVnLVQ2ODc3Z3BMelp1bU9kTUVDbU5XTnN3cjhhWTdaU1RFNVY0Q3JrYk1nWlZBWW5YQ0NuSlI0ZEh2OFVIcmYzR09uU0tiV3k5Tm04Zk5Rdi16WG5sdjVXM3fSAb8BQVVfeXFMT24yY3JhSjJ6MXQ0SmpkbW5oZl91MHJ2c2wxS2NDaHRKMGlyYXpENm5UN19zNWtxbGRoNllIRlBtSjdsVEtSNE5NS0dJMGhzWDVQRlFKZHEwS3lmRlpNU2V2aG1XeFRoUnFPQzBIX29HQkFVWDNLem55bXlPUHBaZy13YnliQUt6X3BsNWlPWGpEbXF1ZlJvZ1pkN2N3TkFRTWNEem5QVlpydlRpc0VMV3JsRmd2Sld4VjQydFptTEU",
+    "source": "ANTARA News",
+    "pub_date": "2024-05-28T14:00:00+07:00",
+    "desc": "Suripno nyatakan BUMDes dapat bantu pergerakan ekonomi masyarakat pedesaan&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "4e0ed1584a9b",
