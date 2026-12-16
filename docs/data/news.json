@@ -1014,6 +1014,19 @@
     "sentiment_tag": "Tekanan Anggaran"
   },
   {
+    "id": "44c09aff1ced",
+    "title": "Pemprov NTT Bantu BUMDes Lentera Kabuna dengan Peralatan Usaha Senilai Rp43 Juta",
+    "link": "https://kupang.tribunnews.com/regional-ntt/990594/pemprov-ntt-bantu-bumdes-lentera-kabuna-dengan-peralatan-usaha-senilai-rp43-juta",
+    "source": "Pos-kupang.com",
+    "pub_date": "2026-12-16T06:15:00+07:00",
+    "desc": "POS-KUPANG.COM, ATAMBUA - Pemerintah Provinsi Nusa Tenggara Timur (NTT) memberikan bantuan peralatan usaha senilai sekitar Rp43 juta kepada Badan Usaha Milik Desa (BUMDes) Lentera Kabuna, Desa Kabuna, ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "af1a5a331ead",
     "title": "Dana Desa di DIY Turun Drastis dari Rp 1,8 Miliar Jadi Rp 373 Juta, Pembangunan Kalurahan Terdampak - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSjRCUjNHUE1KQlozNnVfMmUtWThXMjVlSjBZWHFEQWtsUUJIYWtkak1Ba0daYm4tOTRPcTVFbWtONzVkTVEwN2daOFBSQkVFWWNyNWJkQjBpVDdyeC1CZURyOEdRWG83bHdCU3VVSWhjWWJZZzRLWmw4YW9keHZ1OTBqckxCakt0Y3FKRWVWYkp5YkhoT2pIbzNMZ1pMTG81T0ZWZHMzN0RHcTVESW1Vc0c4THI4eldJbW85bDFB",
@@ -1152,6 +1165,19 @@
     "desc": "Duit Rp5 Miliar Cuma Omong Kosong, Kades Disebut Munafik, Kemendes Harus Tanggungjawab!&nbsp;&nbsp;BukaMata.Co",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "89a1010b2dd7",
+    "title": "Prabowo Sebut Dana Desa Rp 5 Miliar, Kades Buleleng-Forum Perbekel Meradang",
+    "link": "https://www.detik.com/bali/bisnis/d-8800737/prabowo-sebut-dana-desa-rp-5-miliar-kades-buleleng-forum-perbekel-meradang",
+    "source": "detikcom",
+    "pub_date": "2026-12-15T23:59:00+07:00",
+    "desc": "Kepala desa Buleleng meradang atas klaim Prabowo soal dana desa Rp 4-5 miliar. Mereka minta klarifikasi dan menegaskan transparansi pengelolaan anggaran.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
