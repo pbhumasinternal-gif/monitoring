@@ -520,6 +520,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "b5850901b319",
+    "title": "Dana Desa Biak - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MMzNIRzhudFR5Zk1wYjh6M1pLUXdvUmI0Q0pOcEpHU1hzVTFnbHVMV0M0X2dBQS1nOGRBckdxdlBCaERyNklpZ0Ewd0lvbXdBSzJfTWxBV29EcVFQS0cw",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-16T16:11:35+07:00",
+    "desc": "Dana Desa Biak&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "381a4f24ff4b",
     "title": "Polsek Babat Toman Kawal Penyaluran BLT Dana Desa di Bumi Ayu, Sembilan Keluarga Terima Bantuan Rp1,8 Juta - Tribratanews Polda Sumsel",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNmxDLXlIdFYwcjhzX1NLR0lCU2JWVVRTRm1WWWdIRTZNc1N6Ri1RdTJaS2ZlSnB1b2tlVWZFZ3hyR1R0VW1EN292R0JyTnlGanRuYTZ6aWRSVlpkcGc5UGdzVUFNVkt3NzliWnJ3Y3cxVDAwMmxKMjAzeFpyNmlZZ251V2luTmdEZ3FuN1pQbmZiWEFVakduRnIzUmhISHdpSE9weUdGWkVrbDJLWlE3aTlQelR0VFUwcl9QWWZhbVdDajBqX1Z5UXlOUVdhcDUxZXBEVVhjeEJhUXNKYkItLW9xUWYxQQ",
@@ -908,6 +921,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ec071400e2f5",
+    "title": "BUMDes Berintegritas: Cegah Korupsi,Bangun Desa Maju #KompasianaDesa",
+    "link": "https://www.kompasiana.com/imanudinst04481/6b22f6a834777c024e6522d3/bumdes-berintegritas-cegah-korupsi-bangun-desa-maju-kompasianadesa",
+    "source": "Kompasiana",
+    "pub_date": "2026-12-16T12:38:00+07:00",
+    "desc": "Pembinaan antikorupsi BUMDes di Kabupaten Banyumas menjadi langkah memperkuat tata kelola usaha desa. Melalui edukasi Kejaksaan Negeri Banyumas, pengurus didorong mengelola modal, aset, administrasi, ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 4,
+    "sentiment_tag": "Mitigasi & Pengawasan"
   },
   {
     "id": "55e489c256c4",
@@ -1350,6 +1376,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "b7b9c1b4a98d",
+    "title": "Bantuan Dana Desa - ANTARA News Yogyakarta",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TLVBpbVNvbHA0dmttcU1PUW1FM2JwRXdzOHkwaEFIOWY1VF9nTFh5NjJZbTNEUll2V0N6UlgyWGVERU5fQ1J6V3J6MFBIUEFRbzVZRlBxNmp3NlFMWkRHbnZxUQ",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2026-12-16T05:55:58+07:00",
+    "desc": "Bantuan Dana Desa&nbsp;&nbsp;ANTARA News Yogyakarta",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "6d223b4340ef",
