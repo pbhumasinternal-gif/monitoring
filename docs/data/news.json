@@ -1,5 +1,31 @@
 [
   {
+    "id": "262a6b000e14",
+    "title": "Kemendes nilai diperlukan pusat pelatihan desa tangguh iklim - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb1RaQWpIOG1sOTNRbGtWSm5COTVQTjU5aldhU3BzUzBFT2pRczdkVjg5aFpmeFk3cVdCZTdDVmFhZmZmOFRhTS1MSnEtZU8yZGViSmJ3ZXhUSVNXbjJRaThQV2tPeHp0NlI0QlFNWnZYaW83ZS1WOW1mX1d1RTVWUGQwX05ZZzNFR05vOHlqaTZDWVdzVWpxY2pYY3loRGtIb1NPZ9IBpwFBVV95cUxNTnRiSUxzWGQzcFplOXNTWThCUk1rYkQwT2s3blAwYjd2U0dWdFZHUFVCVjJQMVN6WEJSZk4zWkZNX0JSV0pyM093YThIMkl2MWZkVmN1dkxTdWpMWTBpbXdnNEs0c29ENEY3bVloa0tMeXdhcV9EbVZidlhmTnNORkNBMUluMzVGOFg2VHVfVU9CTk5qLW1PNmlCMzZJTXN5dnZKaFF1Yw",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-16T12:41:50+07:00",
+    "desc": "Kemendes nilai diperlukan pusat pelatihan desa tangguh iklim&nbsp;&nbsp;ANTARA News",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "55e489c256c4",
+    "title": "Kemendes PDT Perkuat Pelayanan Publik Usai Raih Penilaian Ombudsman - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWVaYlNuekFfN2JGSFIxYlY1a1lYdFkybEJVOXhkMEZqZHBGX2xSSVRjbW14R2M5T2JXUzNhWVB3emlyZ1VBWlVpdVZ1T0VHbU83VHdWR2I3ODZIUUJMZHpreVR2WXUtR29TaUtGSTg4bGVvUnE1cUtmdTUxZnBmbEQ1VVhoQ056NGJhUm41RlJYUDZ4cFViNlhQSTNWQ3lNRTJ5bjctVWw5QW_SAbABQVVfeXFMTTZobHBIV2JtdWt1WWJYdXlCVUpkeDlvSkxTVVI5X1FoZ1l6eEdIUWZKNEdNV283cXFSbnJqZm9ZV20yS1p3YXB2OFduRFJRQXl2LW9fQXVwZi1JbFBWYXdNT2Vjbnp1c2hBM2RHWlVmUDFZOF9IWVoxMlhFSEpoRGx4X0JVLVMxOENTMlREb1I1U0Q4Y3NnVEljSEtGN1lCZ2RKSGFQNlFFcG1mU1lHUDE",
+    "source": "detikNews",
+    "pub_date": "2026-12-16T12:33:54+07:00",
+    "desc": "Kemendes PDT Perkuat Pelayanan Publik Usai Raih Penilaian Ombudsman&nbsp;&nbsp;detikNews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "05322fd73f9a",
     "title": "Mengkhianati Rakyat, Imrah Selaku Kades Pragaan Daya di Sumenep Divonis 2,9 Tahun Penjara atas Korupsi Dana Desa Rp585 juta - BERITAKORUPSI.CO",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGhlZ0RmMnV4dHhRbTA0a1dBaDRMZkVOdEx4SElXS3l4NXlsWWc3WnZ3ZVBXb0RqZlA1cVloMkdOVnUwRkxXdHZzdUtxX0JKTVpQZWE2SE9HSTNhQWlPT1JhUkVyU1E0TTdxNXpWX2sycm9zNnVxYUFVZHBrLUNkRmw2dm9iTjg",
@@ -24,6 +50,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "d802047e2187",
+    "title": "Dana Desa Turun Jadi Rp373 Juta, Janji Lurah di DIY Tertunda - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE95QXFJMkFIc3N3Tm4tNnhjZGlTNDNXTDNaTjl5MjZpdm91Y0QzT1RjelVoRHhKMFc4OTdz",
+    "source": "Howl.Link",
+    "pub_date": "2026-12-16T11:37:23+07:00",
+    "desc": "Dana Desa Turun Jadi Rp373 Juta, Janji Lurah di DIY Tertunda&nbsp;&nbsp;Howl.Link",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "39cfa123f61b",
@@ -242,6 +281,19 @@
     "desc": "Dana Desa Hilang&nbsp;&nbsp;ANTARA News Papua",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "02d08afa69d9",
+    "title": "Kumpulan Berita Polri Mou Dengan Kemendes Dan Kemendagri Mencegah Dan Awasi Dana Desa - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWThxUGlsR0x5ZWpvV2UtbVJ3ZkIzZDBBNFJUYkZVbnNBNzBIajh4bU9LY05vaHJzZ20wS0pMTEtHVm1BYnlUZHhyVGZ3VXA1Ymh0TUxQeEhVb2p0VF9sYWNMeXhzenNKQ2VyLXdlZ205MUoxUkhFVG5HZWZDVEo3RHR6YURaRE5sdUM4dFJ4V1VSM1Y1U19rS3FUc3M0LVMzTE5CMkRZaHp5dw",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-16T04:06:41+07:00",
+    "desc": "Kumpulan Berita Polri Mou Dengan Kemendes Dan Kemendagri Mencegah Dan Awasi Dana Desa&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
