@@ -676,6 +676,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "c7c4bbcf7c08",
+    "title": "pakar UMY Nyoroti Penyempitan Anggaran Desa - UMY",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Oek82MG03VnE4TTkwd0Zic3lkVy1yc2ZYZVNnVnpQMjF4QWExZjFqUFFXQ08xSzE1c2xwcFRoTVhYRk1IYjBhY2Zybm91UXQtbXNOeEhFWnJNMkk",
+    "source": "UMY",
+    "pub_date": "2026-12-16T14:21:00+07:00",
+    "desc": "pakar UMY Nyoroti Penyempitan Anggaran Desa&nbsp;&nbsp;UMY",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "2d411690aba5",
     "title": "BNN RI dan APDESI Merah Putih Percepat Desa Bersinar 2027, Lima Kementerian dan Lembaga Perkuat Sinergi Optimalisasi Dana Desa - Monitor Pos",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkNCRVBuT0ZxbGwwelNBR09wdXc2ZXhXWHh5ZElzam9HVloyU3ZqUzdLdkZiZ2R6Z0hZYlMxdVE5N25PQW9YVWV5UVdJM3N2NUFDZTB3enNFakpmdW9UQlRxRmlzOTItaGZqN3BPV0ZXNm5kWTlhMEYwbVBQb0RLWDVRaVU",
@@ -695,6 +708,19 @@
     "source": "UMY",
     "pub_date": "2026-12-16T14:16:00+07:00",
     "desc": "Anggaran Desa Rp5 Miliar, Tak Semua Dikelola Kepala Desa&nbsp;&nbsp;UMY",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d9da1a0373ba",
+    "title": "Anggaran Desa Rp5 Miliar, Ora Kabeh Dikelola Kepala Desa - UMY",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BdkVWc2ppaHhJM0VObzMyeEUwNmwtRzJlZ1pnMUQ1Z3g1Q0VySDBpcHl2NU9JZmJQWGkzU1dZSGdqVlp0X1RLekh4VXlWc3ctc0VEajhWaEVqRHM",
+    "source": "UMY",
+    "pub_date": "2026-12-16T14:16:00+07:00",
+    "desc": "Anggaran Desa Rp5 Miliar, Ora Kabeh Dikelola Kepala Desa&nbsp;&nbsp;UMY",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -1022,6 +1048,19 @@
     "desc": "Yandri Klarifikasi Dana Desa Rp4-5 Miliar: Bukan Transfer Langsung ke Rekening Desa&nbsp;&nbsp;CATRAWARTA",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "77d20127dad9",
+    "title": "Bumdes Terbaik - ANTARA News Yogyakarta",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aYzRoMnVMX1ZXcGRfYnhnbU5PWUw0cFV6c216cUlrMWY4RWV1VEJBdl8wT09qRkhSOFlfN0phUUZwbkc2T0FRSzhyZ0h0R1lua0dZcXJ4UUJDeE81cUE",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2026-12-16T10:01:55+07:00",
+    "desc": "Bumdes Terbaik&nbsp;&nbsp;ANTARA News Yogyakarta",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
