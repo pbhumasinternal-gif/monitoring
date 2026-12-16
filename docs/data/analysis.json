@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17 05:01 WIB",
+  "last_updated": "2026-12-17 05:31 WIB",
   "days_analyzed": 30,
   "total_checked": 2376,
-  "dominant_topic": "Dana Desa (958 berita), Kemendesa PDT (534 berita), BUM Desa (481 berita), Daerah Tertinggal (403 berita)",
+  "dominant_topic": "Dana Desa (959 berita), Kemendesa PDT (533 berita), BUM Desa (481 berita), Daerah Tertinggal (403 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -13,22 +13,28 @@
     ],
     "cases": [
       {
+        "title": "Korupsi Dana Desa Pekantingan, Kuwu Diduga Rugikan Negara Rp361 Juta - Pikiran Rakyat Koran",
+        "source": "Pikiran Rakyat Koran",
+        "topic": "Dana Desa",
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+      },
+      {
         "title": "Kuwu Desa Pekantingan Cirebon Jadi Tersangka Korupsi Dana Desa - Media Cirebon",
         "source": "Media Cirebon",
         "topic": "Dana Desa",
-        "core_issue": "Kuwu Desa Pekantingan Cirebon Jadi Tersangka Korupsi Dana Desa&nbsp;&nbsp;Media Cirebon..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Klaim Dana Desa Rp 4–5 Miliar Dikhawatirkan Picu Konflik Sosial, Kades di NTB Beri Klarifikasi - Kompas.com",
         "source": "Kompas.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Klaim Dana Desa Rp 4–5 Miliar Dikhawatirkan Picu Konflik Sosial, Kades di NTB Beri Klarifikasi&nbsp;&nbsp;Kompas.com..."
       },
       {
         "title": "Diduga Korupsi Dana APBDes, Kuwu Pekantingan Ditetapkan Tersangka dan Ditahan Kejari Cirebon - CuplikCom",
         "source": "CuplikCom",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Diduga Korupsi Dana APBDes, Kuwu Pekantingan Ditetapkan Tersangka dan Ditahan Kejari Cirebon&nbsp;&nbsp;CuplikCom..."
       },
       {
         "title": "Foto : Korupsi Dana Desa, Kades Pragaan Daya Sumenep Divonis 2 Tahun 9 Bulan Penjara Halaman 1 - Kompas.com",
@@ -40,25 +46,19 @@
         "title": "Sosok Imrah Kades Sumenep Korupsi Dana Desa Rp585 Juta, Seret Proyek Pembangunan hingga Pemberdayaan - Tribunjatim.com",
         "source": "Tribunjatim.com",
         "topic": "Dana Desa",
-        "core_issue": "Sosok Imrah Kades Sumenep Korupsi Dana Desa Rp585 Juta, Seret Proyek Pembangunan hingga Pemberdayaan&nbsp;&nbsp;Tribunjatim.com..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Korupsi Dana Desa, Kades Pragaan Daya Sumenep Divonis 2 Tahun 9 Bulan Penjara - Kompas.com",
         "source": "Kompas.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Korupsi Dana Desa, Kades Pragaan Daya Sumenep Divonis 2 Tahun 9 Bulan Penjara&nbsp;&nbsp;Kompas.com..."
       },
       {
         "title": "Kepala BNPPDT Ungkap Hampir Semua Pulau Terluar di Indonesia Alami Krisis Air Bersih - Kompas.com",
         "source": "Kompas.com",
         "topic": "Daerah Tertinggal",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
-      },
-      {
-        "title": "Terbukti Korupsi Dana Desa Lubuk Muda, Mipta Choiri Divonis 2 Tahun Penjara - Mattanews.co",
-        "source": "Mattanews.co",
-        "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kepala BNPPDT Ungkap Hampir Semua Pulau Terluar di Indonesia Alami Krisis Air Bersih&nbsp;&nbsp;Kompas.com..."
       }
     ]
   },
@@ -93,7 +93,7 @@
         "title": "Kemendes Beri Penghargaan Sultan Hb X - ANTARA News Yogyakarta",
         "source": "ANTARA News Yogyakarta",
         "topic": "Kemendesa PDT",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "Kemendes Beri Penghargaan Sultan Hb X&nbsp;&nbsp;ANTARA News Yogyakarta..."
       },
       {
         "title": "HUT 48 Sari Mulya: BK Apresiasi Kebersamaan Warga dan BUMDes, Jelaskan Arti Anggaran Rp4–5 M - jambiprima.com",
@@ -105,19 +105,19 @@
         "title": "Ketua DPD Apresiasi Mendes Yandri hingga TNI AD Bangun Desa di Bengkulu - detikNews",
         "source": "detikNews",
         "topic": "Kemendesa PDT",
-        "core_achieve": "Ketua DPD Apresiasi Mendes Yandri hingga TNI AD Bangun Desa di Bengkulu&nbsp;&nbsp;detikNews..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Pemkab Cilacap Perkuat Pengawasan Dana Desa, Siapkan Tata Kelola APBDes 2027 - infojateng.id",
         "source": "infojateng.id",
         "topic": "Dana Desa",
-        "core_achieve": "Pemkab Cilacap Perkuat Pengawasan Dana Desa, Siapkan Tata Kelola APBDes 2027&nbsp;&nbsp;infojateng.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Cegah Penyimpangan Dana Desa Dr. Yermias Sampaikan Disertasi Citizen Power - rasikafm.com",
         "source": "rasikafm.com",
         "topic": "Dana Desa",
-        "core_achieve": "Cegah Penyimpangan Dana Desa Dr. Yermias Sampaikan Disertasi Citizen Power&nbsp;&nbsp;rasikafm.com..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       }
     ]
   }
