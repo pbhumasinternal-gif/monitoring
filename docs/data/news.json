@@ -1,5 +1,44 @@
 [
   {
+    "id": "edce320571d2",
+    "title": "Dana Desa dan Politik Kewenangan - Mimbar Umum Online",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rT0NkTFVpM2JzcHQ5Tnk5SU9mTWdVZndzVkxCcTJKY0R0a2VXOVhWSzF1d3FhZGRQeGxwUVlVMzBzZWZBUWE3TWpzV0VWdTBPbzlXdkYydlZWTE9GMlJtanRXdG9HX3NmVXc",
+    "source": "Mimbar Umum Online",
+    "pub_date": "2026-12-16T13:59:41+07:00",
+    "desc": "Dana Desa dan Politik Kewenangan&nbsp;&nbsp;Mimbar Umum Online",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9820cb57a7e3",
+    "title": "Kemendes minta musrenbang desa bahas mitigasi perubahan iklim",
+    "link": "https://www.antaranews.com/berita/5923586/kemendes-minta-musrenbang-desa-bahas-mitigasi-perubahan-iklim",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-16T13:58:25+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) meminta pemerintah desa memasukkan isu perubahan ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "cd9f147aaca9",
+    "title": "Kemendes PDT Raih Peringkat Ketiga Penilaian Ombudsman 2026 - شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWcXhiOTk4VlNTT1ppRGhMalVDQmdJY1M3SkFkVm9rcjM2VENxaUNVQ3FXY3RqNzJ5NmlqYWNHTDl1NVFzSHdlYndCS3c5aVN1YkFZ",
+    "source": "شبكة تواصل الإخبارية",
+    "pub_date": "2026-12-16T13:38:35+07:00",
+    "desc": "Kemendes PDT Raih Peringkat Ketiga Penilaian Ombudsman 2026&nbsp;&nbsp;شبكة تواصل الإخبارية",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ab4eca5a759d",
     "title": "Ketua Forum Perbekel Bali Luruskan Pernyataan Dana Desa Rp4–5 Miliar - Beritabali.com",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeDVSRnd5aXJUSnA4RjBSaWExamxlMk0xWTM4V1hHYlpiVThUNFVUUDU2V25JUFBLb3UxUFlJWjlFWjJtQWlvYlBPUWJTV3U2dFA1dE1kWlZyb3BqY0JXSXBFWGJmOFNzTzVXbGFmMmlscy1XUTJrN2FndWpWSWE3MTgzYkE4Qnd2LXdNVllfeHZ0cS13U3dUVzM1TlBuVC1TeDFsdXI5TmV2MExjYVJQbnpvMDN6QQ",
@@ -52,12 +91,38 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "9f6384c8a195",
+    "title": "Dana Desa di DIY Turun Drastis dari Rp 1,8 Miliar Jadi Rp 373 Juta, Pembangunan Kalurahan Terdampak Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUjQ4SzFkclZxUkZkeDRHb29rWUpxdm45cmptOVgxQkFjQXVtWkZfWHpHSHBaVDhYYWFGVUhUU0UtOGhaNU13UTJFdnZiTTZvQVR0YXZqRFNHLW9qY2lFd1VmeFJabXpnMUtTVDctc2pMTy1BazJqMjhQLWtTV3RtWkxoYkdPSUYtT1k4eVNMaWNySy10UzBaRGZoYTVvTHI2MTVxRjRqRnozV1dwdVpRUEhOOEtuYW9ScGkzUnF4aExsRTI5cE1RWQ",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-16T12:09:55+07:00",
+    "desc": "Dana Desa di DIY Turun Drastis dari Rp 1,8 Miliar Jadi Rp 373 Juta, Pembangunan Kalurahan Terdampak Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
     "id": "eed79c6f9ef0",
     "title": "Berita Terkini Harian Pemberian Dana Desa Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yLTFYQllQbVRqYzBNUmZ3am42R2tpUy1XMnkzODByeUhSeDFZckZ2VWpqSEVsVTh5UHU4aF9hTF9OUUJ4c3lBZEFxT1BRbVRFcHNTREtrTG95UQ",
     "source": "Kompas.com",
     "pub_date": "2026-12-16T12:09:30+07:00",
     "desc": "Berita Terkini Harian Pemberian Dana Desa Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "76be7d543df8",
+    "title": "Berita Terkini Harian Alokasi Dana Desa Di Diy Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZLWlHTl9UTFMzUjhPWDJlbHc4ZUhSTWRGZzhJZU5ZbnhEX0hmVHJ3YU1HVW1zcjI1LTdfSlZsR3lMSUd0WldIWHZ0Yk9TSTgxMTNjb01PNEJjekdTaU5uSw",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-16T12:09:29+07:00",
+    "desc": "Berita Terkini Harian Alokasi Dana Desa Di Diy Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -206,6 +271,19 @@
     "sentiment": "positif",
     "sentiment_score": 6,
     "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
+    "id": "6cd6cb7d9ea0",
+    "title": "Kumpulan Berita bumdes di taput - ANTARA News Sumatera Utara",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SbnlTNW80ZktDMnRPTl9DWDlOR3RyVUhYdFJUcXZIZ0xVOXlIQ29TbmozVzdqQTRpaGlBOHY3NVY2N2VFUkhvbjdpbVhmMWYxV0NJTWZLNVUxdjF5",
+    "source": "ANTARA News Sumatera Utara",
+    "pub_date": "2026-12-16T09:44:35+07:00",
+    "desc": "Kumpulan Berita bumdes di taput&nbsp;&nbsp;ANTARA News Sumatera Utara",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "be1f3f429ef0",
@@ -478,6 +556,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f46bb10f1b9c",
+    "title": "Mendes Benarkan Dana Masuk Desa Capai Rp 4-5 Miliar, Termasuk untuk MBG dan Kopdes",
+    "link": "https://www.kompas.com/tren/read/2026/12/16/133000665/mendes-benarkan-dana-masuk-desa-capai-rp-4-5-miliar-termasuk-untuk-mbg-dan",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-15T22:29:00+07:00",
+    "desc": "Presiden Prabowo mengeklaim, nominal dana desa yang dicairkan kini mencapai Rp 4-5 miliar setiap tahun. Klaim itu pun dibenarkan oleh Menteri Desa.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -131662,6 +131753,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "ffd7400370f0",
+    "title": "Ganjar Libatkan BUMDes Permudah Warga Bayar Pajak Kendaraan - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHNkVW9pdVVhTjBMMHh0Tkk1eWhKdVpvYVBBUTdZSXZOQlVHR3JZelBndWQ0Zi0wcEptbWRpemlJemdjMFMyT3FSYkFYWlZMMXpVNTFZNTZGYVpJSXJjYm82MXhSM2kyY21YYWc3Tldvb01UUHIxOWhYRGR5c0xQenByVlFCYUxNRnFhQnU4bGNwdmxmNVZOa1VVUF9vcS1aZW0yb3VQTlnSAa4BQVVfeXFMUEFpcUE0RldnWGNYbTNObVZGYS05aWFZeE8tSy1hZWk0VndSYkpaekdYTmlwQjg2QmlUMnJKSUNKZmVWLVNRVVhKVkxDUVpxRTVtbHBOX2tqTzloMzdMSE8xZ2RnOTN2ME9FblhqVzQxOHZmTndoTnlDTUZ0NWcxcE5KbEE2NUFfYzdIWG1DaVZNNnpvVnp4RG51VHU4ZFBpdnFuRE5DbkR0Nzlab0hn",
+    "source": "detikcom",
+    "pub_date": "2023-06-19T14:00:00+07:00",
+    "desc": "Ganjar Libatkan BUMDes Permudah Warga Bayar Pajak Kendaraan&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "cd7ce77a6d70",
