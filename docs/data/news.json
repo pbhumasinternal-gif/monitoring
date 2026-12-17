@@ -1,5 +1,31 @@
 [
   {
+    "id": "edd0aa636b94",
+    "title": "Dana Desa Menyusut 68 Persen, Wabup Lathifah Minta Desa Tak Bergantung pada Anggaran Pusat - MalangTIMES",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXVVcjNQNDdma1luR0I4TXlOLW1TNFJ0VWYxZUpTUGwzY09BemZ1TnpDUF9yT19CLTRtU0JTNm1nZmk2d0huZ1JETjgwRXBNNFlSU3czVXhOX1VCY2VLZEtxLW1NWVpnTldoZ1RacmR4VF9pcXFzcFZta3lXVVlpYTNhc0xub2dkTDdhOHo3eWhWV0p3ZFU0M0lkelJpci1KZU1PNmJfenpVRW1OdVk5UUQzX3BBM1pKQ2l1RENxeW9jVWF0Y1BOVHNxNFIzZHdzVDM2N0dZeWYtWFNrckE",
+    "source": "MalangTIMES",
+    "pub_date": "2026-12-17T18:44:00+07:00",
+    "desc": "Dana Desa Menyusut 68 Persen, Wabup Lathifah Minta Desa Tak Bergantung pada Anggaran Pusat&nbsp;&nbsp;MalangTIMES",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "1f016b4d988b",
+    "title": "Mendagri Klarifikasi Dana Rp5 Miliar per Desa: Bukan Uang Tunai ke APBDes, tapi Program Pusat - mantranews",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2dTenkweWR6bVBkTVJRbGUwUnpoTmNPTlN4UWpBamp3RkZzY0RaWlhrNkNiaFpZYnRvdmRqSEUydk5uTkVjSnpCeTNyNU9FOGRrSDNWcUhHQXJxeW13RVJmYkVkU25nWmJ4WEVZM0hQMVJ5alY1WU43NnJDQldhS2JSVWo4bUFVVDJCNXBGVE5ZNk5FR2JtbXJsbTNEM1kwbWZicVRLQlNuVmhZdU8wU1BSc0xrSUJid2Y5WnZ0NA",
+    "source": "mantranews",
+    "pub_date": "2026-12-17T18:38:02+07:00",
+    "desc": "Mendagri Klarifikasi Dana Rp5 Miliar per Desa: Bukan Uang Tunai ke APBDes, tapi Program Pusat&nbsp;&nbsp;mantranews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "5e454c2e98fd",
     "title": "Prabowo Klaim Dana Desa Rp 5 Miliar Tanpa Potongan, Kades Senggigi: Cuma Rp 375 Juta - GenPI.co - GenPI.co",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHB1TXp3MUNxYmV2dEJ6S2dfUnhTWnM1cU5jOURMdUVCSGZGTHRjWjFpWE9ZVFNZYkREVk5TVktsOGY4dzZIWUpNbEFUcmZnVDQyUjJuR2dqblB4NS1Xd0xDLVdOcWNWYWk1NmpiQkZGSWxGUGtyX0dEZXl4N1Z0MEotMWE3WG9tYmdrd2QtRGxNSTlTNHVab01NY0pCVGYxdGNPVWtwSkJ0REpaUUlsNk1iaGctQzJm0gG-AUFVX3lxTFBRZnJaSHZkazdES2RBcm1uWEo1M3RjMnN0ZDVaTXlESEVrc0FrQjlqNTdESmdCSHVuM2JqQmIyb0h5N0NDX09XS0h0SjN6TUU1bFlvUW5pXzFNajF1bDFiNW1qR2RnWnpFNk9adDdTLVdJY1NJVTVwMlZLZVNJZEJPNzlDazBXS1ItdzdyQUFxNXJxdzR1ZW5VZzkwWExzaXc1WjZiYTJ5LThfZHNBQmJwYmFzT2ZCS0l0Y3AyZVE",
@@ -1324,6 +1350,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "fcdb02932e4a",
+    "title": "Pemkab Karanganyar Dorong 162 BUMDes Pasok SPPG hingga Horeca",
+    "link": "https://radarsolo.jawapos.com/karanganyar/2612170061/pemkab-karanganyar-dorong-162-bumdes-pasok-sppg-hingga-horeca",
+    "source": "Radar Solo",
+    "pub_date": "2026-12-17T03:24:00+07:00",
+    "desc": "162 BUMDes di Karanganyar didorong masuk langsung ke rantai pasok pangan untuk memenuhi kebutuhan Satuan Pelayanan Pemenuhan Gizi (SPPG) serta sektor hotel, restoran, dan kafe (Horeca).",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "26ab6c30c7d2",
