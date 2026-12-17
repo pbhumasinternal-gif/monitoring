@@ -741,6 +741,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "c448388e5927",
+    "title": "Duduk Persoalan Gedung BUMDes Smart Desa Pulau Pinang Tapin Kalsel Sampai Belum Difungsikan",
+    "link": "https://banjarmasin.tribunnews.com/kalsel/1388039/duduk-persoalan-gedung-bumdes-smart-desa-pulau-pinang-tapin-kalsel-sampai-belum-difungsikan",
+    "source": "Banjarmasinpost.co.id",
+    "pub_date": "2026-12-17T13:58:00+07:00",
+    "desc": "Desa Pulau Pinang, Kecamatan Binuang, Kabupaten Tapin, Kalimantan Selatan, telah memiliki sejumlah fasilitas penunjang pemerintahan dan pemberdayaan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "69f197025897",
     "title": "Tilep Dana Desa, Kuwu Pekantingan Cirebon Masuk Penjara, Rugikan Negara Rp 361 Juta - Harian Dialog",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1Z0ZFFmWlEtc2JJXzVTLXJ1VmRseTBaMXMtdDE1YnZlQXlMUG1LNWNpS0wtZDNQNHo2eHBiemtnRTVsOUYwVXhjTFBfV0tVSU9TSlBaTXQ0b1NOSld6aElfcEI0UlN2djAzVzlINkJaWkgtT2Z4dFFxem9jcF82UEZNRUx1eDRwam5PMG1aNmdVb0hZRGhOQkxvbmxWMTB3cllkZFVWU3NUa3dZeFE",
@@ -1547,6 +1560,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "a1c99dbe9c77",
+    "title": "Dana Desa 2027 Naik Jadi Rp 77 Triliun, Bakom RI Ungkap Total Dukungan Fiskal ke Desa",
+    "link": "https://news.republika.co.id/berita/tq726z370/dana-desa-2027-naik-jadi-rp-77-triliun-bakom-ri-ungkap-total-dukungan-fiskal-ke-desa",
+    "source": "Republika Online",
+    "pub_date": "2026-12-17T06:42:00+07:00",
+    "desc": "JAKARTA -- Pembangunan desa mulai dari aspek ekonomi, sosial, sumber daya manusia (SDM), hingga infrastruktur terus menjadi perhatian serius pemerintahan Presiden RI Prabowo Subianto. Salah satu wujud ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "86884392c383",
     "title": "Kasus Korupsi Dana Desa Rp 575 Juta, Eks Kades Sumberteguh Jombang Ditahan - Jombang Banget",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSzh6eFR3eTd3aVdJUW9DdDRYcVhYRjRiNXFoYkZSdkdsdWdROTlGaHNQcVUxQnpmV2lxMzJmT2YxcTBrcUxkYVR0U1RWNG1vaTMyWFBXRDZ2TUNUR0VFTHVicnJ1WlNMMlo5ejlnNXc5bENram51NlM2VEFyMkxyS21BSGlVYVFRUEFxMm1yQTVsUGdhdEFnU1BpZGp2N19uaVNocVoyZEhxZ3lyTmFNTnZyeW9hNkhfclRuQjRpS3BjQdIBxwFBVV95cUxOUldqcE5kMkhER1JXSFprbmtYVUdjMFBEX1dXZFhmSndkRE1LcUlieURmWmxLMHhXZExJQ0xXcWpXREQzYl9hN1Y0NnQ5V0I5Z1kxeEM2Y2lFQVBxQlU3bk1TME5PaE9TNVhFLWI0aHczNzQxZklYXzFxbGhxbG9XcjF5OWp0X2hXWmJuY2x0OUd3bElEbU9GVjc2VmJCVkNLWHpkNGRYZ2kwTmg5Z3BkQURuMXBCd0s3Vm41WFBLOUxERGpLU08w",
@@ -1558,6 +1584,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "7fc7258c5f49",
+    "title": "Mendagri Klarifikasi Dana Rp5 Miliar per Desa Bukan Transfer Tunai",
+    "link": "https://www.idntimes.com/news/indonesia/mendagri-klarifikasi-dana-rp5-miliar-per-desa-bukan-transfer-tunai-00-xvwcc-cncnyf",
+    "source": "IDN Times",
+    "pub_date": "2026-12-17T06:30:00+07:00",
+    "desc": "Dana Rp5 Miliar per Desa merupakan akumulasi program pemerintah pusat, bukan uang tunai. Mendagri Tito Karnavian menjelaskan dana itu tidak ditransfer ke APBDes.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "a121d4a68c61",
