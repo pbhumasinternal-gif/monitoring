@@ -1,5 +1,31 @@
 [
   {
+    "id": "aa46d7b22f91",
+    "title": "Mendes PDT Yandri Susanto Dorong Pemdes Berinovasi Sesuai Potensi - | Jujur - Kontruktif - Beretika - Koran Bernas",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQU80UHkwSEFBZE1QNEdodm1vZll4T1E5NG80UERJNFJoUTU2NWMxUVAxSE95aGF2bFhfTTI0a2xrNGVhR1pDZ2c2TUlmZFlvanVJaFg4ZkNLS0Y3MmdJdFNlX0JtenlvbE5SbmhEZXpwLUFzS0RBZGp1VDBINlBESWxDcTJ3eVdaNi1KTXU4Q2dJdw",
+    "source": "Koran Bernas",
+    "pub_date": "2026-12-17T10:55:00+07:00",
+    "desc": "Mendes PDT Yandri Susanto Dorong Pemdes Berinovasi Sesuai Potensi - | Jujur - Kontruktif - Beretika&nbsp;&nbsp;Koran Bernas",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8ba6b7db8b18",
+    "title": "TPP Existing se-Papua Raya ancam gugat Kemendes PDTT ke PTUN - Jubi.id",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTg2d1owcHdob3ltSVdOeGNRb2RwWkZNQ21yT1ZlMlV4blB5YWVLM2Q2V3dLNk5QdG95SVJGS2hSWktLSEg5TzRFdEZaQjR5UDRGRHlZdnpHSFN0NlUyaDhmZG00a0ZNQ0lkY0RBX0hhZGpqT1NqeFp3SndBSUtQbjBCMlhXYWQ1ZWgtRGVZVk1QdDA",
+    "source": "Jubi.id",
+    "pub_date": "2026-12-17T10:53:27+07:00",
+    "desc": "TPP Existing se-Papua Raya ancam gugat Kemendes PDTT ke PTUN&nbsp;&nbsp;Jubi.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "d93929a1b1dd",
     "title": "Walikota Subulussalam Tegaskan Pentingnya Transparansi Pengelolaan Dana Desa - Linearcoid",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV0Y2NDRLejRtdGR6dkNzdUdzYXNlNGRjM1c5TUVzMUZmVDdWUUVSOGVvc1dTV3NVdnVBRWgtT1RFYzBjTXRCek1ERXhMQWVfOHNHSHNuejJxb0pxbkRrZFJEQ3RROEdyWC1IS3ppNGNPNmFQNnRMTWx3MHdvLVlvSjM1TFZmVTFCZDdROFNnUFFkaTBETWxWSnZKeFVzTU0",
@@ -596,6 +622,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "e86d80ef04ab",
+    "title": "Anggaran Insentif Desa Rp1 T di 2027, Syarat Harus Punya KDMP!",
+    "link": "https://www.cnbcindonesia.com/news/20261217095347-4-794990/anggaran-insentif-desa-rp1-t-di-2027-syarat-harus-punya-kdmp",
+    "source": "CNBC Indonesia",
+    "pub_date": "2026-12-16T19:19:00+07:00",
+    "desc": "Kementerian Keuangan siapkan RPMK Pengelolaan Dana Desa 2027. Konsultasi publik berlangsung 5 hari, alokasikan Rp 77 triliun.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "9f66bef8babd",
