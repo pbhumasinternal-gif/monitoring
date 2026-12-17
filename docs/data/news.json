@@ -1,5 +1,18 @@
 [
   {
+    "id": "ae0b77c6f58d",
+    "title": "Kecamatan SP. Padang Gelar Virifikasi Realisasi Pengguna Dana Desa Tahun Anggaran 2026. - Koran Satu",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkdrYVZENnowZm1pekExREdxMWFKZS1tNVl0Zzk3aWFsd2dZSVRELU1oRG8ydHlwODdaWW52cW9iclNBV0t1NUFsOVFsMVRMTnhkRnpmNEFoY3YyLVF6c3pWM0lFeWdQUVFLOWMyVTJHd25uSFRTM0RCd1VQN1Y4NkxmdWVMQW1rSTJocmdVaVVJel9Rd2pDdUhxanhvOU9QZVk4NUZULXRzQTQ",
+    "source": "Koran Satu",
+    "pub_date": "2026-12-17T20:07:34+07:00",
+    "desc": "Kecamatan SP. Padang Gelar Virifikasi Realisasi Pengguna Dana Desa Tahun Anggaran 2026.&nbsp;&nbsp;Koran Satu",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "f647e8001a1c",
     "title": "Misteri Dana Desa 5 Miliar Terungkap - malutpost.id",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pdlNXNkdwNnByb0EtTk9CRDJxbzBaanpacWRlS2gxcENlb3ZBQy1pZEIyUlpBMXJWUlczM1ZKOEN5dTZvazlQV1E5dUZVYktvalMxOUtreFI0a04tZk5rTURCTGdSTFFaUUYtWjZ0Wkt0eDg",
@@ -845,6 +858,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "417e600fc477",
+    "title": "Dana Desa di Selimbau Turun Jadi Rp250–400 Juta, Camat Ramli Minta BPD dan Kades Kompak - Tribunpontianak.co.id",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc2NTYlBSVUItcnVrQWxrUjRFd0I1Y0VXY1RHVUtGVzlPZF9sSWMweEdEbEJIX3hoMmFNQmoxQ3lwMjQwUncxMHZWcHBJMDlXRGpPbllGV25nc2NQQjdaS0p5bWNBM0tBaExMejNqNUZrQlcya1lvWksyVnZwOFlaaUFKSGVFaWczc295OVUzMENMQk42a0ZFZ0dlR2pFcVJLYndzc0ZfNWxGeXJPZWFHQVIzZTllU0gxRWQ4Xzg1cURfdUg5dnpxNlVrSkFSSDQ",
+    "source": "Tribunpontianak.co.id",
+    "pub_date": "2026-12-17T12:02:24+07:00",
+    "desc": "Dana Desa di Selimbau Turun Jadi Rp250–400 Juta, Camat Ramli Minta BPD dan Kades Kompak&nbsp;&nbsp;Tribunpontianak.co.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "eeb4208ac21f",
     "title": "Dana Desa Anjlok dari Rp 1,2 Miliar Jadi Rp 370 Juta, Kades di Bangkalan Fokus Tingkatkan PADes - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS2pqdFFmM0RuM3c5RFgxQm5IZmVSVDZITWFhdE9YVmN3V0h5cXMxRmhCZWVQSkczeVFXazAxMVpTekViUzBiaXdrSUZDeHFrRzRQUjdXT2NvSDdRX0dReXVoSDFzeVpkcVhsbWU1OHpuTkVkOTVZa3RrZVVPZ19PbHBzY3VEOVJiSnpSTVF3U2M0NkV3Y3owRXQxT2U4QUlZdUwybUZiNlBHeW53TGxDQTI1MVVkY0dUZkFfRUF4cHVNZw",
@@ -882,6 +908,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "90c31b9646b0",
+    "title": "Pernyataan Presiden Jadi Polemik, Bakom: Pembangunan Desa tak Hanya Sebatas Via Dana Desa",
+    "link": "https://www.msn.com/id-id/berita/nasional/pernyataan-presiden-jadi-polemik-bakom-pembangunan-desa-tak-hanya-sebatas-via-dana-desa/ar-AA2jMfaY",
+    "source": "Republika Online on MSN",
+    "pub_date": "2026-12-17T11:50:05+07:00",
+    "desc": "JAKARTA -- Badan Komunikasi (Bakom) Pemerintah RI menjelaskan pembangunan desa yang merupakan program pemerintahan Presiden Prabowo Subianto tidak hanya dilakukan melalui Dana Desa, tetapi juga progra ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
     "id": "e9b403d242be",
@@ -1495,6 +1534,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "89b7dfdcb95a",
+    "title": "Gedung BUMDes Smart Desa Pulau Pinang Tapin Belum Difungsikan, Kades Masih Data Aset Desa",
+    "link": "https://banjarmasin.tribunnews.com/kalsel/1388023/gedung-bumdes-smart-desa-pulau-pinang-tapin-belum-difungsikan-kades-masih-data-aset-desa",
+    "source": "Banjarmasinpost.co.id",
+    "pub_date": "2026-12-17T06:04:00+07:00",
+    "desc": "Kepala Desa Pulau Pinang, Sarianto, mengakui gedung BUMDes Smart belum mulai beroperasi. Dia mengatakan, saat ini pemerintah desa masih melakukan pendataan terhadap sejumlah aset yang dimiliki Desa ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "3c98e688624e",
     "title": "Ungkapan Hati Seorang Kepala Desa: Jangan Salahkan Kades, Pahami Dulu Realitas Anggaran Desa! - Kalbar News",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0p0cTF5NXFXMHBvc1JpUWFQZHZ3VWlmTVA2OXJVaWowNFYzclVwVmhZTzlpdUhRYkZkVERnQ29tVDBkeVVLa0c1dXRpSi1PYjJrSVNRam1aOVJTMG1SY002M1ZoWklSWVJPU2FMT1JoVXl1S3RuN1VPZnNCVHhTUQ",
@@ -1620,6 +1672,19 @@
     "desc": "Ringkasan Berita: Kepala Desa Ibrahim Nata menganggap narasi Presiden menyudutkan posisi pemerintah desa di tengah masyarakat. Kepala Desa Buyung Tanjung dari PABPDSI Kabupaten Simalungun menuntut pen ...",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c56256ee2f90",
+    "title": "Foto Mendes PDT Ajak Pesantren Gerakkan Pemberdayaan Delapan Desa di Tamansari Bogor - VIVA Bogor",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUW54U2U4ZVc4MmsxenhIc1I2QzF0am9UeU1oSzBLemw3TkktN3c5YXhkcm5wSjJDUTlVa203a3I1TzMtOEZRZHplSU9PZ2xzZ2hzTHBlTVA3cDF2Vk9YUTBicmVvamJhTGI5Y3ViWVNYZkg4Y0F3dmJudUd4bUhLbmhLajZieXRzMEY3RVU4NlJQZjdBand0QTh3Z2V2djNkbWJOemFlOHdVS0RodGh2dV9rc1U",
+    "source": "VIVA Bogor",
+    "pub_date": "2026-12-17T01:14:11+07:00",
+    "desc": "Foto Mendes PDT Ajak Pesantren Gerakkan Pemberdayaan Delapan Desa di Tamansari Bogor&nbsp;&nbsp;VIVA Bogor",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -2195,6 +2260,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "9ee755b3e161",
+    "title": "Mendes PDT Ajak Pesantren Gerakkan Pemberdayaan Delapan Desa di Tamansari Bogor - VIVA Bogor",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTVxU2hPbFR6dGU1MUtvenYyZF9qb0N3QmkxOGV2Y1BPZ1V0RUhQNXRBc0R4Mm9tT1dEUXhJbW52d1BfdU95cHZxQlZYYXpBbWNMWU5XZXM2a0Z2aVIyS3I3NnFDSDA3WnRYUEYyUmh2XzRUQW11SXVTSTd4SkkwNVNYdGxhR2V5TGM5VkxWUm1XMkpiTWJ2YnVZeWdha3JLR3lvT2JLN3pwNTNwVzFLNHllV091QkZPbktrQ0RB0gHDAUFVX3lxTE9IODFzcFZtamhwcnNRRHdfYkVSMnh1TlMzRTh0Sm5oYjRGNzZDVWdZWUtjeTdTUFZaZENUR0ZDNnNEcFpBSjgzUmk1NU93MWNHNVhVX3BYMUY5Ri1OcXY0Yy1tU0VZNmdpc1RFVDMxRXEzZllMdWhrZXJReU80YnlFWHVJQVFsVk1FV2hGSnJNc1ZXdUVOMXo4MGk0SFNYejVXMV83M0JRa3MyYUF2eE0zbVBMUEFxdk9hcjdMWlFmSVBxSQ",
+    "source": "VIVA Bogor",
+    "pub_date": "2026-12-16T17:02:00+07:00",
+    "desc": "Mendes PDT Ajak Pesantren Gerakkan Pemberdayaan Delapan Desa di Tamansari Bogor&nbsp;&nbsp;VIVA Bogor",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "a41d2db3105c",
