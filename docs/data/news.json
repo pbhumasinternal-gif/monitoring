@@ -13,6 +13,19 @@
     "sentiment_tag": "Capaian & Pemberdayaan"
   },
   {
+    "id": "88bcdce8a5bf",
+    "title": "Tak Sampai Rp1 Miliar, Dana Desa di Purworejo Dipotong untuk KDMP hingga 2031 - Joglo Jateng",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemRXRFgzTWZtRFpMSE43bjFSVUw5YnpFZGlkb3dmb21LMWhid1lRQkt1dEwxVHBCUloybDhWYjBGV2VqZ3RDcjRoVWwyZElqYzRsQ1JtNkRDNUZxNjV2T0hreGtINUp6TDVWY2xmQ2taUGxMcHZQaXh2ZGZCY1Q0U3RvUlB2Z1gtajVTWnZYVG5HNW5oTnktWU52WG1lTkJkZ210UmozeTlnbHJZUW5BazVB",
+    "source": "Joglo Jateng",
+    "pub_date": "2026-12-17T08:56:40+07:00",
+    "desc": "Tak Sampai Rp1 Miliar, Dana Desa di Purworejo Dipotong untuk KDMP hingga 2031&nbsp;&nbsp;Joglo Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "40cf58eb7a90",
     "title": "Kemendes PDT Perkuat Layanan Publik agar Lebih Responsif terhadap Kebutuhan Desa - InfoPublik",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV0IyYWJrZlkzQTlTZ2NPV3BSMmdwd0UyWjlpVkprQVV3dzBHSUFRa1lRVkViRGtMcTU3WmNvbDVCTE16d2pDY1hUd2JuMkJlQk9SMGFreG0xeU5TczNlVFFmajFhLV80OFhBRzVhbXM4WENmZTlxdkpkbnVkSDlwbDZOS2J1dDFUTndsSXY1Zzd5V0UtT1RKeFp3Vi04ZXJlZ2wtUHV5VloyX2pjUEJlWk9wOTZfOVNkeEFmY05BOGczZVZjZXNVM2h6SHAwR0JOTUJpMWdDS2tRUQ",
@@ -609,6 +622,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "0154d713fc7a",
+    "title": "Ramai-ramai Kades Protes Prabowo Sebut Desa Dapat Rp 5 Miliar",
+    "link": "https://www.detik.com/bali/bisnis/d-8801688/ramai-ramai-kades-protes-prabowo-sebut-desa-dapat-rp-5-miliar",
+    "source": "detikcom",
+    "pub_date": "2026-12-16T17:50:00+07:00",
+    "desc": "Klaim Prabowo soal dana desa Rp 4-5 miliar ditentang kepala desa di Bima dan Buleleng. Mereka menyebut angka tersebut tidak sesuai dengan realitas anggaran.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "4fb9c8d5c11f",
