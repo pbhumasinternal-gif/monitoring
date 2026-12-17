@@ -1,5 +1,31 @@
 [
   {
+    "id": "69f197025897",
+    "title": "Tilep Dana Desa, Kuwu Pekantingan Cirebon Masuk Penjara, Rugikan Negara Rp 361 Juta - Harian Dialog",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1Z0ZFFmWlEtc2JJXzVTLXJ1VmRseTBaMXMtdDE1YnZlQXlMUG1LNWNpS0wtZDNQNHo2eHBiemtnRTVsOUYwVXhjTFBfV0tVSU9TSlBaTXQ0b1NOSld6aElfcEI0UlN2djAzVzlINkJaWkgtT2Z4dFFxem9jcF82UEZNRUx1eDRwam5PMG1aNmdVb0hZRGhOQkxvbmxWMTB3cllkZFVWU3NUa3dZeFE",
+    "source": "Harian Dialog",
+    "pub_date": "2026-12-17T13:49:12+07:00",
+    "desc": "Tilep Dana Desa, Kuwu Pekantingan Cirebon Masuk Penjara, Rugikan Negara Rp 361 Juta&nbsp;&nbsp;Harian Dialog",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -4,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "762b7d140cad",
+    "title": "Pemkab Sigi tuntaskan pembangunan 37 KDMP di 11 kecamatan",
+    "link": "https://www.antaranews.com/berita/5925347/pemkab-sigi-tuntaskan-pembangunan-37-kdmp-di-11-kecamatan",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-17T13:37:43+07:00",
+    "desc": "Pemerintah Kabupaten Sigi, Sulawesi Tengah (Sulteng), menuntaskan pembangunan 37 Koperasi Desa Merah Putih (KDMP) yang ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "f201952bfc52",
     "title": "Dana Desa Tuban Menyusut, Pembangunan Infrastruktur Terancam Tertunda - kabartuban.com",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFBMQnZpdG5rb0tmS1U3V0NNU2xxT2gxY2ZuTHJuOXRqbEZBZDk5M3JQeDI2c3d4Rm9vaXotWWxzSDJVMDFIbDZOaExCSUMteXVaSXBBQXlIUmlSaGplcUNvS2xSSmdKY04zTFhJbXpENFZWRkFVT2ktcU9BMWx0dVBRTXFzMmlEMk1qSy1RU1E4M09xOVllSGNMck4tdw",
@@ -19,6 +45,19 @@
     "source": "detikNews",
     "pub_date": "2026-12-17T13:15:40+07:00",
     "desc": "Tak Hanya Buru Buronan, Jamintel Reda Kawal Real Time Dana Desa dan Program MBG&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5764be3c00d5",
+    "title": "Tak Hanya Buru Buron, Jamintel Reda Kawal Real Time Dana Desa dan Program MBG",
+    "link": "https://news.detik.com/berita/d-8802058/tak-hanya-buru-buron-jamintel-reda-kawal-real-time-dana-desa-dan-program-mbg",
+    "source": "detikcom",
+    "pub_date": "2026-12-17T13:15:40+07:00",
+    "desc": "Bidang Intelijen Kejaksaan Agung, di bawah Reda Manthovani, memperkenalkan pencegahan dini berbasis teknologi untuk mengawasi anggaran desa dan program gizi.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -725,6 +764,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e35dec98a1bb",
+    "title": "Kemendes PDT Dorong Realisasi Proyek Percontohan Mitigasi Bencana di 30 Kabupaten Daerah Tertinggal pada 2027",
+    "link": "https://www.pantau.com/nasional/386133/kemendes-pdt-dorong-realisasi-proyek-percontohan-mitigasi-bencana-di-30-kabupaten-daerah-tertinggal-pada-2027",
+    "source": "Pantau.com",
+    "pub_date": "2026-12-17T05:16:00+07:00",
+    "desc": "Foto: (Sumber :Tangkapan layar - Direktur Jenderal Percepatan Pembangunan Daerah Tertinggal (PPDT) Kemendes PDT Samsul Widodo menyampaikan sambutan dalam webinar terkait mitigasi bencana di desa, sepe ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
