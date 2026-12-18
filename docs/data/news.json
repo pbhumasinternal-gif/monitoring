@@ -403,6 +403,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "4c2c0801d5c1",
+    "title": "Dana Desa Supiori - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85T0E2a25JWmp2MXhtYzBwWDVQTERod0M1Zk1YRmJPeWpyRHJGTlFCcmtmTnp3YVB1Y1ZlQkc4bGlNdURiUXNNTTkyOWd5RnlSZU1QQ2J4UHI5aC05d2Q2aTR3",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-18T06:49:27+07:00",
+    "desc": "Dana Desa Supiori&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "39ab1619b8b9",
     "title": "Kades Pati Sebut Dana Desa untuk Kopdes Merah Putih Dipotong dari Pusat, Besaran 58 Persen - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOHlmSGVnY2YySkZkYW14ZFVSMEVxOFNlcHJlSnZrTGxKakhXUEZyelBmM2tOS3RIZkNEYlkxOE9Mdnh6dndScmtKd1FzMFpFRmZsX20teXVlUDZuT2h2Wk5iTmtmSzhSX253MVVCbXhGUkNQc2Z5THA5RVpnWmxPeXlubUh1OThUdnhCb21UOTRjVTdDV3dKN1RjYndNdTZqLVZuQkZ0My1YSzZrZUREaUExTHNMQktKQ2tvWEVHMWFfOEQ3dHU1Q1Y3TlNzNWM",
@@ -424,6 +437,19 @@
     "desc": "BLT Dana Desa Pulau Mambulau Disalurkan ke 18 KPM, Begini Ketentuannya&nbsp;&nbsp;Medialokal.co",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "03b17a19010e",
+    "title": "Bidik PADes Rp102 Juta pada 2027, BUMDes Dewata Prima Waledkota Garap Potensi Pertanian",
+    "link": "https://kabarcirebon.pikiran-rakyat.com/saba-desa/pr-29310618656/bidik-pades-rp102-juta-pada-2027-bumdes-dewata-prima-waledkota-garap-potensi-pertanian",
+    "source": "Kabar Cirebon",
+    "pub_date": "2026-12-18T06:00:00+07:00",
+    "desc": "Ketergantungan desa terhadap dana transfer pemerintah mendorong perlunya penguatan sumber pendapatan mandiri. Salah satu upaya yang dilakuka ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -632,6 +658,19 @@
     "desc": "Prabowo Sebut Dana Desa Capai Rp 5 M, Paguyuban Kades Demak: Jangan Benturkan Kami dengan Masyarakat&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "782bc92b5120",
+    "title": "Kemendes PDT Siapkan Pendampingan Izin Edar PSAT bagi BUMDes, Produk Desa Berpeluang Tembus Pasar Lebih Luas",
+    "link": "https://www.detiksumsel.com/nasional/97418056513/kemendes-pdt-siapkan-pendampingan-izin-edar-psat-bagi-bumdes-produk-desa-berpeluang-tembus-pasar-lebih-luas",
+    "source": "Detik Sumsel",
+    "pub_date": "2026-12-17T22:02:00+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) membuka peluang pendampingan teknis bagi Badan Usaha Milik Desa (BUMDes) ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
