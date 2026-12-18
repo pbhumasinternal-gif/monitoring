@@ -455,6 +455,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "e4ddfd6069ad",
+    "title": "BLT Dana Desa Menyusut, Penerima Dipangkas",
+    "link": "https://journalarta.com/news/2026/12/18/blt-dana-desa-desember-2026-cair-berapa",
+    "source": "Journalarta",
+    "pub_date": "2026-12-17T23:00:00+07:00",
+    "desc": "BLT Dana Desa 2026 tetap Rp300.000 per bulan, tetapi penerima di Kecamatan Bayan turun menjadi 160 keluarga. Cek jadwal dan daftar di desa.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
     "id": "e17c1a4403f5",
     "title": "Berita Terkini Harian Dana Desa Demak 2026 Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PX0lRbHp2ZVJjd2piaGY3RVRzV0swd2RjN2t3RE1zY3lmNGNvZVZmQzl6VDFKSWM0Ykl2SVBTSkJNMmRwNTJVWU1UNnlhMFZUV2YzV3pSSzNLUlU",
