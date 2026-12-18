@@ -91,6 +91,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "69bbbe9a79e9",
+    "title": "Pendidikan Daerah Tertinggal - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cc2VTWkQ1eVM3R2RPWDhHZ2gzcXBXbnhMSU9kTUd1dVAxc1VKVmNSM09EM2ozbXppeDJlNjBfQ1JYRWU0RGlQVGt0U0VTTXRYTkZXWHNIaVIzakU0SWxtd2Vzand0NDdzblBGQS0yZFRndjV3MFE",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-18T20:52:00+07:00",
+    "desc": "Pendidikan Daerah Tertinggal&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "8d8272807825",
     "title": "Reses di Tanjungan, Hendri Satrio Perjuangkan Jalan Desa Lewat Kemendes - Pedoman Bengkulu",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdV9PMnJVTFViUmlIRWljTEo1TDkzREdCQVMwczgtRDkzdkNvTngxNFBRdzB1dTZSTEh0LXQteFphcjJHX2dfSFJwZ2RhWVhieXpPNFhrSDNPNnUxODJ3S3JNSng5V0FYOUY4S010eXEyRmluZ0xYLUdGaWZVNDRPZ3ZsMA",
@@ -131987,6 +132000,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "081675dfe101",
+    "title": "PLN EPI Fasilitasi BUMDes di Gunung Kidul Dapat Pelatihan Pengembangan Bisnis - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHA4dWxKM2FwOVdVQ2FVSXpMM19UblpXMlNkZDFRSkxIajZCR3NYeVRka21EdmJQSUVOcUtPY2VrRzN3eVpSY3loNDcxMUlQaFBuZGtRVXctR0JnWEVWV0pDVlcyRGJZTGU2b3ZHVmxRb1lLRUtFV1kyYWhqYVRSOUFmMlBrUXlUQk10NmtzUDJ4THBmUU15ZTlhbUJISFM2dW03YmIwaHVrdnIwbFkyblJWRDVRZGN3MV9OdFNTNjFMVFJrOWJ3",
+    "source": "Kompas.com",
+    "pub_date": "2024-07-21T14:00:00+07:00",
+    "desc": "PLN EPI Fasilitasi BUMDes di Gunung Kidul Dapat Pelatihan Pengembangan Bisnis&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "3e1a8a4ee50b",
