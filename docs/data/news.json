@@ -1,5 +1,18 @@
 [
   {
+    "id": "3d0748cf75d2",
+    "title": "Dana Desa Disebut Presiden Prabowo Capai Miliaran Rupiah, Ini Kata Kades di Pati - mantranews",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmxVSDFVVU43YUwwbThLRXBxR1lJR2FxMGVBcVVBcWZkZWVBRW5zNVZoMnJnLVNLTlVSRmlVT0daemhYUFhiRTA2RDNjaFdwV0p0bkZzMDdON21WRVl0ZjgyNjFmZFRuU0thcmgtM3Nja1oxOW93LXZwTE5kbTNYUHpZZjNfZUhhWDdzcHRtNkVwRG11VW5UUzk3N0xSR2tNWTdOLW9BdWR4UE5tc21N",
+    "source": "mantranews",
+    "pub_date": "2026-12-18T13:55:56+07:00",
+    "desc": "Dana Desa Disebut Presiden Prabowo Capai Miliaran Rupiah, Ini Kata Kades di Pati&nbsp;&nbsp;mantranews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "03ca4b123d36",
     "title": "Tak Kunjung Cair, APDESI Kuansing Ultimatum Plt Bupati: Cairkan Dana Desa atau Demo ? - RanahRiau.com",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc25INXoyaDdDYmgwQ3dfNE9ROVZvZE80V2o0bDRFd0VyY3ZReWc1d182S3ZYLUU0VXY1OE9OOWhPdk1EcVBVTmdYQmtWZlhiMnFvSVFUdmpSSUVDOFhYY3JXY1F4N2c2TjR4Y1NQRkZrdk9qQlhBZVR6QXhZZ0w2OEN5X3l2b0hQOEwzNVBsWXRMN084S0NiaEFJdHotWUl6b2swbnd2WlNvRDQ2OXZVeGlvRzczRFVXMGFEX3lOaGRkalVi",
@@ -21,6 +34,19 @@
     "desc": "Jelaskan soal Dana Desa Rp 5 Miliar, Pimpinan Komisi V DPR: Akumulasi Berbagai Program Pemerintah Pusat&nbsp;&nbsp;Kedai Pena",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "28095c1fde27",
+    "title": "Kemendes PDT Raih Peringkat Ketiga Pelayanan Publik Terbaik dari Ombudsman RI - www.beritadaerah.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDNmNEdWVXBhR2Q3dGU2MElVa2JkM1M5NU1rTzJfWXlsNW12Wm9mYTJ0VWU0UWlSUkFiSUtiZ09pUE1jajhqTTFYOEV4YTg0VHNCWDFNYU1ISXlXYkw1X3NPWUpGek91d3V2WHA1ZFNjTzJpR0RPUW80NWx4YktZSHJpZFVPQjRZNnZ2NEM4Wk1sbUs5My1scGs5dkZkOExRZzZzcllmWEM3NWc2MEdHaDZ6NVVzcmtJWXlXS0VCZnhGZTd5dFc4eVFR",
+    "source": "www.beritadaerah.co.id",
+    "pub_date": "2026-12-18T11:56:28+07:00",
+    "desc": "Kemendes PDT Raih Peringkat Ketiga Pelayanan Publik Terbaik dari Ombudsman RI&nbsp;&nbsp;www.beritadaerah.co.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -479,6 +505,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "a5b1e6598c4e",
+    "title": "Guru Besar Ini Kasih Fakta Menyedihkan di Balik Klaim Prabowo soal Dana Desa Rp 5 Miliar",
+    "link": "https://www.suara.com/news/2026/12/18/134812/guru-besar-ini-kasih-fakta-menyedihkan-di-balik-klaim-prabowo-soal-dana-desa-rp-5-miliar",
+    "source": "Suara.com",
+    "pub_date": "2026-12-17T22:49:00+07:00",
+    "desc": "Pakar UMY mengingatkan risiko kecurigaan warga terhadap kepala desa akibat simpang siur anggaran Rp4-5 miliar.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -3,
+    "sentiment_tag": "Sorotan Transparansi"
   },
   {
     "id": "e17c1a4403f5",
