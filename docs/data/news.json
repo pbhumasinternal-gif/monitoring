@@ -1,5 +1,18 @@
 [
   {
+    "id": "bdeb1f7514aa",
+    "title": "Polemik Dana Desa, Para Kades Sibuk Mengklarifikasi - Portal Hukum",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTllSVGhFY2hNWkY1SExVWE11dDZESWNJSlo2SF8xdnlWcXRsMVU4QUdNN1dzMWViTnVWbU1aM1VBNDJzNC14VjJIOFFNdmhDeHFLVjlMVnhVUl9kakxQVHNPMWhBcHhyREM0ZWJiTHlHRThKdThRUXhGQTBKUndBSEk0N1A3NU0wNmNMaGR1dw",
+    "source": "Portal Hukum",
+    "pub_date": "2026-12-18T08:37:12+07:00",
+    "desc": "Polemik Dana Desa, Para Kades Sibuk Mengklarifikasi&nbsp;&nbsp;Portal Hukum",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
     "id": "f7a848605844",
     "title": "Polemik Anggaran Desa Rp 5 Miliar, Kadis PMD Sulsel Jelaskan Maksud Pernyataan Prabowo - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWR6WXZDazVqYnFXZC1DQ0EtOUpkLXprNzd4WWw2R2FzUGRoOTNWU21YRzM4SkdlSGMzZDdlTy1OeWdkdFpPR1dZS1g1TXQ4WlU0cDhOMG9Xc0dZU2xmQTgxQlRuNTJ0UnUtb0VpTERFdUU4eHlnSDNndW84Zm1OZEpfcDZ6d195RVUtY3JnX2RJUUppb1N0RnZwWmJ0UVp6WEV1UUk3c0xOVGYzTEVZM1RHVm1aemg5MFcxYW9wVGwwNHRzRVpfclRBNENNd1dFZHNUbC1QRzJGZw",
@@ -11,6 +24,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "77992c90e4ce",
+    "title": "Ketua BUMDES Bungkam,Di duga Telan Modal Desa Rp200 juta, Unit Foto Copy Bumdes \"PERMATA\" Marengan Laok\" Malah VAKUM! Kemana Arah Pertanggung Jawabannya - jurnalpolisi.co.id",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZTZqOXFVM1FTUGJPTFFaME9tVXAycVJQU1kwVFl0RTRGSTdfN2JzX0twUl84M1NhOWpWUzlsZGdUWVM4SE5aN2R0cXdSYkU2cGtILXB1NzlwMm5XY0JCNnFxQ2dDMlIwMXRIZEFXckktdDFheU4wLURtX25Za1Ixa0I2LTRLeHhTdF9tYXh6VGVhR25XOXU4blJtOG1yQjVDNGExcWlaZWNudnVwUmlHOS1YMThEdFl1cXVWbmZvR01iZnRsbWVVNEduSjlQYXNMMDJoaGR2NHFlVlo2SWNLVDJqYnE0ZEgxRnBEMnd4alVfLTFxQ3VYV0JIV0F2bnoyOEJRRQ",
+    "source": "jurnalpolisi.co.id",
+    "pub_date": "2026-12-18T08:01:17+07:00",
+    "desc": "Ketua BUMDES Bungkam,Di duga Telan Modal Desa Rp200 juta, Unit Foto Copy Bumdes \"PERMATA\" Marengan Laok\" Malah VAKUM! Kemana Arah Pertanggung Jawabannya&nbsp;&nbsp;jurnalpolisi.co.id",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -5,
+    "sentiment_tag": "Sorotan Transparansi"
   },
   {
     "id": "fb51688cf1f9",
@@ -541,6 +567,19 @@
     "desc": "Kades Pati Sebut Dana Desa Maksimal Rp 373 Juta&nbsp;&nbsp;Peradaban.id",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "77d75f88120b",
+    "title": "BUMDes Sarirogo Rugi Bulanan, Warga Minta Inspektorat Segera Mengaudit - Berita Keadilan",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlRJcWVWSU4zLUxJTmxTMWJfTmt1aU1uT256YWxtaGU2V0dUQ25BUloxdElWODZKd2lsVmcyQVBCdzE4eXhZNXZoa19nZXRqSnNnTjYyUHhna25RR2tRc3gwNDFwVlA5clF3TzM1VkNyM1VCdkxSalE5NGNEdGI4S0V3LURtMG5aRmxOeEN6bDBWWUotQ3dUU2NldDBxZw",
+    "source": "Berita Keadilan",
+    "pub_date": "2026-12-17T17:54:32+07:00",
+    "desc": "BUMDes Sarirogo Rugi Bulanan, Warga Minta Inspektorat Segera Mengaudit&nbsp;&nbsp;Berita Keadilan",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -1386,6 +1425,19 @@
     "desc": "Disdik Kotim Perjuangkan Pengawasan Sekolah Lebih Fleksibel, Kondisi Wilayah 3T Jadi Perhatian&nbsp;&nbsp;Mata Kalteng",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "dada2770cc7a",
+    "title": "Kemendes Gencarkan Pengembangan Desa Tematik untuk Pemerataan Ekonomi dan Pemberantasan Kemiskinan",
+    "link": "https://www.pantau.com/nasional/386254/kemendes-gencarkan-pengembangan-desa-tematik-untuk-pemerataan-ekonomi-dan-pemberantasan-kemiskinan",
+    "source": "Pantau.com",
+    "pub_date": "2026-12-17T12:04:00+07:00",
+    "desc": "Pantau.com - Jakarta Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) menggencarkan pengembangan desa tematik melalui berbagai program produktif, seperti budi daya ayam petelur, ayam ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
