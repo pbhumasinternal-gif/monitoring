@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18 07:31 WIB",
+  "last_updated": "2026-12-18 07:59 WIB",
   "days_analyzed": 30,
-  "total_checked": 2453,
-  "dominant_topic": "Dana Desa (1054 berita), Kemendesa PDT (532 berita), BUM Desa (476 berita), Daerah Tertinggal (391 berita)",
+  "total_checked": 2457,
+  "dominant_topic": "Dana Desa (1059 berita), Kemendesa PDT (531 berita), BUM Desa (476 berita), Daerah Tertinggal (391 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -12,6 +12,12 @@
       "Mendorong publikasi regulasi pencegahan penyimpangan agar diskursus publik bergeser dari sanksi ke perbaikan sistem."
     ],
     "cases": [
+      {
+        "title": "Klarifikasi Mendagri Tito, pernyataan Prabowo dana desa 5 miliar dikirim ke tiap desa tuai polemik",
+        "source": "Tribun Medan on MSN",
+        "topic": "Dana Desa",
+        "core_issue": "if(matchMedia(\"(prefers-color-scheme:dark)\").matches){const s=document.createElement(\"style\");document.head.appendChild(s);s.type=\"text/css\";s.appendChild(document.createTextNode(\"body{background:#242..."
+      },
       {
         "title": "Dana Desa Kabupaten Malang Turun Drastis, 378 Desa Diminta Selektif - malang.disway.id - Disway Malang",
         "source": "Disway Malang",
@@ -52,13 +58,7 @@
         "title": "Dana Desa Kabupaten Malang Dipangkas Rp 298 Miliar pada 2026 - TIMES Indonesia",
         "source": "TIMES Indonesia",
         "topic": "Dana Desa",
-        "core_issue": "Dana Desa Kabupaten Malang Dipangkas Rp 298 Miliar pada 2026&nbsp;&nbsp;TIMES Indonesia..."
-      },
-      {
-        "title": "Mendagri Tito Ungkap Alasan Dana Desa Dipangkas - MetroTVNews.com",
-        "source": "MetroTVNews.com",
-        "topic": "Dana Desa",
-        "core_issue": "Mendagri Tito Ungkap Alasan Dana Desa Dipangkas&nbsp;&nbsp;MetroTVNews.com..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       }
     ]
   },
@@ -81,7 +81,7 @@
         "title": "Sragen Raih Dua Penghargaan Ngopeni Nglakoni Award 2026, Dana Desa Solusi Jaminan Pekerjaan Rentan - jatengpos.co.id",
         "source": "jatengpos.co.id",
         "topic": "Dana Desa",
-        "core_achieve": "Sragen Raih Dua Penghargaan Ngopeni Nglakoni Award 2026, Dana Desa Solusi Jaminan Pekerjaan Rentan&nbsp;&nbsp;jatengpos.co.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Perkuat Ekonomi Desa, Pakar UMY Dorong Koperasi Merah Putih Bermitra dengan BUMDes - UMY",
@@ -93,7 +93,7 @@
         "title": "BUMDes Berintegritas: Cegah Korupsi,Bangun Desa Maju #KompasianaDesa",
         "source": "Kompasiana",
         "topic": "BUM Desa",
-        "core_achieve": "Pembinaan antikorupsi BUMDes di Kabupaten Banyumas menjadi langkah memperkuat tata kelola usaha desa. Melalui edukasi Kejaksaan Negeri Banyumas, pengurus didorong mengelola modal, aset, administrasi, ..."
+        "core_achieve": "BUMDes Berintegritas: Cegah Korupsi,Bangun Desa Maju #KompasianaDesa Halaman 1 - Kompasiana.com {\n            \"@context\": \"https://schema.org\",\n            \"@type\": \"WebPage\",\n            \"headline\": ..."
       },
       {
         "title": "Disertasi Dr. Yermias Ungkap Pentingnya Citizen Power untuk Cegah Penyimpangan Dana Desa - SuaraBaru.id",
@@ -117,7 +117,7 @@
         "title": "Ketua DPD Apresiasi Mendes Yandri hingga TNI AD Bangun Desa di Bengkulu - detikNews",
         "source": "detikNews",
         "topic": "Kemendesa PDT",
-        "core_achieve": "Ketua DPD Apresiasi Mendes Yandri hingga TNI AD Bangun Desa di Bengkulu&nbsp;&nbsp;detikNews..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       }
     ]
   }
