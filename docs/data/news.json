@@ -104,6 +104,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "9fd10109dd4e",
+    "title": "Berita Terkini Harian Dana Desa 5 Miliar Prabowo Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zQ3lrLVBCblVwR25QcUExTWV0bkVkbU1ocUZvcE5QSFpySnVjUHV1eVJ6Uk0xNlZPNVMyMkJUY1l2UHY0N0ZxNUp6TF9fZzVrWmhVUGtRNUVSYW5acDBoVzRDVQ",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-18T17:08:38+07:00",
+    "desc": "Berita Terkini Harian Dana Desa 5 Miliar Prabowo Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "947f844599b2",
+    "title": "Mendes Luruskan Maksud Prabowo soal Rp 5 Miliar per Desa",
+    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804103/mendes-luruskan-maksud-prabowo-soal-rp-5-miliar-per-desa",
+    "source": "detikFinance",
+    "pub_date": "2026-12-18T17:05:43+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal Yandri Susanto menjelaskan anggaran Rp 5 miliar di setiap desa yang dimaksud Presiden Prabowo Subianto.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "feca89dacb89",
     "title": "Prabowo Sebut Dana Desa Bisa Capai Rp 5 Miliar, Mendes Ungkap Asalnya - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDNiMUFUanVrSFMzckVROWxMbDBfeEViMjVvY0FTV1NsM3Q5MUJUSVBETDF0X091bmFUUEZmZjNpcVNnVWVBelhjOGxyM05yUk5qX3pRQ0huNzFqMnQzTWZVazF1RFhSMmVHbE9vQWtrQmJkYm0yUkJqdll6aW91VEJYZ1BhQmRkMUdnLVluNVFwVTBKMTA0ZncyeHdaQURyU1REYUFoTnlLYXVUWlR6ejBBLUtKWXJpNWJF",
@@ -164,6 +190,19 @@
     "desc": "Heboh Prabowo Sebut Dana Desa Rp5 M, Kades di Demak Pertanyakan Transparansi&nbsp;&nbsp;BeritaJateng.id",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "96d9ef5eefb0",
+    "title": "Andina Narang Minta Kemkomdigi Perluas GSIH ke Kalimantan dan Wilayah 3T - VISI.NEWS",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm0tZTRnNHpJTlIyaW9URTVaOTJNekg4a2xrTU91V2pZOGtMX0ZjcG1QbF9QWjVvbzFvWmVDX1NJVkxtMjgtWnVLTHItelhkOWROX0o5SGpiTHcwazdPWkpBdG5tclBnR0xlYUpkNDdNNWFLMkRJYkR1R2gtd2UyeElzRWNQUU9pY01BTTVGeTFwa1FBTFUwcE53",
+    "source": "VISI.NEWS",
+    "pub_date": "2026-12-18T15:46:28+07:00",
+    "desc": "Andina Narang Minta Kemkomdigi Perluas GSIH ke Kalimantan dan Wilayah 3T&nbsp;&nbsp;VISI.NEWS",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
