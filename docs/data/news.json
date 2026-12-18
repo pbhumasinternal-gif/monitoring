@@ -1,5 +1,18 @@
 [
   {
+    "id": "751841667d19",
+    "title": "Mendagri Ungkap Dana Desa ke Nagari Batipuah Baruah Tanah Datar Capai Rp 20 M - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3M0UDZETGEzejBocGxiT1BSN09yS3NMaFA5akFEY0Z0WUNJUDFvcjgyRmttUjB6UXo2OXI1NFRzOUtnNTk3VGRCVVBpd1VKMy0yZHExVE5mVEY4a3FUUjU5dGZ4NEpCczdSUlRIeGpMZy1jS3Z2MWZwNnVRM0RYRk96Uzc1R3haZzlDUGVjX01DOE1WLTFqeFhhYTVwVkUtZVhUWlFxdU5oQ3lseEk2cHZ2SGVoTHgtc1c3ZERUUdIBxAFBVV95cUxON20ySnBCZWFMN1hNRWN5M284X0JUaUJhYUZWWUtpVjB6blRlYTJuSWk0VmlLdVlpcW9MVVZJZUdkVGtOd0I2U3BrZElyNWktblpXUElyRDgyWVhGblZkYmdIUW1BWVJwLVpXUnZWaUdNbzM2czF1MUJzb25NaGZvMDhKV0o4XzZtSkpVbDdpazJFNGlfSFV1TE9KTVAxZnRiNkwtRDU4NUxTeTNNSXhIRTVxemdhWW4xUENFaC05MU1UM2Ns",
+    "source": "detikcom",
+    "pub_date": "2026-12-18T21:14:44+07:00",
+    "desc": "Mendagri Ungkap Dana Desa ke Nagari Batipuah Baruah Tanah Datar Capai Rp 20 M&nbsp;&nbsp;detikcom",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "5f73edca2245",
     "title": "Pemerintah Siapkan Fasilitas Pengolahan Sampah, Libatkan BUMDes - Ecobiz Asia",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDZqdmQxbVJGRHBtMXJsSDJSUWN2a1hZSm9YLXBDa1JpRkRGNDNGMU9YUExSOU0zOG9PRlAybjFrc0lHSTNqWVNmSUp4Z215cDNtYlFsVG91eHNFZG5zV2g2Vm05UmdVNE5BYWJZeWhoUUVMQ2cwWkV0YmM0dDY5ektucFpUb0tRLUY0",
@@ -32,6 +45,19 @@
     "source": "MODUS ACEH",
     "pub_date": "2026-12-18T20:40:54+07:00",
     "desc": "Imbas Masalah Internal Gampong, Dana Desa Tahap II 2026 di Tiga Desa Aceh Utara Diduga Gagal Cair&nbsp;&nbsp;MODUS ACEH",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "77d4d618a847",
+    "title": "Kawal Dana Desa di Paniai, Marinir Patroli hingga Bersihkan Sekolah - Indonesia Defense",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjF4T2FpSDhsX1U3TGtKQTZxcVV2aFRFdFI5TTNFQXZjRldGN0FEd19Hcmx5V0hLbmpleTh4QkRsNzRmWEJwbUlaZE16SDdGckpScnczVTFoLVd6R0dYelhBYTlaOWZyVF9fRFZXZ3JpZnhSaU0ta1BKYjR3NWozX0xDSkg2QURmWWxzRFBVNGY1NkFwZ3lkYnFjZw",
+    "source": "Indonesia Defense",
+    "pub_date": "2026-12-18T20:27:00+07:00",
+    "desc": "Kawal Dana Desa di Paniai, Marinir Patroli hingga Bersihkan Sekolah&nbsp;&nbsp;Indonesia Defense",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -786,6 +812,19 @@
     "source": "Kabar Cirebon",
     "pub_date": "2026-12-18T06:00:00+07:00",
     "desc": "Ketergantungan desa terhadap dana transfer pemerintah mendorong perlunya penguatan sumber pendapatan mandiri. Salah satu upaya yang dilakuka ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0c5184382c0b",
+    "title": "Bulan Depan, Pilot Proyek Baru Olah Sampah Digelar di 200 Desa Contoh",
+    "link": "https://www.cnbcindonesia.com/news/20261218192832-4-795535/bulan-depan-pilot-proyek-baru-olah-sampah-digelar-di-200-desa-contoh",
+    "source": "CNBC Indonesia",
+    "pub_date": "2026-12-18T05:45:00+07:00",
+    "desc": "Pemerintah akan uji coba pengolahan sampah di 200 desa mulai Januari 2027. Program ini melibatkan BUMDes dan bertujuan untuk meningkatkan pengelolaan sampah.",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
