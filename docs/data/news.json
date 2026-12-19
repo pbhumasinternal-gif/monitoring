@@ -1339,6 +1339,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "fe1011875efb",
+    "title": "Berita Terkini Harian Anggaran Dana Desa Demak Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DaEcya281OGlYTjVEZE5sNF9yRG9CU0ZSM05GR1cybmxMX3RSeHQwcHBuR1FfZ3gxay05MzBncUlNMEs5YkpVb0dQeDJ3dWNreWI2a0RQNl9CN1pnRTZadQ",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-18T01:57:51+07:00",
+    "desc": "Berita Terkini Harian Anggaran Dana Desa Demak Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e542ba999f99",
     "title": "Berita Terkini Harian Dana Desa Demak Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LamtCUTVKQmdtNWlrMGgxZ0dpOFFwWDJwZy1IbkJZa3RKOW8ySTZ3cVlnWkt6VElfdlRRMzRXdE9XZnFzNVRkNEtmd1EwQUJKbXFVVQ",
@@ -134274,6 +134287,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8b718fc17648",
+    "title": "CEK FAKTA: Muhaimin Sebut Jumlah Desa Tertinggal Tinggal 4.000 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHJLSkdGdjE5SmJxeTk0NVJCcV9mcDhzbWJvampxVEpDMTNDV1dKbzVXNUtadFNJLTVoTnRKdGpmMzQ3YlgxUXdtTjFiNi1GY2JNTWRPLS1VdC15a2U4U01fYmhuRll5QnhrUW1YOTJ3SHBFUTN5QnB1QjdDTEhGSm1RT0VmUm5VSDNJWkd2MG90MDg1alRDQnUtSFBJYnZSNFRYZjJNTGlWbEh6VlZMNWtxd0NBd2swckE",
+    "source": "Kompas.com",
+    "pub_date": "2024-01-22T15:00:00+07:00",
+    "desc": "CEK FAKTA: Muhaimin Sebut Jumlah Desa Tertinggal Tinggal 4.000&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
