@@ -13,6 +13,19 @@
     "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
+    "id": "cde2e357f94f",
+    "title": "Pasokan Gula Libur Nataru Aman, Bisa Beli di Kopdes Merah Putih",
+    "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8805443/pasokan-gula-libur-nataru-aman-bisa-beli-di-kopdes-merah-putih",
+    "source": "detikFinance",
+    "pub_date": "2026-12-19T21:13:15+07:00",
+    "desc": "Gula ini nantinya disalurkan melalui Koperasi Desa/Kelurahan Merah Putih (KDMP), pasar rakyat, dan jaringan distribusi lainnya di seluruh Indonesia.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "57ae124a9c63",
     "title": "Polemik Dana Desa, Dofuzogamo Gaho Ingatkan Krisis Kepercayaan terhadap Pemerintah - Deteksi.co",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUFZTVTRna2htRkxBaWlPR3BnQXdTeXdoSkREUmxfSHBJeDZsT01pdUdPYVVSX2NiOTVnRERmVXZudmpBX2ZMd3RMVDNhSV9hTE5pX1cwS1NfOXlNVUV6VEJSNkw1R0VLQXpFTmRublg1Qms4eEJHV2lZZW5iajRpdQ",
@@ -198,6 +211,19 @@
     "id": "8c899abec200",
     "title": "Tinjau KDKMP, Bulog Pastikan Beras SPHP Berkualitas Baik-Sesuai Ketentuan",
     "link": "https://news.detik.com/berita/d-8805222/tinjau-kdkmp-bulog-pastikan-beras-sphp-berkualitas-baik-sesuai-ketentuan",
+    "source": "detikcom",
+    "pub_date": "2026-12-19T17:19:06+07:00",
+    "desc": "Perum BULOG memperkuat pengawasan kualitas beras SPHP di Koperasi Merah Putih. Direktur Utama Rizal memastikan pasokan terjaga dan harga sesuai ketentuan.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "442c14315c69",
+    "title": "Dirut BULOG dan Wali Kota Bogor Cek Mutu dan Harga Beras SPHP di KDKMP",
+    "link": "https://news.detik.com/berita/d-8805222/dirut-bulog-dan-wali-kota-bogor-cek-mutu-dan-harga-beras-sphp-di-kdkmp",
     "source": "detikcom",
     "pub_date": "2026-12-19T17:19:06+07:00",
     "desc": "Perum BULOG memperkuat pengawasan kualitas beras SPHP di Koperasi Merah Putih. Direktur Utama Rizal memastikan pasokan terjaga dan harga sesuai ketentuan.",
@@ -609,6 +635,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2d3b33e71539",
+    "title": "Dari Kelola Potensi Pantai, BUMDes Mandiri Sejahtera Raup Pendapatan Rp 1 Miliar Setahun",
+    "link": "https://muria.suaramerdeka.com/muria-raya/0718062359/dari-kelola-potensi-pantai-bumdes-mandiri-sejahtera-raup-pendapatan-rp-1-miliar-setahun",
+    "source": "Suara Merdeka Muria",
+    "pub_date": "2026-12-19T06:52:00+07:00",
+    "desc": "Saat ini, pengelolaan pantai yang juga dikenal dengan kuliner rujak khas pesisir itu di bawah kendali Badan Usaha Milik Desa (BUMDes).",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
   },
   {
     "id": "ed5df65652bb",
