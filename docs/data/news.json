@@ -416,6 +416,19 @@
     "sentiment_tag": "Penguatan Ekonomi"
   },
   {
+    "id": "5199aab639ef",
+    "title": "Kades Didorong Perkuat PAD dan BUMDes untuk Wujudkan Desa Mandiri",
+    "link": "https://radarsurabaya.jawapos.com/jatim/2612190008/kades-didorong-perkuat-pad-dan-bumdes-untuk-wujudkan-desa-mandiri",
+    "source": "Radar Surabaya",
+    "pub_date": "2026-12-19T01:20:00+07:00",
+    "desc": "Kepala desa (kades) didorong memperkuat kemandirian fiskal melalui optimalisasi Pendapatan Asli Desa (PAD) dan pengembangan Badan Usaha Milik Desa (BUMDes).",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e482d227df8d",
     "title": "Dia Mengatakan Bumdes Merupakan Sarana Atau Motor Pengerak Roda Ekonomi Tingkat Desa - ANTARA News Manado",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0xsV0xOLUcta2RWdERWYnY1ZXJza05kQ1EzUjJjc3Z2TXRfSVdoZy1zY0NnRjVoY3BqT3czSWFyb19USGxONEE2TU41RUJVRTZQamFPdFNvSE1yVGY1RkM2SThDbUdLeFRFN0Jkd2tpUDJrclg4c2xHdVhXdU1DaHF3b2VDdFZJRUd1Y1pQeXJNNVhvV09aMllZM0hIUkJfc25yVVRmNFJKOTEzMmtLWXZOa3l2MFZvVEE5aA",
@@ -2886,6 +2899,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "634be7e21b50",
+    "title": "Berita Terkini Harian Besaran Dana Desa Di Luwu Sulawesi Selatan Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ubkx4ZENERk1jRE03VWxvRXA1Q0EtRFVnMWotS2FRT2tBT0FiOFJHWFplQjRtdjNzMmsxam9rMF9zRHVvanRYTGtNSGxPdXFrV0hsQ21wOF9TbWV5Vklwa2MxUkR2MThjQUZ3ZmpxUFhZUFNpNzNEaw",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T13:57:10+07:00",
+    "desc": "Berita Terkini Harian Besaran Dana Desa Di Luwu Sulawesi Selatan Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ec7580c53af9",
     "title": "Berita Terkini Harian Dana Desa Di Luwu Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTcmR5X2xTMXNuRHdrM1JsVHRGN2FmQ1JXbnZ6aXZ4bTFxNjhCRFN6ejJ2UXhPZUExRm53dUUzYkI3NnlPUUxBd0FhTEFhV2I0eUwwMEJSRQ",
@@ -3022,6 +3048,19 @@
     "source": "NusantaraTV",
     "pub_date": "2026-12-17T13:10:40+07:00",
     "desc": "Dana Desa 2027 Tembus Rp77 Triliun, Khusus Koperasi Merah Putih Rp51 Triliun&nbsp;&nbsp;NusantaraTV",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c35a009442a3",
+    "title": "Berita Terkini Harian Dana Desa Di Luwu Sulawesi Selatan Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13eWhROU1MRUNFakFzYkhMWG14X0NLQjZ2Rk9ocGJIaGRXYlVqR1QzWjQzMVhFdWQtUlU5Nm0wekZTTzBBeTdmd3haajVucGctVk1Gc0E1VFFPZExhdEJpS1ZmUnJfV0lTbElXeHdR",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-17T13:07:34+07:00",
+    "desc": "Berita Terkini Harian Dana Desa Di Luwu Sulawesi Selatan Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -62657,6 +62696,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ab24263e44aa",
+    "title": "Sinergi Ekologi dan Digitalisasi FEB UNAIR melalui BUMDes di Kandangan, Lumajang - Universitas Airlangga",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nY0hMQXdFWEhyaXVTXzN2WWdkTzN1Mno4YVJnRDlhQ3Ywc0pVRVR0clVXNkhrdnhobmZ5eVRjOE9sN1lPcFVzX0NuNm4wSmZtTkl5czN4UEo2djQ",
+    "source": "Universitas Airlangga",
+    "pub_date": "2026-10-19T14:00:00+07:00",
+    "desc": "Sinergi Ekologi dan Digitalisasi FEB UNAIR melalui BUMDes di Kandangan, Lumajang&nbsp;&nbsp;Universitas Airlangga",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -134350,6 +134402,19 @@
     "desc": "Anggaran Dana Desa di Kota Batu 2024 Naik Jadi Rp 20,3 Miliar&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f10a8df66d2b",
+    "title": "Kemendes: Jabatan Tiga Periode Tunjukkan Kepiawaian Kades Pikat Hati Warga - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkt2WkZfSGVNVENCVDVZRktBakxxRktIZURONzB3Z2xjQWxoS3VhNTdLbDU0U3FVdDV6ZEVWZGViUDFaWldOMnpzSkpkSFl2U3Z3UGY3SmlnX0pqSzVYYkJPY3NGS3pSYWZaSmJlallORFUzWUZ4ckFfUzg0dmU1aUJ5TmFsNVhNem9yRG93Y3RqSERHdlI1U3BuVVN0Q0tQcFgtYndiMDUzS01uZ2J4WTk5ONIBuAFBVV95cUxOMXJmZUR3ZDNKSXVQcVluTUNsOVRGVm11eUpzMTNVY0w2ZlF1YkJHNkp2ekc3Q09vWEliRXJFaklBNmxlSU9wcjNIUnNvLUpRVm9HR2RVOERHUEI5M21NWWM4UTRqckhOalJUQ3hTY0QzTGF6MU1Eem9xZjdUS1djSjBQN01IaEg4YXZSWTVQYlhVczQtUnFyOEoyaTRSNGliRHRkLTRuNS1iU20tUFNRYm11NXhDeklH",
+    "source": "detikNews",
+    "pub_date": "2024-02-23T15:00:00+07:00",
+    "desc": "Kemendes: Jabatan Tiga Periode Tunjukkan Kepiawaian Kades Pikat Hati Warga&nbsp;&nbsp;detikNews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
