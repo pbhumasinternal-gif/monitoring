@@ -13,6 +13,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "8c899abec200",
+    "title": "Tinjau KDKMP, Bulog Pastikan Beras SPHP Berkualitas Baik-Sesuai Ketentuan",
+    "link": "https://news.detik.com/berita/d-8805222/tinjau-kdkmp-bulog-pastikan-beras-sphp-berkualitas-baik-sesuai-ketentuan",
+    "source": "detikcom",
+    "pub_date": "2026-12-19T17:19:06+07:00",
+    "desc": "Perum BULOG memperkuat pengawasan kualitas beras SPHP di Koperasi Merah Putih. Direktur Utama Rizal memastikan pasokan terjaga dan harga sesuai ketentuan.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "dcc9acf4d38c",
     "title": "Desa Dampang Bulukumba Tembus 10 Besar Nasional Apresiasi Dana Desa 2026 - simpulindonesia.com",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXVfNHhLclRxOW1rcmJyOEJUX0JDR0w2bExxQkVRN2E2YThiOEZNX25pb2RpZU41Z3NySTdDcEJURUJZN3F2MDJqUWRFdWZzaVU5aHloWE5XMGlPNWZpSmlzNE14RXhhWUJCazdlc2Via2lESDhlNUFENjZaNWpRaUl1ckhCTkFEMk44",
@@ -396,6 +409,19 @@
     "source": "detikFinance",
     "pub_date": "2026-12-19T06:25:00+07:00",
     "desc": "Dua Menteri Jelaskan Maksud Prabowo soal Dana Desa Rp 5 Miliar&nbsp;&nbsp;detikFinance",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d8a6498e7230",
+    "title": "Bupati PPU Nilai Anggaran Desa Masih Besar - Editorial Kaltim",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sRkVpdDY3bXV3a0lvM3JYaFFfMnlUdHplWDROYkw3eFJsWlRlT3pRZTB4eVN4UG9sS3pEU2VKWjJuTjZBQU1qUXNuYkxtSXR5VGR1SWdxRzBydUpSMmE5TXF5WFpDZXhjWTJFLWgzZXF0N1NsS2lOQ3Z3TQ",
+    "source": "Editorial Kaltim",
+    "pub_date": "2026-12-19T06:21:19+07:00",
+    "desc": "Bupati PPU Nilai Anggaran Desa Masih Besar&nbsp;&nbsp;Editorial Kaltim",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
