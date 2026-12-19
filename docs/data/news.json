@@ -338,6 +338,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "cfcc48b5fb1c",
+    "title": "Kawal Penggunaan Dana Desa - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1MFVXRUN2djFHWVdsTDF6aHVmSkZvSklZYjBhQTZaT2VYcHk2SlZwVm16TlRTZmIwbWdxSmRfZERrdGlTT2NVSXpwOUUwN1k4Q1k1ZTBQYWI2ZldZblJDanFGdVZSNk5LZE9wRk5UV2ZNZw",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-18T18:59:38+07:00",
+    "desc": "Kawal Penggunaan Dana Desa&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "972c4c68d2b4",
     "title": "Soal Pernyataan Presiden Terkait Dana Desa Capai Rp5 Miliar, Mendagri Berikan Penjelasan 1 - BALIPOST.com",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZ2VCcHNoSlk0R0otQkYxZV9xUGdTUXN0Vy1tZW1LWTZDREVFVWRfdzB1LUlEZmJneFJUUHd3amdYaExJRXM5MWV3dVpjVmNDa1NtZmlKY0lGUGNWajF6REV6TnZ2cXJZRGJIU2MtTlcyZWRXUk5URjd4akMwZndVbkM4RVRvV3hQODU5elpJd3pxREhqV0d3Q29wai1PdnZDOThudE1faFdRU29qSENWT1lpZEQ1bW5yN2plNHJ4S0ZpeklEMHMxZXhxQUJReS0zSlF6aS1iUVNsZkZYd0lMZlBfY1dEbU5aY2FxdU50WEJ6ZElUSjNmRGVoRUQ1VVFPYUpRR0pZb2cxNkJ6TW91YQ",
@@ -466,6 +479,19 @@
     "sentiment": "positif",
     "sentiment_score": 4,
     "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
+    "id": "f8d6b57caff7",
+    "title": "Wamendes Jelaskan Maksud Presiden Prabowo soal Dana Rp 5 Miliar untuk Tiap Desa",
+    "link": "https://www.kompas.tv/ekonomi/708613/wamendes-jelaskan-maksud-presiden-prabowo-soal-dana-rp-5-miliar-untuk-tiap-desa",
+    "source": "Kompas TV",
+    "pub_date": "2026-12-18T17:19:00+07:00",
+    "desc": "Wamendes Ahmad Riza Patria menjelaskan dana Rp5 miliar per desa berasal dari dana desa dan 24 program pemerintah senilai Rp472,44 triliun.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "0bbdf801b4f5",
