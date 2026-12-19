@@ -1,5 +1,31 @@
 [
   {
+    "id": "ae21352930ff",
+    "title": "Dana Desa Jatim Anjlok 67 Persen, Deni Wicaksono Ingatkan Pembangunan Desa Jangan Terkorbankan - Nusantara News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHVkeTV4QU5Nc2lzQ2xtLXp1R09iX1FMdEswOWVJSnJsRV8wYmJyWnFCbnpxVXcxZlV6V3dlT1dnTklLMzAwQ0xjRmFxUU5iNEZaOVlvcnYzZldrSENOUGg4Y1NmOEY0czlfNlRtU0lSRU1HZy1STGFQSE91aHM2ZWZReVdiRFpCZS1aeWx6Q3hFMTZfcEFqMnp6OUNURW13MVdCNTByN1M0OWt0b2M4M20tTkRBbV81bFE",
+    "source": "Nusantara News",
+    "pub_date": "2026-12-19T15:18:00+07:00",
+    "desc": "Dana Desa Jatim Anjlok 67 Persen, Deni Wicaksono Ingatkan Pembangunan Desa Jangan Terkorbankan&nbsp;&nbsp;Nusantara News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "40c03547206c",
+    "title": "Prabowo Sebut Dana Desa Rp 5 Miliar, Kades Se-Penajam Kecewa Disebut Munafik - EKSPOSKALTIM",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDNVcGVKdld3bkRtdWE0clBDUUVadVRnWkVHaFdpTXZUTnBiME1Xa0JUMXpaUEdnV055ZVVLQXpBNXk0X3FvZkxLM1RROTB3ZEtpbXZ6RTdZSkgxU3BUYktjTVZvRDBoNlZPNW1oNmZpN2pXcFNQTEJmNk9LUmpvOGlTOTRaeXJEVDNYcDNPd09pbFdiWTV2WF9ES0JJcmdGV3hVV3pzekdlUzZPZVd6cThQaHdnNWl3",
+    "source": "EKSPOSKALTIM",
+    "pub_date": "2026-12-19T15:16:54+07:00",
+    "desc": "Prabowo Sebut Dana Desa Rp 5 Miliar, Kades Se-Penajam Kecewa Disebut Munafik&nbsp;&nbsp;EKSPOSKALTIM",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "02bb5bcdc0d0",
     "title": "Pemerintah Targetkan 20 Ribu Koperasi Desa Merah Putih Beroperasi Akhir 2026",
     "link": "https://finance.detik.com/foto-bisnis/d-8804243/pemerintah-targetkan-20-ribu-koperasi-desa-merah-putih-beroperasi-akhir-2026",
@@ -8,6 +34,19 @@
     "desc": "Koperasi Desa Merah Putih di Bekasi disiapkan menjadi pusat distribusi kebutuhan pokok dan produk UMKM. Ditargetkan 20 ribu unit beroperasi pada akhir 2026.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "870a89b37a64",
+    "title": "Legislator Jatim minta perubahan komposisi dana desa dicermati serius - Antara News jatim",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFdRMlFJLVFNaFBUYWM2WXhUSVhIejhGYU9VUzZOMHpKVjl4WWJnZWRnMzlKbkNqN3RXQV9DMkR1ZDU0NUJSQzVsamFiUms3bXlRQlkxZS1VLXczT2V2T3I5T0ZqS1FSU2J3N2RfblFiM2lGZThRT1Fxd1pHSnRUbXdHUUhrb1JXeEc2OFRmVmRWX1JlTjhzaUZOYTQ1VmRjeHg1SS1IRFNUWjVJYnBLaGF5NNIBuAFBVV95cUxOU2tGckZyWS0yOV9mZml2ZlF1OEtOVHZZaUZ4aDJmNWFvSDFXWVI5RU9RbHhRdF8yVjlQM05XT3hUdmc5eFlkUTQxQ2xHUGtCS3AwUGQzS1VjN2x5aUFpa205d0ctQW5lS1d5S0RaTTBiWHhhSEdFV1Fpc3FXSHdZMzBYQUF4RlRCNVNGS0ZLMl9IMjdvazdOT0VIbHJHM1FYOXpTR0xMQ3VsSzU0RVJIOG5lWFFrODFW",
+    "source": "Antara News jatim",
+    "pub_date": "2026-12-19T14:48:19+07:00",
+    "desc": "Legislator Jatim minta perubahan komposisi dana desa dicermati serius&nbsp;&nbsp;Antara News jatim",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
