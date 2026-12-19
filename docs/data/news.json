@@ -117,6 +117,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "c224075af290",
+    "title": "Dana Desa Fiktif - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05OWRiSU0tR0MyTXlRdFRKTWFfRXp1QlpLWUNnNWRwSkpaVFNQUTJCZm5QWWkzOWk4eFBRXy0xY3ZXaXJXTVFIUGVmVjVNSkxWWWlZOUJCYjFqU1lOMjBTUzdoU2hHUQ",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-18T22:03:18+07:00",
+    "desc": "Dana Desa Fiktif&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -3,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
     "id": "751841667d19",
     "title": "Mendagri Ungkap Dana Desa ke Nagari Batipuah Baruah Tanah Datar Capai Rp 20 M - detikcom",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3M0UDZETGEzejBocGxiT1BSN09yS3NMaFA5akFEY0Z0WUNJUDFvcjgyRmttUjB6UXo2OXI1NFRzOUtnNTk3VGRCVVBpd1VKMy0yZHExVE5mVEY4a3FUUjU5dGZ4NEpCczdSUlRIeGpMZy1jS3Z2MWZwNnVRM0RYRk96Uzc1R3haZzlDUGVjX01DOE1WLTFqeFhhYTVwVkUtZVhUWlFxdU5oQ3lseEk2cHZ2SGVoTHgtc1c3ZERUUdIBxAFBVV95cUxON20ySnBCZWFMN1hNRWN5M284X0JUaUJhYUZWWUtpVjB6blRlYTJuSWk0VmlLdVlpcW9MVVZJZUdkVGtOd0I2U3BrZElyNWktblpXUElyRDgyWVhGblZkYmdIUW1BWVJwLVpXUnZWaUdNbzM2czF1MUJzb25NaGZvMDhKV0o4XzZtSkpVbDdpazJFNGlfSFV1TE9KTVAxZnRiNkwtRDU4NUxTeTNNSXhIRTVxemdhWW4xUENFaC05MU1UM2Ns",
@@ -533,6 +546,45 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "87079a439155",
+    "title": "BUMDes Bina Karya Arjasa Produksi 50 Kilogram Telur Per Hari",
+    "link": "https://radarmadura.jawapos.com/ekonomi-bisnis/2612190002/bumdes-bina-karya-arjasa-produksi-50-kilogram-telur-per-hari",
+    "source": "Radar Madura",
+    "pub_date": "2026-12-18T16:10:00+07:00",
+    "desc": "Ketua BUMDes Bina Karya Mukhlis mengatakan usaha peternakan ayam petelur dipilih karena memiliki potensi ekonomi yang menjanjikan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0f2741f82141",
+    "title": "DPMD Sumenep Beri Pendampingan, 90 BUMDes Kembangkan Usaha Ayam Petelur",
+    "link": "https://radarmadura.jawapos.com/ekonomi-bisnis/2612190001/dpmd-sumenep-beri-pendampingan-90-bumdes-kembangkan-usaha-ayam-petelur",
+    "source": "Radar Madura",
+    "pub_date": "2026-12-18T16:00:00+07:00",
+    "desc": "Dinas Pemberdayaan Masyarakat dan Desa (DPMD) Sumenep terus mendorong pengembangan usaha tersebut agar berjalan berkelanjutan.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "0a3949c84632",
+    "title": "Rp5 Miliar per Desa Bukan Dana Tunai, Ini Penjelasan Mendes",
+    "link": "https://timesindonesia.co.id/pemerintahan/623140/rp5-miliar-per-desa-bukan-dana-tunai-ini-penjelasan-mendes",
+    "source": "TIMES Indonesia",
+    "pub_date": "2026-12-18T15:58:00+07:00",
+    "desc": "Yandri Susanto menjelaskan angka Rp5 miliar per desa merupakan akumulasi Dana Desa dan program pemerintah, bukan seluruhnya uang tunai di rekening desa.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "5616c3ef65b3",
     "title": "Anggaran Dana Desa - ANTARA News Yogyakarta",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zZnRGMVdQU1llZ0dWdTkyUW54ckxSWEZDSDJ2V2xuVEc4NjJMc0lObmxaMkE3SGF6UDkyYjRrNURSN2JYanpUamVCX0ZaYVdkOGJuSXlLcWRlYnp6ejRzVy0zYV8",
@@ -845,6 +897,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "a34f79924348",
+    "title": "Mendagri Tito Jelaskan Maksud Presiden Prabowo Soal Dana Desa Rp5 Miliar - BeritaSatu.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbDBKQ1RHWUJSS1FPQnRKQkxyaDVfS0c3NG9zOFFMMml0TFRxR3lYdzJIS0ZwTjBwdU54YXNwUlVLR3FpUmdfeWdKSTZkbUhneXVaN1VZOWktRkJlSFh4eHdBa2NmaWhfTEhqQl9ZcWNKZ1VORkE4Z2lNcEZNQzl3b19KR241LWtKdjJvcFI2X2NZZEl2OTJjVXItNWNUclVzVjlVUVBHRndSLUdHX085aDRrWTBHWmRXVGc",
+    "source": "BeritaSatu.com",
+    "pub_date": "2026-12-18T10:00:09+07:00",
+    "desc": "Mendagri Tito Jelaskan Maksud Presiden Prabowo Soal Dana Desa Rp5 Miliar&nbsp;&nbsp;BeritaSatu.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "9af141bc5b59",
     "title": "Bupati Afni Bantah Dana Desa di Siak Capai Rp5 Miliar: Jangan Curigai Penghulu, Publik Tetap Butuh Transparansi Anggaran! - https://gardapos.com/",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUGpOM0UwT1llT0xaNDk2cGdXSTVmMkpKUHA5NUZZbmJ1VVgwODUtbkxDRW1acnR2dVFpWEo1ZlZWT25wcU95QzlZc2JhSUUybGlrT0hHRTJvOGNmaWpkWVFNY1pHQ3pCazk3aTctbUJ4LU84cnhXRG53dlN4RzQwZ3M0UVBxRXhuN2g1dmNNR3p0MW9EcHJWaUVMSHU4NWpBM05pWHhYcmJJVExFRmRRaEt3N2RHSTFQY3h5RDQxUGNDcUxoclBBc1FDTE1oWkkwZzhIYWVWOHpHNFdHaTZ0ZTJ0Y1c1bTE5aS1rbQ",
@@ -1072,6 +1137,19 @@
     "source": "ANTARA News Lampung",
     "pub_date": "2026-12-18T04:19:20+07:00",
     "desc": "Gubernur Dan Dana Desa&nbsp;&nbsp;ANTARA News Lampung",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "cf2162b3042d",
+    "title": "Pemda Diminta Serahkan Dana Desa - ANTARA News Lampung",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Wb0VxV2VkYkk1RDgwMFctMDV1andLc3ROQm93UXVmX0p0MmUxWVB0M3UwLWxlTGpuTUlOQ09OeVZaUzF4Qy1iOXdNbVBGTUNuekk4U3VBYm1ZX0dGNXAzbTRZc0g3NGxzMDVoVkFCSy1JVzJIQVlfTDd3",
+    "source": "ANTARA News Lampung",
+    "pub_date": "2026-12-18T03:11:08+07:00",
+    "desc": "Pemda Diminta Serahkan Dana Desa&nbsp;&nbsp;ANTARA News Lampung",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
