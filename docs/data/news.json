@@ -1,5 +1,31 @@
 [
   {
+    "id": "4197d9621280",
+    "title": "Polemik Dana Desa Memanas, Ketum DPP AJH Desak Menteri Dievaluasi Berita Terkini Medan Sumut - Utama News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFk5VHNfc1MwT0E1dTRueGNfLW5RU2hielB3Tjc3Q1VRYkxaQnN6RnBJLUVpaVJpSnRCZWJOYWRJWGtvcDQyaDAxcTdlMm9HdXVMX1phVXZpUy1uVEljbU9TOVJPRUdFX2ZDbnY3Q2RVa1lBRmpSY3pRTGJwQVY1dW5famdWNHVfVmhuVmpGYkRfZ2JVdjFzSTFudnNNSEdZWVVZ",
+    "source": "Utama News",
+    "pub_date": "2026-12-19T20:19:00+07:00",
+    "desc": "Polemik Dana Desa Memanas, Ketum DPP AJH Desak Menteri Dievaluasi Berita Terkini Medan Sumut&nbsp;&nbsp;Utama News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Sorotan & Evaluasi"
+  },
+  {
+    "id": "7dc7cd22eb5c",
+    "title": "Wakil Ketua DPRD: Dana Desa Jatim Susut Rp5,4 Triliun Berdampak terhadap Ekonomi Warga - Lentera.co",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXRrOVVfQzA3cDJNUVV6em1XM1BmM2d2V00xVkRNNmEwZUhpRk1aYWV1NDNIb21jNVRJejNCREZpMGFSU0J4cUhDV194bjBBMjg2eFpkTFBDY0V4S2NmdXVPd3lpd2ZEVVRacmxKcXRRX3laNlQ5RFRma3VpejV6UzlqWUJYeTlKeUxzU1dnMlV1Tld0ajZmaEZNbG9vLTI1Y1BURHI0UnJPNElQN21nTkFnV3VfZEJlZVhJYQ",
+    "source": "Lentera.co",
+    "pub_date": "2026-12-19T20:02:09+07:00",
+    "desc": "Wakil Ketua DPRD: Dana Desa Jatim Susut Rp5,4 Triliun Berdampak terhadap Ekonomi Warga&nbsp;&nbsp;Lentera.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b45795ac46c2",
     "title": "Bulog Jambi cek kualitas beras di KDKMP upaya perkuat kemitraan",
     "link": "https://www.antaranews.com/berita/5929100/bulog-jambi-cek-kualitas-beras-di-kdkmp-upaya-perkuat-kemitraan",
@@ -214,6 +240,19 @@
     "source": "Antara News jatim",
     "pub_date": "2026-12-19T14:48:19+07:00",
     "desc": "Legislator Jatim minta perubahan komposisi dana desa dicermati serius&nbsp;&nbsp;Antara News jatim",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a2e75db73c71",
+    "title": "Penyaluran Dana Desa - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42bndabW40UERlMmppcVRfR0F0SktXVTFHM2RwR3liSDdNU2IxZ2pjQTJNLXBOb3N3U1dmYkpBaEdmVVRlNkpkZnVKenh6U0VhWGFRa3FWdUZoRV9YRHRDUFhFZ2FJZFMyUVR3",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-19T13:54:09+07:00",
+    "desc": "Penyaluran Dana Desa&nbsp;&nbsp;ANTARA News Makassar",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
