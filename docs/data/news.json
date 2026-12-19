@@ -1,5 +1,31 @@
 [
   {
+    "id": "4fe71b2ca315",
+    "title": "Dana Desa Jatim 2026 Anjlok 67,3 Persen, Deni Wicaksono Ingatkan Pembangunan Desa Jangan Terkorbankan - TIMES Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVFpKRGZqdVlYRXlSZnBuSTRYMU1fb3BHbmJBYWJMczVKYUswQVBoNEFRNTRmZEZWQVdQTDNHSGxWaGxXNktBVVFfN29uTzdxQmpWNmMtUnB4OENQLUY0QnB3aXFpTjBSSUZtRjRzYnMybElCRDlJanllcHBaWG1iSEstcjRNVTloS1VJclNPTUd6UFJ1dHVLVWZCZEFSWFhyeTR0UHFJMnlENkN0dFdoM2pxNTFSMkdQaWdGbzhzMHFwUF9jV29sY25qdjVHM0ZHYk1uelBjSi11MEdTRmxTaWYyUkhVQWc",
+    "source": "TIMES Indonesia",
+    "pub_date": "2026-12-19T16:16:00+07:00",
+    "desc": "Dana Desa Jatim 2026 Anjlok 67,3 Persen, Deni Wicaksono Ingatkan Pembangunan Desa Jangan Terkorbankan&nbsp;&nbsp;TIMES Indonesia",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "d88c080e59e4",
+    "title": "Bulog perluas akses beras SPHP melalui Kopdes Merah Putih",
+    "link": "https://www.antaranews.com/video/5928830/bulog-perluas-akses-beras-sphp-melalui-kopdes-merah-putih",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-19T16:06:55+07:00",
+    "desc": "ANTARA -&nbsp;Perum Bulog Kanwil Aceh memperluas akses masyarakat terhadap beras Stabilisasi Pasokan dan Harga Pangan ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "49954f1085fd",
     "title": "Klaim Dana Desa Rp4 M-Rp5 M dan Ironi Mobil KDMP Jual Durian - Publicanews",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcl80TTl4Yl8yUGVrSW4tVGVuYVVWd19QVlp0eUNVakZuMDVJeUhKd0lodmtYVll1cEtqLTQwak14UmZRdHFMUDBDeDkzWDBBY2NoS0FMTzljN09QNXJGYjJqRlFIbVh4Yk10ZkstUm9VSGxULXN2cTVBUkZTVjdueVJQclR6Y2ZhWnJRT1pLcGxDT3JJSDdrd1lXMW9OYVliRzNLQkV2bUY0RVNzUFRTRXZsbkh1cmZ1ZGtBcGVmb3Q4WllKY3c",
@@ -164,6 +190,19 @@
     "desc": "Penyaluran Dana Desa Tahap II Kabupaten Puncak Senilai Rp61,89 Miliar, Elvis Tabuni Tekankan Hal Ini&nbsp;&nbsp;Tribunpapuatengah.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4274a151d8a2",
+    "title": "Berita Harian Kemenhaj-kemendes Terbaru Hari Ini Page 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrb3E1b3RzMUkxMUtqTkFMY3VKbjJWOUgyWXZ0bFByQS1ERUhpRGNmTV9DZGN3cVRqZl92UkVvYjlVWGlTd3ZyNC1fdHBCVHl1dVVIcm13",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-19T13:07:02+07:00",
+    "desc": "Berita Harian Kemenhaj-kemendes Terbaru Hari Ini Page 1&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -364,6 +403,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "e9a90420f96f",
+    "title": "Rakernas PKDI 2026 di Surabaya Bahas Kemandirian Fiskal Desa, BUMDes Disiapkan Jadi Motor Ekonomi",
+    "link": "https://jatim.tribunnews.com/jatim/569846/rakernas-pkdi-2026-di-surabaya-bahas-kemandirian-fiskal-desa-bumdes-disiapkan-jadi-motor-ekonomi",
+    "source": "Tribunjatim.com",
+    "pub_date": "2026-12-19T01:20:00+07:00",
+    "desc": "PKDI mendorong kemandirian fiskal desa melalui optimalisasi potensi ekonomi lokal, BUMDes didorong menjadi motor ekonomi desa ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
     "id": "e482d227df8d",
     "title": "Dia Mengatakan Bumdes Merupakan Sarana Atau Motor Pengerak Roda Ekonomi Tingkat Desa - ANTARA News Manado",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0xsV0xOLUcta2RWdERWYnY1ZXJza05kQ1EzUjJjc3Z2TXRfSVdoZy1zY0NnRjVoY3BqT3czSWFyb19USGxONEE2TU41RUJVRTZQamFPdFNvSE1yVGY1RkM2SThDbUdLeFRFN0Jkd2tpUDJrclg4c2xHdVhXdU1DaHF3b2VDdFZJRUd1Y1pQeXJNNVhvV09aMllZM0hIUkJfc25yVVRmNFJKOTEzMmtLWXZOa3l2MFZvVEE5aA",
@@ -401,6 +453,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "74e1242548d1",
+    "title": "Prabowo Sebut Dana Desa hingga Rp5 M, Ketua PKDI Ungkap Realisasi Hanya Rp373 Juta | SAPA PAGI",
+    "link": "https://www.kompas.tv/nasional/708655/prabowo-sebut-dana-desa-hingga-rp5-m-ketua-pkdi-ungkap-realisasi-hanya-rp373-juta-sapa-pagi",
+    "source": "Kompas TV",
+    "pub_date": "2026-12-18T23:53:00+07:00",
+    "desc": "Ketua Persaudaraan Kepala Desa Indonesia (PKDI) Sumenep, Ubaid Abdul Hayat menyebut dana desa tertinggi yang diterima pada 2026 ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7b349db0e9ea",
