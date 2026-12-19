@@ -1,5 +1,18 @@
 [
   {
+    "id": "b8e2ed0979e2",
+    "title": "Lulusan STIK IJ Diminta Beri Pelayanan di Wilayah 3T - Sulteng Raya",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDd2TEtWVGlBSnk0UDFTd1JVNW90VGlJZGtra0gxdnRiRW1tQWk1d0R0OHozUDN3cGhVeUdHVzMyQm5od3Etc1FtMHFvbUR4UUZlcGVWUjlqU2VjOWVlVkJJTmV2UTgyS0tsUjhBR3BZbnhfbUViYmdaY1A2MlFXU2xIV292cjVXUlJMUEZGZ2E0U0E",
+    "source": "Sulteng Raya",
+    "pub_date": "2026-12-19T08:46:59+07:00",
+    "desc": "Lulusan STIK IJ Diminta Beri Pelayanan di Wilayah 3T&nbsp;&nbsp;Sulteng Raya",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ed5df65652bb",
     "title": "Yandri dan Tito Jelaskan Dana Desa Rp 5 Miliar - Peradaban.id",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40X182Z2ZucmxsTWxYS0ZxWHE5eFc3X1JxVUpFVzZPQjRCUEN5b1FlQ0dEMDQ4TGRidVdHV1cwRm9XUDRSbkU2YWtyV1RhbzVMOFpTZWJybTBOMU1KaHc",
@@ -146118,6 +146131,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "ca0b42685741",
+    "title": "Seluruh desa di Pariaman ditargetkan miliki BUMDes akhir 2019, saat ini baru 38 desa",
+    "link": "https://sumbar.antaranews.com/berita/286050/feature",
+    "source": "ANTARA Sumatera Barat",
+    "pub_date": "2019-08-21T12:21:00+07:00",
+    "desc": "Pemerintah Kota Pariaman, Sumatera Barat menargetkan seluruh desa di daerah itu memiliki Badan Usaha Milik Desa (BUMDes) pada akhir 2019. \"Kami ingin seluruh desa ANTARA News sumbar 5 ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "a6aee0c81d4c",
