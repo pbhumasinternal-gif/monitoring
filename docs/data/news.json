@@ -1,5 +1,18 @@
 [
   {
+    "id": "a54fd7de378b",
+    "title": "Bulog Magelang gandeng 655 KDKMP perluas akses beras murah",
+    "link": "https://www.antaranews.com/video/5930816/bulog-magelang-gandeng-655-kdkmp-perluas-akses-beras-murah",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-21T15:57:27+07:00",
+    "desc": "ANTARA - Perum Bulog Cabang Magelang, Jawa Tengah, telah menggandeng 655 Koperasi Desa/Kelurahan Merah Putih (KDKMP), ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "53e8d333691e",
     "title": "Dana Desa Jatim Susut Rp5,4 Triliun, Deni Wicaksono Ingatkan Ancaman Pembangunan Desa - Liputan Jatim",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzc3d1VfeXZWUlQ5Sm9wd0drZ1BmRU9LRFZVMnEtdnQ1U2RSZmVURWlELUdsV3VUcUYwamJrb0FrREhITy16WVZsOUN6bWI3ZWx1UTVUUER5R0dMdnJJcXVpUlpZLWN2OEFDeUtuUU5GTDVXclF6UmQ2ZXpta1pmMEE3YWpRS3FkdlVFcHNMRGJjR3JncXhMNFhKc3FsdldNRWFVN05ScndnSHpteHZRdDhaOTBIQQ",
@@ -286,6 +299,19 @@
     "sentiment_tag": "Sorotan & Evaluasi Publik"
   },
   {
+    "id": "e1fab2295628",
+    "title": "Pengelolaan Dana Desa Di Papua - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tMjJsUXN2dUZoOEoyLUVTYVdXR0ZaV2NXMU53dlpzNjVnM1ZfVkNOcy1lczF2V2RYaFhyREEzQVdYeTdZV0VNZlQyeHRxN000SWpoeFEyT0xvVVQ1VWV5TG1Qa0l2d3lHSVV0QmUwS1VqZzFf",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-21T07:35:40+07:00",
+    "desc": "Pengelolaan Dana Desa Di Papua&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "1f4202a029fc",
     "title": "Mendagri klarifikasi soal dana desa Rp5 miliar: bukan uang yang diterima kepala desa",
     "link": "https://www.msn.com/id-id/berita/other/mendagri-klarifikasi-soal-dana-desa-rp5-miliar-bukan-uang-yang-diterima-kepala-desa/ar-AA2k239k",
@@ -383,6 +409,45 @@
     "source": "ANTARA News Papua",
     "pub_date": "2026-12-21T01:44:37+07:00",
     "desc": "Bupati Biak Numfor Resmikan Rumah Yang Dibangun Dengan Dana Desa&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "14cf85d6eab8",
+    "title": "Mendagri Tito Ungkap Alasan Dana Desa Dipangkas Prabowo",
+    "link": "https://tirto.id/mendagri-tito-ungkap-alasan-dana-desa-dipangkas-prabowo-ie3a",
+    "source": "Tirto.ID",
+    "pub_date": "2026-12-21T00:43:00+07:00",
+    "desc": "Mendagri Tito Karnavian mengungkap alasan Presiden Prabowo memangkas dana desa, mulai dari penyaluran tak tepat sasaran hingga kades terjerat hukum.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "705e3aca0b96",
+    "title": "Mendagri Jelaskan Maksud Dana ke Desa Rp 5 Miliar yang Disebut Prabowo: Itu Akumulasi Program",
+    "link": "https://nasional.kompas.com/read/2026/12/21/15275161/mendagri-jelaskan-maksud-dana-ke-desa-rp-5-miliar-yang-disebut-prabowo-itu",
+    "source": "Kompas.com Nasional",
+    "pub_date": "2026-12-21T00:28:00+07:00",
+    "desc": "Mendagri Tito Karnavian meluruskan pernyataan Presiden Prabowo soal dana desa Rp5 miliar. Dana itu bukan tunai, melainkan akumulasi program. Simak penjelasan lengkapnya!",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b518e0c3c49f",
+    "title": "Dana Desa Dipotong, Mendagri Sebut Nilai Program Pemerintah ke Desa Mencapai Rp5,6 Miliar",
+    "link": "https://www.suara.com/news/2026/12/21/152605/dana-desa-dipotong-mendagri-sebut-nilai-program-pemerintah-ke-desa-mencapai-rp56-miliar",
+    "source": "Suara.com",
+    "pub_date": "2026-12-21T00:26:00+07:00",
+    "desc": "Mendagri Tito Karnavian jelaskan alasan pemotongan Dana Desa karena dinilai kurang tepat sasaran dan banyak kepala desa tersangkut hukum. Anggaran dialihkan ke program pusat.",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
