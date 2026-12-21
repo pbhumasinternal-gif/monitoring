@@ -442,6 +442,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "8a5a4b1998a9",
+    "title": "Prabowo Nilai Dana Desa Tak Tepat Sasaran: Masih Banyak Warga yang Melewati Sungai untuk Sekolah",
+    "link": "https://wartaekonomi.co.id/read656233/prabowo-nilai-dana-desa-tak-tepat-sasaran-masih-banyak-warga-yang-melewati-sungai-untuk-sekolah",
+    "source": "Warta Ekonomi",
+    "pub_date": "2026-12-21T15:16:00+07:00",
+    "desc": "Mendagri Tito Karnavian menjelaskan pengurangan dana desa dilakukan adanya ketidaktepatsasaran yang dilihat oleh Presiden Prabowo.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "902b6929989c",
     "title": "Kumpulan Berita Bumdes Di Blora - ANTARA News Jateng",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBUWVIUkRLdUxZbnpaTXZVbC1UY0VRX3FGYTJIeHpGODlyWFRqYnQ1aHR0OWhrZmk0aElmOHJlaW1za2c2aWc2bk5vU2owclpnVjNnazZLb2ROYXV1ZnZYdUpB",
@@ -153770,6 +153783,19 @@
     "source": "Kompas.com",
     "pub_date": "2012-10-30T14:00:00+07:00",
     "desc": "Foto : Badan Perbatasan Sebaiknya Juga Tangani Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "edf71ac7f027",
+    "title": "Unnes Kirim 220 Sarjana ke Daerah Tertinggal - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMW05dXl6Yy02b2M2YnJVWWMyeG1pNi1RcWhpMVVhV2pvbFB6TzZXV0lLZ283R0QzZjZDVXI3ZE8tdkpFTExrRWl5QXpJaFotS2hpQzJHdlBDQ2F5YnFfbUhMUzR4RW5HVU9MbFBIZmJ2b0ljT1I4X2tpTWY0V1JqdjB4Z2piOUl1VkE4a2JLcnFKUXZFcWxMX3BSNVR0ODQwNW0zby05RUVQVGg4ZVdQWFp5RW9KaFd4RzhfY3JvVG5YaldQ",
+    "source": "Kompas.com",
+    "pub_date": "2012-10-10T14:00:00+07:00",
+    "desc": "Unnes Kirim 220 Sarjana ke Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
