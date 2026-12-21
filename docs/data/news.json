@@ -52,6 +52,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "9c156a8d111f",
+    "title": "Kumpulan Berita Anggaran Dana Desa Belum Cair Warga Temanggung Iuran Tembakau - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE14dTdXM1RiZW1SWTlSQUpoak84aFlqS3cxenJULXJHVUw2ZVpoNTZ6eXlpVlF5bnZZWHNZLXh1YzZkY2t2YlRCSllKUjNyakdjRE4xNFhpV0FIS01ocmpncS1WTUNfUkdEVkRnU3J1cll6TldJd0tvNzN3Q2tLd1V0X1R3SExON0dzLVNtc0pSZHB6YzlySlM3WQ",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-21T03:59:50+07:00",
+    "desc": "Kumpulan Berita Anggaran Dana Desa Belum Cair Warga Temanggung Iuran Tembakau&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "fd8313b9b1a7",
     "title": "Polisi Dan Jaksa Mimika Kontrol Pemanfaatan Dana Desa - ANTARA News Papua",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWh3Y3gzZHlWWmhwbXhUekZlTDFJeFk1S04zQ29GSXhiZmUxeUNYMEdFS1BTUFZLQWZYa2tPZHZTQ3hoQjdqOV84QkVUc1NqVmtaRXRzVzIyS0xscVVPY3JFZGxuLVpobGttcjNTdGVrdEVuekdIYUN6QzAxeWNreGp2S2NOWU5iWlJlOHBWNmU2Zw",
@@ -114,6 +127,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6f31db79ad2f",
+    "title": "Program Dana Desa Transparan - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12bU04QkVyTl85enJNbjJKc1BQMzFubEdWdV94UWV2OW1VQjJzOE42R3hnb0pNNGZ1eV9QamhYWjZuVUEwbGlNM0ctR0hPY1BRSXJLOVlPYXluMTNQRTYzczJ0ODBMTDQ5UW1pWFJROFY",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-20T23:10:58+07:00",
+    "desc": "Program Dana Desa Transparan&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
