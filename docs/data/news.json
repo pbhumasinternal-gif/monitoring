@@ -1,5 +1,18 @@
 [
   {
+    "id": "7cf0b36d5cd3",
+    "title": "Hari Bela Negara 2026, Kemendes PDT Tekankan Persatuan dan Pengabdian - TVRI News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbU9wLUxxTXNhb0hHdHF3N2RicnBlbzU4dDZqYk00bEgwekJrX0JvNmVIeWxLSXZ2aHlqSTJqUXRISzdPOVVhNXF3bXJGSXo1eURYRGVHSDdyMVBTb3RHZzRTQXIzMXZnTWFkcjZKUUM5a0ZTeFZ5bGxCOUpnVWJ2eFczNGcyY2tpd3RGalJydUowWG9Rd2hreEhXOTFOaFBwY2J4dXhRcVB3M3FUS3d2ODJWMA",
+    "source": "TVRI News",
+    "pub_date": "2026-12-21T09:42:46+07:00",
+    "desc": "Hari Bela Negara 2026, Kemendes PDT Tekankan Persatuan dan Pengabdian&nbsp;&nbsp;TVRI News",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e410b08e1936",
     "title": "Hari Bela Negara, Sekjen Kemendes: Bukan Sekadar Angkat Senjata, tapi Karya Nyata untuk Bangsa - reaksi media",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYTJldG5fRm1rckF5SGp6dktBWVhmX3NwS3U1Q2k0alk3b29GWEJ4UG1mTW1pU0k0ZWhpOVRhWGJFU28tS1B4TFR5NUFERWk1VzV1blNpUjcwSzgzMjhZbXdhWThmY2p0bW05d3lfamIyNVphX1lvRWFsZTk3aDVrRWlnU1ZSREhQQVZjeDFnRzNva1dDRFo1MHB3bTRKS1pvVV9YQ3JER2FScVRmVkl6cjVvTXlfS2M",
@@ -24,6 +37,32 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "fd8313b9b1a7",
+    "title": "Polisi Dan Jaksa Mimika Kontrol Pemanfaatan Dana Desa - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWh3Y3gzZHlWWmhwbXhUekZlTDFJeFk1S04zQ29GSXhiZmUxeUNYMEdFS1BTUFZLQWZYa2tPZHZTQ3hoQjdqOV84QkVUc1NqVmtaRXRzVzIyS0xscVVPY3JFZGxuLVpobGttcjNTdGVrdEVuekdIYUN6QzAxeWNreGp2S2NOWU5iWlJlOHBWNmU2Zw",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-21T02:38:16+07:00",
+    "desc": "Polisi Dan Jaksa Mimika Kontrol Pemanfaatan Dana Desa&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4dcbbe618129",
+    "title": "Kumpulan Berita Raih Penghargaan Dari Kemendes - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtaURvLXNLRWRfZWNPdTZWZzFPQ0ZFZzRZZlhUampBVHQ4U2Zpd1Z4cWgwS2RnLVI5YlN3elV1UG4taTVhUVJ0NHRZbmxoU0wxNnpuTWZULXhielJuUGJHQV9NbVY2Z0FWTmQ1ZV9qR3JLRV9a",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-21T02:13:07+07:00",
+    "desc": "Kumpulan Berita Raih Penghargaan Dari Kemendes&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 5,
+    "sentiment_tag": "Apresiasi & Penghargaan"
   },
   {
     "id": "ab1913a5d343",
@@ -114,6 +153,19 @@
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "41f5ea66653a",
+    "title": "Mendes PDT Optimistis Indonesia Emas Lebih Mudah Dicapai Lewat Kolaborasi Membangun Desa - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3NHUmowc0hPaFZ6eGNyRDJabmdtVGtsZm0zZWs2bEVIbF9aZGsxM3ZRc2w5dkZ5cE5GRHBWVlczYmFNaDE5WkluZm5rV3o1Mnl2RGlpY2pIMmN3YzlPbXFrVzVBR0oySTBMNEZOTGNEYVJvWXlDakkwb3ZvYzc2dXBCVmg5dElPNlp6cm5jdEdXdnRTRTZsUmlQakxYczVYRXhjUUtOQmRSLVp3dlItMVUzM3ZJT3BSWVJKQ21MRm9VTWhsQ3dEUw",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-20T21:30:00+07:00",
+    "desc": "Mendes PDT Optimistis Indonesia Emas Lebih Mudah Dicapai Lewat Kolaborasi Membangun Desa&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
