@@ -1,5 +1,31 @@
 [
   {
+    "id": "e07d42bc4d1a",
+    "title": "Hoaks! Prajurit TNI turun demonstrasi meminta audit dana proyek Koperasi Desa Merah Putih",
+    "link": "https://www.antaranews.com/berita/5931644/hoaks-prajurit-tni-turun-demonstrasi-meminta-audit-dana-proyek-koperasi-desa-merah-putih",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-21T21:28:21+07:00",
+    "desc": "Jakarta (ANTARA/JACX) &ndash; Sebuah poster yang beredar di&nbsp;Facebook&nbsp;menarasikan bahwa prajurit TNI ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "e2b8c0c6e0ae",
+    "title": "Bupati Asahan Lantik 47 Kepala Desa, Tegaskan Pengelolaan Dana Desa Harus Transparan Dan Tidak Sewenang-wenang Ganti Perangkat Desa - SuaraLira.com",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQVpoZjBsUkxIU0lwLVpIV2N1Qi1McmdUZU5CM2ZkMmVaUzhBYmk0b3FWWVF5aVE3Tm03NHpnMHo4NXh6TGl6cF83Xzh0V0x3UE4xYkc4eGpueGZUd2pibVZRUTF2akhYN2xtcUMtX0RSVnJvQXlZS0c4TEV6MXgzeUxlRS1nRGU3dWo5UDJfcUZrbWNRZG41LVhXVlpybXpBN0Q1OTRfUHl1ZEVrY2tsU3EzakNCdlVVYnktRFg2MEJwNlFlWTNTZjlNU3lGd1o2THJwckVEOHN2OVl0ZGFqSHBGUGtsM2ctQ2lWVld2dU1zZDhjd2ZrWTFxOC0xQQ",
+    "source": "SuaraLira.com",
+    "pub_date": "2026-12-21T21:10:04+07:00",
+    "desc": "Bupati Asahan Lantik 47 Kepala Desa, Tegaskan Pengelolaan Dana Desa Harus Transparan Dan Tidak Sewenang-wenang Ganti Perangkat Desa&nbsp;&nbsp;SuaraLira.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "6b8e7f868f36",
     "title": "Sekolah Direhab Miliaran Rupiah, Mendes Yandri: Jangan Sampai Depan Belakang Penuh Sampah! - Lingkar TV",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM3JKUDBaTS05bVdUbURSaXZPNEVFUE5zeVRTTVlRVG5SN2NCaDZCZnJrS0lfMjh3bVk1SnAxbTYzNDlRb0hjN3BvTmUwVWdTZElCUnhleHpxNnYxOVRkQnROazhsZzJhM1BlQUZpY2lCWFlxTGx1TEJKX25OQ25jemRodno5VXFjbFZEYVQ0R0FHaWcwaHA3Vzk3SGFNSldXRDBsRjBsZ1NYSVhBbWhz",
@@ -167,6 +193,19 @@
     "sentiment": "netral",
     "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "cd6fc6009133",
+    "title": "Kumpulan Berita Kasus Dugaan Korupsi Dana Desa - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JdXItYVI2YllkZ0lEVkNmMERUZGV3UEdENGZnSm5DVDM3U1dEVGo5bXJ5bDRseWFucHNVVGFqZzFIZWx2YlJ4b0tyQk5WQXh6T1pja1dMblp6WmRLYU82cmFlZ3VrLTdwYmdYWFV3QWQwckZmbUE",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-21T18:57:35+07:00",
+    "desc": "Kumpulan Berita Kasus Dugaan Korupsi Dana Desa&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "92d7d232ed7e",
@@ -650,6 +689,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "dd74a3b3bee7",
+    "title": "Kumpulan Berita Marwan Jafar Dana Desa Turun Bertahap - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10Q2ZCRjByUF9ldmVkMk5jZHNPWTVZbDV6S3FkVkRvR0s3cV83QlpkcWxXb1k4T3BjU291bTF1b01hdU1CS2ZJU2o1TzRjYzlEYVhKMFc2UWFuem9zTDlEdUR2amNhTGhFRjZKbW9aU1I5YW91VlBVSUp0NUtCNWs",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-21T09:30:58+07:00",
+    "desc": "Kumpulan Berita Marwan Jafar Dana Desa Turun Bertahap&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e410b08e1936",
     "title": "Hari Bela Negara, Sekjen Kemendes: Bukan Sekadar Angkat Senjata, tapi Karya Nyata untuk Bangsa - reaksi media",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYTJldG5fRm1rckF5SGp6dktBWVhmX3NwS3U1Q2k0alk3b29GWEJ4UG1mTW1pU0k0ZWhpOVRhWGJFU28tS1B4TFR5NUFERWk1VzV1blNpUjcwSzgzMjhZbXdhWThmY2p0bW05d3lfamIyNVphX1lvRWFsZTk3aDVrRWlnU1ZSREhQQVZjeDFnRzNva1dDRFo1MHB3bTRKS1pvVV9YQ3JER2FScVRmVkl6cjVvTXlfS2M",
@@ -682,6 +734,19 @@
     "source": "ANTARA News Papua",
     "pub_date": "2026-12-21T07:35:40+07:00",
     "desc": "Pengelolaan Dana Desa Di Papua&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8346c6d7374d",
+    "title": "Kumpulan Berita Permendes Dana Desa - ANTARA News Sultra",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Qk5ucnNrTy1MVEtBUjJHMHVnRVRiX0oyUUdoVVBGblNDZ1V4aldCZ2JHWlVHWmNSNEdrRndHY054Ynk3Mk4wZVZ5Y2FNazVrdHFmbDBaUm1fb1VjM1VnbV9MVHEyT2s",
+    "source": "ANTARA News Sultra",
+    "pub_date": "2026-12-21T06:49:56+07:00",
+    "desc": "Kumpulan Berita Permendes Dana Desa&nbsp;&nbsp;ANTARA News Sultra",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
