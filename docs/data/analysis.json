@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21 21:31 WIB",
+  "last_updated": "2026-12-21 22:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2377,
-  "dominant_topic": "Dana Desa (1089 berita), Kemendesa PDT (499 berita), BUM Desa (468 berita), Daerah Tertinggal (321 berita)",
+  "total_checked": 2375,
+  "dominant_topic": "Dana Desa (1088 berita), Kemendesa PDT (499 berita), BUM Desa (468 berita), Daerah Tertinggal (320 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -13,6 +13,12 @@
     ],
     "cases": [
       {
+        "title": "Presiden Gencar Berantas Korupsi, Peratin Pekon Sukarami Malah Diduga Kurangi Semen Pembangunan Dana Desa. - Lampung1.com",
+        "source": "Lampung1.com",
+        "topic": "Dana Desa",
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+      },
+      {
         "title": "Dana Desa Berau Anjlok Hampir 68 Persen pada 2026 - Benua Kaltim",
         "source": "Benua Kaltim",
         "topic": "Dana Desa",
@@ -22,7 +28,7 @@
         "title": "Kejari Halsel Usut Dugaan Penyimpangan Anggaran Desa Liboba Hijrah - www.potretmalut.com",
         "source": "www.potretmalut.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kejari Halsel Usut Dugaan Penyimpangan Anggaran Desa Liboba Hijrah&nbsp;&nbsp;www.potretmalut.com..."
       },
       {
         "title": "Kumpulan Berita Kasus Dugaan Korupsi Dana Desa - ANTARA News Jateng",
@@ -40,25 +46,19 @@
         "title": "Gempar.!Jalan Dana Desa Sumber Sari Desa Dugaan Gunakan Batu Apung, Baru Dibangun Sudah Retak! Aph dan Inspektorat Diminta Turun Tangan - Media Purna Polri",
         "source": "Media Purna Polri",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Gempar.!Jalan Dana Desa Sumber Sari Desa Dugaan Gunakan Batu Apung, Baru Dibangun Sudah Retak! Aph dan Inspektorat Diminta Turun Tangan&nbsp;&nbsp;Media Purna Polri..."
       },
       {
         "title": "Mendagri Tito Jelaskan Alasan Dana Desa Dipangkas, Pemerintah Alihkan ke Program Rp427 Triliun - Bisnis.com - Ekonomi",
         "source": "Bisnis.com - Ekonomi",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Mendagri Tito Jelaskan Alasan Dana Desa Dipangkas, Pemerintah Alihkan ke Program Rp427 Triliun&nbsp;&nbsp;Bisnis.com - Ekonomi..."
       },
       {
         "title": "Mendagri Jelaskan Alasan Anggaran Desa Dipangkas: Ada yang Tidak Tepat Sasaran - kumparan.com - Kumparan.com",
         "source": "Kumparan.com",
         "topic": "Dana Desa",
         "core_issue": "Mendagri Jelaskan Alasan Anggaran Desa Dipangkas: Ada yang Tidak Tepat Sasaran - kumparan.com&nbsp;&nbsp;Kumparan.com..."
-      },
-      {
-        "title": "Klarifikasi Dana Desa 2026: Mendagri Tito Tegaskan Bukan Dipangkas - bataviapos.id",
-        "source": "bataviapos.id",
-        "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       }
     ]
   },
@@ -75,13 +75,13 @@
         "title": "Transparan Kelola Dana Desa, Tulungrejo Terima Penghargaan Desa Antikorupsi - Bojonegoro.com",
         "source": "Bojonegoro.com",
         "topic": "Dana Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "Transparan Kelola Dana Desa, Tulungrejo Terima Penghargaan Desa Antikorupsi&nbsp;&nbsp;Bojonegoro.com..."
       },
       {
         "title": "PENGENTASAN DESA TERTINGGAL DI PANDEGLANG SECARA TUNTAS - ANTARA News Banten",
         "source": "ANTARA News Banten",
         "topic": "Daerah Tertinggal",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "PENGENTASAN DESA TERTINGGAL DI PANDEGLANG SECARA TUNTAS&nbsp;&nbsp;ANTARA News Banten..."
       },
       {
         "title": "Kumpulan Berita Raih Penghargaan Dari Kemendes - ANTARA News Jateng",
@@ -93,13 +93,13 @@
         "title": "Mencegah Terjadinya Korupsi Dana Desa, Pemerintah Perlu Refocusing Anggaran - kontan.co.id",
         "source": "kontan.co.id",
         "topic": "Dana Desa",
-        "core_achieve": "Mencegah Terjadinya Korupsi Dana Desa, Pemerintah Perlu Refocusing Anggaran&nbsp;&nbsp;kontan.co.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Desa Dampang Tembus 10 Besar Nasional, Jadi Satu-satunya Wakil Sulsel di Ajang Apresiasi Dana Desa 2026 - Trotoar.id",
         "source": "Trotoar.id",
         "topic": "Dana Desa",
-        "core_achieve": "Desa Dampang Tembus 10 Besar Nasional, Jadi Satu-satunya Wakil Sulsel di Ajang Apresiasi Dana Desa 2026&nbsp;&nbsp;Trotoar.id..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Desa Dampang Bulukumba Tembus 10 Besar Nasional Apresiasi Dana Desa 2026 - simpulindonesia.com",

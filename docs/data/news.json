@@ -1,5 +1,18 @@
 [
   {
+    "id": "98f663eee8e6",
+    "title": "Pupuk Indonesia perkuat layanan pupuk subsidi hingga perbatasan negara",
+    "link": "https://www.antaranews.com/berita/5931698/pupuk-indonesia-perkuat-layanan-pupuk-subsidi-hingga-perbatasan-negara",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-21T21:44:02+07:00",
+    "desc": "PT Pupuk Indonesia (Persero) memperkuat layanan pupuk subsidi hingga wilayah perbatasan negara melalui kegiatan Rembuk ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e07d42bc4d1a",
     "title": "Hoaks! Prajurit TNI turun demonstrasi meminta audit dana proyek Koperasi Desa Merah Putih",
     "link": "https://www.antaranews.com/berita/5931644/hoaks-prajurit-tni-turun-demonstrasi-meminta-audit-dana-proyek-koperasi-desa-merah-putih",
@@ -11,6 +24,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d10a563d00aa",
+    "title": "Presiden Gencar Berantas Korupsi, Peratin Pekon Sukarami Malah Diduga Kurangi Semen Pembangunan Dana Desa. - Lampung1.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHRYRXBEVTRRbS1xWlo3cllNN3lPYXN2MWxHbjM4UWZWd0NSM1p2UUVzUE1abG1KczM3N0Y3NTJMMDBfN3g2RjRVb2h3Q3NwZWRxNmprZ09Sa3VsemI5MW1pSzFiUUcxRFM2YThySEhpSUlUWnM3enpBajRBaGI1N1ZfMHBETmR1Y1pKamxySV8wOGU5YjFXQ2JESUZOekhSOS1yM2tVbk01MWJsWTJGSW02d2cyT2l1X1JfQ0FHbmpFNlFTUXlBR19n",
+    "source": "Lampung1.com",
+    "pub_date": "2026-12-21T21:18:11+07:00",
+    "desc": "Presiden Gencar Berantas Korupsi, Peratin Pekon Sukarami Malah Diduga Kurangi Semen Pembangunan Dana Desa.&nbsp;&nbsp;Lampung1.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -3,
+    "sentiment_tag": "Sorotan & Evaluasi"
   },
   {
     "id": "e2b8c0c6e0ae",
