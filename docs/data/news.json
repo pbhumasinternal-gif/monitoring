@@ -325,6 +325,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "55a09b1b446c",
+    "title": "PENGENTASAN DESA TERTINGGAL DI PANDEGLANG SECARA TUNTAS - ANTARA News Banten",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFpYUTR3TElwWERGeTFNY2t1VTRQVXBqQ2RuWU1iakJNMy04bTRXSjgwcVZaSzJWTXdjSDAtaVV5VER2aU1Fbkc2WlByOWpjdVlOYlB5cTRYQjhKSHJ1VEtqd0h0Y2Fyb1lTc3RjTHljSzFjUnBpWV8zYV9BRUdzOFRyd0JmUEMxcEg0Z3g1VzE5bzQ",
+    "source": "ANTARA News Banten",
+    "pub_date": "2026-12-21T10:02:06+07:00",
+    "desc": "PENGENTASAN DESA TERTINGGAL DI PANDEGLANG SECARA TUNTAS&nbsp;&nbsp;ANTARA News Banten",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
     "id": "8e2d4c9e8ebd",
     "title": "Kumpulan Berita Dana Desa 2022 Dorong Pemulihan Ekonomi - ANTARA News Manado",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKOGpIN185OXR4bS1LUEwtUHMwcDJ2T1hiZkpPWEpFb0VGRWhtSGNKU18xRW1xQ2JRZHdWVHpHUmtMOXJIODJJQlV5Y3F0UTJOMjIzd0t4bDRHelZ4OWQ3ZEN0T19zUWRmMEdjVE05b1pRZGtOejNxRUFQOG9Vdw",
@@ -479,6 +492,19 @@
     "sentiment": "positif",
     "sentiment_score": 5,
     "sentiment_tag": "Apresiasi & Penghargaan"
+  },
+  {
+    "id": "e52c7abfe580",
+    "title": "Penjelasan Mendagri Soal Perubahan Alokasi Dana Desa",
+    "link": "https://www.liputan6.com/news/read/8358001/penjelasan-mendagri-soal-perubahan-alokasi-dana-desa",
+    "source": "Liputan6",
+    "pub_date": "2026-12-21T02:03:00+07:00",
+    "desc": "Liputan6.com, Jakarta - Menteri Dalam Negeri (Mendagri) Muhammad Tito Karnavian meluruskan pernyataan Presiden Prabowo Subianto mengenai pengurangan anggaran dana desa yang rata-rata mencapai Rp 1 mil ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "ab1913a5d343",
