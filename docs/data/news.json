@@ -1,5 +1,31 @@
 [
   {
+    "id": "beb89d2dda6b",
+    "title": "Wakil Ketua DPRD, Deni Wicaksono Minta Pemerintah Cermati Pemangkasan Anggaran Dana Desa - cakrawalanews.co",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNlZyZFhrQUpxSWNMLVhvLWdDU2lSSm56dGJnNURhLWtTUmFyOHdTMm1Va1FzYUtuQmY0RFVnQVdJY09RdFp5RkpmUW0zdWNKcGZhbXJlc3g1cENIaEFkVm9NUDA2Yi1wRUpVWWZTcTF6aXFpV0NhaW9JcE40dEJkWUl6UnhOQXBGQnUzanhJUVBNb25lR25WVW1zY21BenJ5VE9PT0s0YzZzdDJrNWFLbG1LV19yVm5mVHNRMw",
+    "source": "cakrawalanews.co",
+    "pub_date": "2026-12-21T23:37:37+07:00",
+    "desc": "Wakil Ketua DPRD, Deni Wicaksono Minta Pemerintah Cermati Pemangkasan Anggaran Dana Desa&nbsp;&nbsp;cakrawalanews.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d2bb766e8bfc",
+    "title": "TNI AD kirim 720 set perlengkapan Koperasi Merah Putih ke NTT",
+    "link": "https://www.antaranews.com/video/5931845/tni-ad-kirim-720-set-perlengkapan-koperasi-merah-putih-ke-ntt",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-21T23:34:01+07:00",
+    "desc": "ANTARA -&nbsp;Ratusan perlengkapan untuk Koperasi Desa Merah Putih (KDMP) di Nusa Tenggara Timur tiba di Kupang, Senin ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "98f663eee8e6",
     "title": "Pupuk Indonesia perkuat layanan pupuk subsidi hingga perbatasan negara",
     "link": "https://www.antaranews.com/berita/5931698/pupuk-indonesia-perkuat-layanan-pupuk-subsidi-hingga-perbatasan-negara",
@@ -114384,6 +114410,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "416a9d1c179e",
+    "title": "Kemenkeu Gandeng Universitas Jember Perkuat BUMDes, Dorong Tata Kelola Profesional dan Kemandirian Ekonomi Desa - Universitas Jember",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTjNfYXNWcGI4OGdSb0I2d0M5N2dxZ0xOYmZtd1J4UDROX1FGaU1UcW8xaFBSZE1qOVJHTFNLVGZrRWNEZDN4QjJIWkx2clY2UDBZMURmUEZnODdxeEJHTnpZczRzVkNhV1FtdG9XZWgzNjNJZUl1V01IazVPWUxsYWZZWWJvTXNpakRPRXpSMGF2ZUZkdHJ2REdJX1VrR1FwZENDUTFkbkwtSngzWEJvYzFSaUlxM1FNZXA2Z0ZCT1BfNXI0dUd0M1RlMWpfaTJILW5qVktFZklPbk1NMkxZ",
+    "source": "Universitas Jember",
+    "pub_date": "2026-06-12T14:00:00+07:00",
+    "desc": "Kemenkeu Gandeng Universitas Jember Perkuat BUMDes, Dorong Tata Kelola Profesional dan Kemandirian Ekonomi Desa&nbsp;&nbsp;Universitas Jember",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
