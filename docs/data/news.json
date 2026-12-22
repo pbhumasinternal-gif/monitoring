@@ -156,6 +156,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "300a0194b6aa",
+    "title": "Desa Mandiri di Era Prabowo Bertambah 6.206, Tapi Ribuan Desa Masih Tertinggal",
+    "link": "https://www.ntvnews.id/news/01132081/desa-mandiri-di-era-prabowo-bertambah-6206-tapi-ribuan-desa-masih-tertinggal",
+    "source": "NTVNews",
+    "pub_date": "2026-12-22T18:55:00+07:00",
+    "desc": "Perkembangan pembangunan desa di Indonesia menunjukkan peningkatan selama dua tahun pemerintahan Presiden Prabowo Subianto. Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) mencatat j ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "negatif",
+    "sentiment_score": -2,
+    "sentiment_tag": "Kendala Infrastruktur & Layanan"
+  },
+  {
     "id": "bb0bc2354bb0",
     "title": "Kemendes - ANTARA News Lampung",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ic3Z2MndaVWxQVU9HWGZnWG9tMmZHMkR3eVJFaDViVkxFSm5OY0lVNlFEVXF4a3FXMFNTTlgyTnFBN0ZBQmQ5aTNmcUxuajA2bmw3QmcxMFVldw",
@@ -154225,6 +154238,19 @@
     "source": "Kompas.com",
     "pub_date": "2016-01-06T15:00:00+07:00",
     "desc": "Peralihan Status PTS Menjadi PTN Diprioritaskan di Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "3975f8a1b9a9",
+    "title": "Foto : Peralihan Status PTS Menjadi PTN Diprioritaskan di Daerah Tertinggal - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTM2ZDRVTVZPNkdNOXBZZzczcThIeHd4SnkzTjdMQ0pNa09HS3oxVU1kelNRR09hdkZyeXZIdlR3QVdtX2ZiT0R1RmZzc2wxRTVPUkNRSHpyVGlnNW8xc0VrTEdENmVQTEMxUktnMVBBa2ZRRGJvMm1MaVpLSGhxNHkyai1ORHFMbVF6a3UyRjJwcWpIUXo0T0hDV3JPLXl3VUE5eUFUMzFCWWFidGJsOUVsU25IUzdZU1I2d2hR",
+    "source": "Kompas.com",
+    "pub_date": "2016-01-06T15:00:00+07:00",
+    "desc": "Foto : Peralihan Status PTS Menjadi PTN Diprioritaskan di Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
