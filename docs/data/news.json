@@ -1,5 +1,18 @@
 [
   {
+    "id": "fef18ea856a4",
+    "title": "Tipikor Polres Bangkep Periksa 30 Saksi Dugaan Korupsi Dana Desa Montop Tahun Anggaran 2021-2025 - Banggai Kece",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekcxNDVOZG9jX3NkVGdzTWlhbGJxbFM0LUVEbHBuTTVwNUxLc2pfWlZMV1VjNDBqQlFsTXdnSFR1b2hiZy1LOXRRU2w5VFF5MDJKNzR6YzllVW9EV0Y3d3B0djNFeXJGODZkU1E3WE5Sb1JIRWZwSEZmSnplMDZtckp1VTE1RUFDQjBOaTFZRTRQMzFybzhEenFOZ3ZYQ3hVRU1lSFBkTG1uaXNHZ28xdUNmaEVCYlVxcTE2NWpOemI4ZHFadlBWdlpHSQ",
+    "source": "Banggai Kece",
+    "pub_date": "2026-12-22T21:18:58+07:00",
+    "desc": "Tipikor Polres Bangkep Periksa 30 Saksi Dugaan Korupsi Dana Desa Montop Tahun Anggaran 2021-2025&nbsp;&nbsp;Banggai Kece",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "994e197e7323",
     "title": "Sidang Dugaan Korupsi Dana Desa Sukarami, Lima Saksi Ungkap Pengelolaan Keuangan dan SPJ - Warta Terkini News",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUN4aGRQOWNUTVAwdS1jdXlodEtBS1pqWXdDYThmTmRtcGRYTTJIS3NJaXJ1azNob0g4cVJadEVKNXJnRDZXRUVxSEpjV0g2c3Z3RGk3RVpqVmdEUk9JWG9NZ1JqcUlKUHhWMmxzMk43ZnZhT29qYTExRXRBeWY4NTFtVFJnZUs3SDBMYURlVGlEVlh2X2Nvc3hrR2JKVzNETVBWcWV1WW9kMVc2SzJvWFNmUXA",
@@ -279,6 +292,19 @@
     "source": "https://warta.in/",
     "pub_date": "2026-12-22T13:20:46+07:00",
     "desc": "UNDANGAN MUSYAWARAH BUMDes DI HUTA RAJA DIWARNAI INSIDEN: MEDIA DIBENTAK DAN DILARANG MELIPUT&nbsp;&nbsp;https://warta.in/",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9e364a7b394a",
+    "title": "Bumdes Tulangbawang - ANTARA News Lampung",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRENmV0R3YUVIc0wwQmxVT2xyVDV2WkJLT19qT0xZeGhuMjF1ZFhVY2V4OEs4RjFabFFkYk5FNHdiSmdEWHlhZXRBSjViTEVuWGJZQ1lCQy1GNlBMc1RXQXVZTHU2OU1S",
+    "source": "ANTARA News Lampung",
+    "pub_date": "2026-12-22T13:07:41+07:00",
+    "desc": "Bumdes Tulangbawang&nbsp;&nbsp;ANTARA News Lampung",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
