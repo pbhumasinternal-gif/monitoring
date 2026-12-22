@@ -1,5 +1,44 @@
 [
   {
+    "id": "1547bb7ad9ec",
+    "title": "Dugaan Korupsi Dana Desa di Sangihe Rp623 Juta, Pengawasan Anggaran Kampung Disorot - IndoBrita",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUsyTWJaMUlic3ZsTzdKM25KSmNfc1A4UmMyTWQtMFVuUGpPeHJIWkhVdVBrQ0NDeDhWRGZQNTF4dFNFMmhIeUxRNjhMeHFUY2xWb3JZMGZncWtBU0FDRXRKdHFEWVdNZ0RJeXJEVUJZdnJ1SWJ4NWJqVzRFQTBYRE8tSC1FQQ",
+    "source": "IndoBrita",
+    "pub_date": "2026-12-22T19:55:39+07:00",
+    "desc": "Dugaan Korupsi Dana Desa di Sangihe Rp623 Juta, Pengawasan Anggaran Kampung Disorot&nbsp;&nbsp;IndoBrita",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "5a9aa3ed0965",
+    "title": "Mendagri Jelaskan Soal Pengurangan Dana Desa dan Program Penggantinya - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkZHa2ZQTUZzc1V5bHpHMDJuS1A0Q0tyVWVyZzBKYkRZLWVpSHF2STBkYXh6djJHWDR2dC1iRkN2Wkd2MWtnMFRJTHJLZ0NMQndvVGE5TmlSV283ekhZUGNYTGpLa1JWUUk1QnhaZzVhQWRqVDhldlNtUV9ySVItdk9fR1RaNG0tekRYWWJWQnh3NzBKSFFjZU1rYjdhSW5MWEdJSXhrbjNtZjJCeXRHLVl3QmfSAboBQVVfeXFMT0JrZVBELWtUVXNZQlMySnJzbjNJMms5TGdfZW1HYzk2aTc1Yk1qTzQ3aHRkaXZxU3ZnRmxBOEtrUGlZNXJ3bWEwdUtLZ19CZmNNM3pWSm1SUnJEclJTb2RpNm1teS1RVGZwSk9KQ3dJbTVXQ1BoUXhCbWVpZ29obUx4cE5HMXJaSDlLVXl5am5xRFEtOGhRa3FVZHFORGlWRnh2VjNGQXFWRGdIdFpWa3ExM0ZKRFBsU2Vn",
+    "source": "detikcom",
+    "pub_date": "2026-12-22T19:40:35+07:00",
+    "desc": "Mendagri Jelaskan Soal Pengurangan Dana Desa dan Program Penggantinya&nbsp;&nbsp;detikcom",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "529680486f0a",
+    "title": "Mendes: Program Desa Bebas Sampah Dimulai pada 2027",
+    "link": "https://news.detik.com/berita/d-8809660/mendes-program-desa-bebas-sampah-dimulai-pada-2027",
+    "source": "detikcom",
+    "pub_date": "2026-12-22T18:24:56+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto mengatakan program desa bebas sampah akan dimulai pada 2027.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "900784ac0c29",
     "title": "Dua Tahun Jalankan 12 Aksi Bangun Desa, Mendes Yandri Paparkan Keberhasilan Kemendes - reaksi media",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUV3Y29SM09JLUd0SVpQYmVqX0hMT1A5OUpXX054dEJCakVrcDZtNW1pbkFZV1VJeG52OFVNTnZ0LTdqUFI3eWQ0UW93dFRZel9rSlZ0TlFqdHhpQjNhUUtkNkpIS3JLLThRekc1Vjd0MENpN29USVp5ZGloY0s0dnlaQTg0WklMUGNpXzRucW9mZ1kxYzZvcXJrbVlxc3dYSXNPZlJOQ2ZFWTBI",
@@ -23,6 +62,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ec4cf4e874ee",
+    "title": "Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dalam 2 Tahun",
+    "link": "https://news.detik.com/berita/d-8809637/mendes-ungkap-jumlah-desa-mandiri-meningkat-jadi-23-409-dalam-2-tahun",
+    "source": "detikcom",
+    "pub_date": "2026-12-22T18:13:55+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto memaparkan sejumlah capaian Kemendes PDT sejak 2024 hingga 2026.",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -104,6 +156,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "ce262306d6e4",
+    "title": "​Jaelani Minta Distribusi Pangan di Wilayah 3T dan Kepulauan Diperkuat Jelang Nataru - DPR RI",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXA2VVFCcmhvLUVNU0FmYS11cU9pdU9iRXlFV0E1bXZvVTNxMWFIeEN1N09JYVNfUW8xOTA5VEtmSUMxR3I4ZzFpVE4tbFQxMGhsOEZVMlhxMUVSbTU1eGRXRndObGFhRXRPNFpwQzVfQng4T3hqVTkxNFhScnQzUTlEeDhjenFXSUlQTzZIUmN4azVHalFlSEN4NkM4a2tsSkJRa3pGTHpnS2RMTkxLajEzcFByZDRKckdpS2Yza2QtUnF0bVJlSHZkaw",
+    "source": "DPR RI",
+    "pub_date": "2026-12-22T16:14:56+07:00",
+    "desc": "​Jaelani Minta Distribusi Pangan di Wilayah 3T dan Kepulauan Diperkuat Jelang Nataru&nbsp;&nbsp;DPR RI",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "739aee5b1ca2",
     "title": "Pemdes Hegarmanah Salurkan BLT Dana Desa Periode November-Desember - | Sukabumizone",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjQ0SFhWcVZHZHhZbkFPRVYxOE5VdFJmRXVVWTJxRVBwWmNVVm02Mk9ZbThaYUhvMUd3LTBuQ25mYWdEdVJ6TVo2eDlMdFNYZ2JHQ3VoeTZLT2lvUms1bzNtdWhTdmY4MkNya0xDdDZZWG9ZWUFYZThNOF9Pdk01eUJzMkxueVZ0RDFRQmpPMW5zZkUxTHRmYmNacFZsZUZUY3pLYTdB",
@@ -112,6 +177,19 @@
     "desc": "Pemdes Hegarmanah Salurkan BLT Dana Desa Periode November-Desember&nbsp;&nbsp;| Sukabumizone",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "71f77fb97f00",
+    "title": "Kumpulan Berita Kemendes Usul Anggaran 2017 Rp148 Triliun Untuk Program Prioritas - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWxXMVUtYjlybXBtSWRKS1JFUTZjSUM3S0VXNjVVM3M4ZXZwb1hhelpLLTBwNHg3VklPYlpGdE9fX2hZX1ZlQmpMc1VpMm9IVS00M2FFckp1MEI5SGUxemRrd0tXRmlJb3ppLVNBSHVjdUFrTW9aMGFWRG1HWmNwQkpTQ0lhSlJzd1M4bXJWTmRVYWlyeFQ3OVY2QlF4RHpPNjI1Yw",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-22T15:18:50+07:00",
+    "desc": "Kumpulan Berita Kemendes Usul Anggaran 2017 Rp148 Triliun Untuk Program Prioritas&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
