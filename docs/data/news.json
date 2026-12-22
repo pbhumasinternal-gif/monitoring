@@ -13,6 +13,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "8fa7adb47b25",
+    "title": "Pemprov Bengkulu fokus entaskan kemiskinan desa tertinggal pada 2027 - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMU5WMjV1WWt3eC1ZVzBjZXlCa0hvdmhpUEpiY0ZYV3M5VXkxWFlpMjROeW1QZ09tSFdfbnRRanNyN3Y3ZFZqdTZjcXozOUNhbmZjMzhWOXViTDQ5WEJxUlFxUnRJVFE4alFpdGJhbVZ4ZHZxamVUSTM0NjdXa0w4WVNXYmdGZjJWUnNyRXVCMzM1OGpQUUNRRloyd3dQYmJndzdzZURSeTZRMnB4ZFo0b0xNQUrSAboBQVVfeXFMT0l1aXdvbnNpc3k4cEtqOWpFYW5mWjNCOWVlczlqb3dNckJZSjVlMENQOS1kT1l4VzZuM1RjWTlKUzAweTYzQnd4LTVQX0lQLTBWRUJPVFJJXzNRLTNuMF9ER1c2cUZiMktseHJmZS1rOVFrZFliMlFpVThPQkxXS1lXdmQ4SkpvZ3VocGV2WWN4MGhMRDh1aXBQRnlqRFpNOFhQZ0pkMFh5VkN6X1BURWZLLWpDYlpNeGp3",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-22T19:52:04+07:00",
+    "desc": "Pemprov Bengkulu fokus entaskan kemiskinan desa tertinggal pada 2027&nbsp;&nbsp;ANTARA News",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "positif",
+    "sentiment_score": 4,
+    "sentiment_tag": "Pemberdayaan Masyarakat"
+  },
+  {
     "id": "5a9aa3ed0965",
     "title": "Mendagri Jelaskan Soal Pengurangan Dana Desa dan Program Penggantinya - detikcom",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkZHa2ZQTUZzc1V5bHpHMDJuS1A0Q0tyVWVyZzBKYkRZLWVpSHF2STBkYXh6djJHWDR2dC1iRkN2Wkd2MWtnMFRJTHJLZ0NMQndvVGE5TmlSV283ekhZUGNYTGpLa1JWUUk1QnhaZzVhQWRqVDhldlNtUV9ySVItdk9fR1RaNG0tekRYWWJWQnh3NzBKSFFjZU1rYjdhSW5MWEdJSXhrbjNtZjJCeXRHLVl3QmfSAboBQVVfeXFMT0JrZVBELWtUVXNZQlMySnJzbjNJMms5TGdfZW1HYzk2aTc1Yk1qTzQ3aHRkaXZxU3ZnRmxBOEtrUGlZNXJ3bWEwdUtLZ19CZmNNM3pWSm1SUnJEclJTb2RpNm1teS1RVGZwSk9KQ3dJbTVXQ1BoUXhCbWVpZ29obUx4cE5HMXJaSDlLVXl5am5xRFEtOGhRa3FVZHFORGlWRnh2VjNGQXFWRGdIdFpWa3ExM0ZKRFBsU2Vn",
@@ -294,6 +307,19 @@
     "desc": "Perluas Akses Listrik Wilayah 3T, Kementerian ESDM Bangun Dua PLTS di Pulau Palue&nbsp;&nbsp;Bisnis.com - Foto",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f49e1d9b4d0c",
+    "title": "Mendes Yandri sebut ribuan BUMDes jadi pemasok bahan baku MBG",
+    "link": "https://www.msn.com/id-id/ekonomi/umum/mendes-yandri-sebut-ribuan-bumdes-jadi-pemasok-bahan-baku-mbg/ar-AA2k7LEa",
+    "source": "TribunNews.com on MSN",
+    "pub_date": "2026-12-22T12:00:31+07:00",
+    "desc": "Ringkasan Berita: Menteri Desa Yandri Susanto mengungkapkan ribuan BUMDes menjadi pemasok bahan baku program Makan Bergizi Gratis. Pasokan bahan baku ini berasal dari hasil produksi desa tematik yang ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -2764,6 +2790,19 @@
     "desc": "Perum BULOG memperkuat pengawasan kualitas beras SPHP di Koperasi Merah Putih. Direktur Utama Rizal memastikan pasokan terjaga dan harga sesuai ketentuan.",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d3f7e179d7b1",
+    "title": "Prabowo Sebut Dana Desa 2026 Hingga Rp5 M Tuai Kontroversi - Lingkar",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWVUazZyLWNiMG1pbDlZLTNzdEhWX2JsSXZCUWhLcTVpZjc0Rl9DVDFRZVlNaUZ3elp1OW5hM1pESm8zLU8zR3NjM19fU3QydmpBSEh3NjB1Tk5pNkl5QW1PZkd6RC04eE8xOWJ3Q1FNZTJRSTFWOFVaRW5qWHZMcjctbkhVYTlwcjFabQ",
+    "source": "Lingkar",
+    "pub_date": "2026-12-19T17:11:08+07:00",
+    "desc": "Prabowo Sebut Dana Desa 2026 Hingga Rp5 M Tuai Kontroversi&nbsp;&nbsp;Lingkar",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
