@@ -117,6 +117,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "abaa31603b51",
+    "title": "[HOAKS] Seorang Kades Beli Jet Pribadi Pakai Dana Desa - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2ZCR3prdTlLZEJJYXprTEtLYW8xUWpKdkpZdjhiUXM0UWd5Y2hTVVg0bGpjUXJzRjhtUm5FWmpiR0tPNkJYR0d6enl1akNpNlJwSFZ3TEpHek95eXVLX1FMb0R6STdkSVdpUDRRUzN3cnlUU1QwWXROVFFGa2xsY2R0S0RuQlZDX0xpVzZVS1h2R19RQXZfQjlGTmVlcW9o",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-22T19:15:14+07:00",
+    "desc": "[HOAKS] Seorang Kades Beli Jet Pribadi Pakai Dana Desa&nbsp;&nbsp;Tribratanews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "bb0bc2354bb0",
+    "title": "Kemendes - ANTARA News Lampung",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ic3Z2MndaVWxQVU9HWGZnWG9tMmZHMkR3eVJFaDViVkxFSm5OY0lVNlFEVXF4a3FXMFNTTlgyTnFBN0ZBQmQ5aTNmcUxuajA2bmw3QmcxMFVldw",
+    "source": "ANTARA News Lampung",
+    "pub_date": "2026-12-22T18:50:34+07:00",
+    "desc": "Kemendes&nbsp;&nbsp;ANTARA News Lampung",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "529680486f0a",
     "title": "Mendes: Program Desa Bebas Sampah Dimulai pada 2027",
     "link": "https://news.detik.com/berita/d-8809660/mendes-program-desa-bebas-sampah-dimulai-pada-2027",
@@ -166,6 +192,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "89e2b8cee080",
+    "title": "Workshop BPKP di Karawang, Pengelolaan Dana Desa Jadi Sorotan - beritapasundan.com",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTZUV0dGSnByakxOMzladVpSb1NSeW5CclNvekV5ZjNpUDFUWFp6NmFIZVVqdGR5VUcydTB1UnhVanVTdFhXUEJZdXJueHQ5TW9sYnlrdW1GZjBGbXpuYUswQ2xwTXVLZk9wcW4wVllDRFJEV1JOUFV1NFlBV2tZaktxZ2VHX0V4MVpkWHFhWFlkUQ",
+    "source": "beritapasundan.com",
+    "pub_date": "2026-12-22T18:13:50+07:00",
+    "desc": "Workshop BPKP di Karawang, Pengelolaan Dana Desa Jadi Sorotan&nbsp;&nbsp;beritapasundan.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
