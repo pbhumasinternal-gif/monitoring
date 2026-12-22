@@ -169,6 +169,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "0cad63866e7b",
+    "title": "Anggaran Daerah Tertinggal - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WYmJTODNyb2NDMnhiY2ZqSFNPdDc0S3phN2pKZTZQbzRFQUFmSm5iNlJ6bG1lOXVEcG45YjFSQnlCZThHeXJielpWZDV2S1BSOFJGVnNRX1lFaDI1STRmQi1RRHFHOElOaXVqbG1UbU5KeG8",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-22T03:51:54+07:00",
+    "desc": "Anggaran Daerah Tertinggal&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "61da1b8f3001",
     "title": "Kumpulan Berita Bupati Batang Ajak Masyarakat Bangun Bum Desa - ANTARA News Jateng",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNudWJlcmtaTlRreFBTRmV3cks5blZENGZXeU1icEMwdmxmR2lmVjZyeWNHdzd5eUhQVG9qUmxYb1V6LXhsMTd4al9QVTFfamdxUTcwaTZpdWZ4dXVMLTlVSXJvT3d2UzFxamxkZkNDVjhnbS1xMVI3aHU5dE5VdVR3SVB5MHdWS2c",
@@ -216,6 +229,19 @@
     "desc": "Hal itu disampaikan Bupati PPU Mudyat Noor saat menyerahkan bantuan alsintan kepada tiga kelompok tani di Kelurahan Sesumpu, Minggu (20/12/2026).",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "74ccc7eca3af",
+    "title": "Internet Untuk Wilayah 3t - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EZnA3eFlBdFdCdTZlNkJWTXYwemR2aVZva09WcGhGWl84cDlpajNDODR5VDB6LVdwTnYydWtsM3hLS2FPQWotVWFwV1RNaFZpNGt2VnRqX2tSN2xKbEhHQlFUcHF6WHR0RkVhWGNVWlpPZw",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2026-12-21T22:18:26+07:00",
+    "desc": "Internet Untuk Wilayah 3t&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -1412,6 +1438,19 @@
     "desc": "Kumpulan Berita Kadin Bumdes&nbsp;&nbsp;ANTARA News Sultra",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "50d3009e0124",
+    "title": "Kumpulan Berita Proyek Kemendes Pdtt - ANTARA News Mataram",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oUHhyT011a25FSVdUNEJfVzdQbXE3QzNNbFF5NngxdGFhcl9yZTZVUUhoX3hfWUNsNE1tSDl3bEdvaXJ1eGhqX0I5dkV5SWhhOGdCLUpzUU5OWUNUWFd3QmdXNFZmbHBI",
+    "source": "ANTARA News Mataram",
+    "pub_date": "2026-12-20T22:28:04+07:00",
+    "desc": "Kumpulan Berita Proyek Kemendes Pdtt&nbsp;&nbsp;ANTARA News Mataram",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -154030,6 +154069,19 @@
     "source": "Kompas.com",
     "pub_date": "2013-04-04T14:00:00+07:00",
     "desc": "Heryawan Minta Garut Lepaskan Status Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "263528450649",
+    "title": "Ketua DPD RI Kunjungi Daerah Tertinggal - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0FsWi1ReHZHQWxpUy1PQUFHWnRGZUJkZTBITGlmNk5mZnlfX3g5U2p4WkxaZGIxdjQxU2c0eE54LUVHcmF3WFV5TU9zY0RwS0NuSUxXcnNSQ2ppdWFuMk9TY0pydHYwOWp0MERqRjJpVS1TTmtSaUNwRTE5WG9QQ3J5cVh3SE1zajhwVTNhOXBzSVNVcEJoVktlMElvQlFfZXpZdFctWGk2SUxPZXVXdkI0R1R4dTdrNDZfb0dB",
+    "source": "Kompas.com",
+    "pub_date": "2013-02-17T15:00:00+07:00",
+    "desc": "Ketua DPD RI Kunjungi Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
