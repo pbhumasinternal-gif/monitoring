@@ -1,5 +1,18 @@
 [
   {
+    "id": "6fc3bd5e44cf",
+    "title": "Sosialisasi Permendesa PDT 2026, Bupati Andi Rudi Latif Dorong Dana Desa Tepat Sasaran dan Pekerja Terlindungi - Pikiran Rakyat Kalsel",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSkJiUUhLcW4yMjRISjQzZXdrSjVna3BnYVlTOHRrZFJXeHl1cTJ6YlVNdVk3QlRiRlNrWnhHZE9Cc2MydjI2T3dJSnk2Vms4MDdXXzBRbTA0UUJId24zMVd3OFVxZDFSNzFJQjBFWUNoYU1TdTRHZjF1aERsd3hnM3VWVXJvcEwtOThQTHh5WFQxUVJEdkdKQ2NxOWRfdWE1Sk44blg2UHNSeWphdzdtaHZVNmZLRkxwU0xvdENsM2U5SUpMU3hST2xHM2R5Z2tMWUZ2RndpLXJRNWttVEhqS1oxbk5pZ1pSYy1tem0zNFFESUY3LUhPNjY2OTBudm1ubEpn",
+    "source": "Pikiran Rakyat Kalsel",
+    "pub_date": "2026-12-22T09:58:13+07:00",
+    "desc": "Sosialisasi Permendesa PDT 2026, Bupati Andi Rudi Latif Dorong Dana Desa Tepat Sasaran dan Pekerja Terlindungi&nbsp;&nbsp;Pikiran Rakyat Kalsel",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "7a91e7be0070",
     "title": "Mendes Yandri Sambut Baik Kehadiran PSEL Hingga ke Desa - NusantaraTV",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmRDSk0zeVhBTGxCVkFpOTR2Z1FBZkRXa1JpRXNIRUprMTV5bFR3dl9JamhqcFJTNVI0aHVTV0hZMEpibklSWl81dDZURmpjYklvMWlPNGtDaFduNlRhTnBHS1dOZ0lGZTJDbk5mNVplU1hCY08xa0pISGJ3QU9hZkE0cHRkWTNLbTdFVVBvSHFVT0M4T0E",
@@ -32,6 +45,19 @@
     "source": "Kompas.tv",
     "pub_date": "2026-12-22T09:22:00+07:00",
     "desc": "Mendagri Jelaskan Alasan Prabowo Pangkas Dana Desa: Selama 10 Tahun Tidak Tepat Sasaran&nbsp;&nbsp;Kompas.tv",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ea25b6b2b22e",
+    "title": "Dana Desa 2026 Tergerus Program Kopdes Merah Putih, Deni Wicaksono Soroti Anggaran Pembangunan - harian.disway.id - HARIAN DISWAY",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMG1hUzVocDRfUzVIN2VsMkxqQUNEMko2SG5wU196UUNCY2xXOVdDZDFWWUYzd2RiV0pJOUtWeW5pMjJrQTg4U2YwVWdlMHMxbTg1dnkzNEZXdms4bUMwZ3VObzRqOXpmdE5tNUozQjQyQ3UwMUZDaVFCc19qaDlqTmtpT0h3U3hJVTJqa0tnSmdHMXppVzVvUWRzQWs2UHJBa1NQSlpBYlFxRnhIM21FX2ZTaUZ6SVN4NTktNTJEQk1ESjdZcUdZY1ln0gHIAUFVX3lxTE0wRjVfRlMxUEJGaEJSWWVLQXpHTktZWXlENm52VjlscGU4MnA2bnJSdEhCbUZVMThESUpFaFJIN3NNRU9QRXMyZTFKVXNVSHk5R21mNFRTN05QQW5tUzlzWFdLYWhXeTdtSXJrSXVENW9HMXRqLUV4XzdnaFE0cFRoNGtiSkxlbDB2MTZsQ1lWQm43cnhPTE44Qm9fZjdXX0xwejNlMkNsUGZQMUtPSGdQd3pZVzd2bXNndjN0R09XRE92bHBjalNV",
+    "source": "HARIAN DISWAY",
+    "pub_date": "2026-12-22T08:54:00+07:00",
+    "desc": "Dana Desa 2026 Tergerus Program Kopdes Merah Putih, Deni Wicaksono Soroti Anggaran Pembangunan - harian.disway.id&nbsp;&nbsp;HARIAN DISWAY",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -138,6 +164,19 @@
     "desc": "ANTARA -&nbsp;Ratusan perlengkapan untuk Koperasi Desa Merah Putih (KDMP) di Nusa Tenggara Timur tiba di Kupang, Senin ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4a633fcf6b10",
+    "title": "Bupati PPU Dorong Pengelolaan Alsintan Lewat BUMDes",
+    "link": "https://editorialkaltim.com/bupati-ppu-dorong-pengelolaan-alsintan-lewat-bumdes",
+    "source": "editorialkaltim",
+    "pub_date": "2026-12-21T23:00:00+07:00",
+    "desc": "Hal itu disampaikan Bupati PPU Mudyat Noor saat menyerahkan bantuan alsintan kepada tiga kelompok tani di Kelurahan Sesumpu, Minggu (20/12/2026).",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
