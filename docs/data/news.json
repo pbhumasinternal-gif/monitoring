@@ -247,6 +247,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "964ff79c3a92",
+    "title": "Gunakan Dana Desa, Pemdes Hutaimbaru Perbaiki Rambin demi Kelancaran Aktivitas Warga - Warta Mandailing",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd29neHh3OHlJWUR1RDdtTDZrLXV4TnRNeXJJcWhBaFNpcGFxcVMtbTFtbUczYWtGQnlYNUcwdldIXzExeWJ2RzI0bkZqbGlmbTkyWWliaWhBNnZjNzlQeHlQNUpIcFdNNHNpS3V0R0k4Q0RTeFhiTHE3MTdIX2NoYkxCeU5QVVd6dDducEc3MHlKWHN0bVlpMnFaQjhybC1sdjlweUNUTy1LbnpoRC14TUc1ZGk5Mzd0YUphbGtEWmE",
+    "source": "Warta Mandailing",
+    "pub_date": "2026-12-22T11:30:42+07:00",
+    "desc": "Gunakan Dana Desa, Pemdes Hutaimbaru Perbaiki Rambin demi Kelancaran Aktivitas Warga&nbsp;&nbsp;Warta Mandailing",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ce2812c40ad6",
     "title": "Soal Dugaan Pengurangan Semen Dana Desa Pekon Sukarami, Camat Belalau: Saya Akan Pastikan Dulu ke Pekon. - Lampung1.com",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN1VjbWxnOGtVbnFvMWQtcVZGNnVmSnV0U1ppTVBqWFotaHhsUmttNm5aX2ZpWFZFNGxUVWV1cHNIRjljOWRaSExYM1QxdE9BM0NYSTdhcWdFUEJpVDM0aGhSbHNFNG8ycWRyX1oxOUVDSkt2cmhnRXB6X0kyQ1lCdk82UUEyaktqOTBTcU9IUlMxNnhrRFpMOHVocHlra3dUcHJPVVNVSHpQcUNIa2JoTElrN3dpQ2VvaWZQSkJlNGphZjJzRXc",
@@ -517,6 +530,19 @@
     "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "1e62012d0e2d",
+    "title": "Mendes Yandri: Masih Ada 4.900 Desa Sangat Tertinggal di Indonesia",
+    "link": "https://www.tribunnews.com/nasional/7928213/mendes-yandri-masih-ada-4900-desa-sangat-tertinggal-di-indonesia",
+    "source": "TribunNews.com",
+    "pub_date": "2026-12-22T03:52:00+07:00",
+    "desc": "TRIBUNNEWS.COM, JAKARTA - Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT), Yandri Susanto, mengungkapkan masih ada 4.900 desa berstatus sangat tertinggal di Indonesia. Selain itu terdapat ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
