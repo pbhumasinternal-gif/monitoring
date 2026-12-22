@@ -91,6 +91,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "058184b6d47e",
+    "title": "Presiden Ingin Dana Desa Percepat Pemerataan Pembangunan - ANTARA News Papua",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVdVRWppZkotaU5hRDF0eUtEa0JjeEZjVEJEb3czMjZULWRZVjZVaW9FQ241eDdVcFRLQXVBb3VkQ1BmZWZNYy1aMHpiSHVUdjF4UklGOEdDMFhfeHBrRzN3WGpCUUkxcHRwb0N5Q3FLR1JzMTdtRVl3dnZIN0c2Ym1PUVY1dS1xR0lCVVp6V2dHcFE",
+    "source": "ANTARA News Papua",
+    "pub_date": "2026-12-22T10:15:56+07:00",
+    "desc": "Presiden Ingin Dana Desa Percepat Pemerataan Pembangunan&nbsp;&nbsp;ANTARA News Papua",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e83dee991c4d",
     "title": "Digabung Koperasi Desa Merah Putih, Ini Prioritas Dana Desa 2027 - CNBC Indonesia",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVExOHNrdUlidllldXoteHBJMXhFNGphQzIyOGtTdFprTUxUX3JrTWU3bEpld3lmMFlJWGtadGpLa1ZaZGdwWlJhYmdtaWY3RTZKTFpiNERhbi0wTzBkT1NYMVRXcllieDVKcm9CSTlwcHJkY3I3TEw5VWc4WmR2VFZKMGVQXzlwRXZCY2t2TmRvY2g3VVFiWm9kNzNSSWFzekpLUmR3UzFrQ00zb1FjSXpXSlRzVGE1cElZR1lSc9IBxAFBVV95cUxOVVBLRFdaU3hzcUFvNGhvT2dHM3dZRmRJT0hLNjl5Q1FCeHZEYlUtck1MRUdLNUNwd0FXUlBqY2RuTFFlSFpyVzJxbElaQmFHZzZ3VVNEZEU4d0doYjRrYmFqRVVGcTFXLTlZZGRQeElrOXVBeFBnWmhmWVJJM1oyUGU3ZUl3UXZDX2w1WnlDMjlUczhqUnBrRVN5c0NrSkZBUTJpeU94eVp0N3BzWmxFRkpydUppRDd6WW1maEVlTFhQUVZK",
@@ -617,6 +630,19 @@
     "source": "ANTARA News Jateng",
     "pub_date": "2026-12-21T18:57:35+07:00",
     "desc": "Kumpulan Berita Kasus Dugaan Korupsi Dana Desa&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "b5126471a148",
+    "title": "Polisi Periksa Sejumlah Saksi terkait Dugaan Korupsi Dana Desa di Aceh Utara - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakZLWDFVeFdWTm9UQmVCM25keUFjLWxFWmEyRXNDazRObkl3a2lTdVJ0bEducWtuTmc4dGZYX0RwdGZVb0YzODNweUJBejd3OG96QzI5aW8tTkRxUzBmcVJlb01DZDFld2VHM3R4N01USE5CcUtyWmxOS2UxMC1oOTdoVmYxMjZYeWZyY05KZjJpRm5UUU5Db1BUMmNTMjhSWEpEYmlwM3JkeVlYdlNiUDhXX2h2cjhM",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-21T18:52:00+07:00",
+    "desc": "Polisi Periksa Sejumlah Saksi terkait Dugaan Korupsi Dana Desa di Aceh Utara&nbsp;&nbsp;Tribratanews",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "negatif",
