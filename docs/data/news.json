@@ -1,5 +1,18 @@
 [
   {
+    "id": "99cfb4ef50c3",
+    "title": "FODI Tegaskan Dukungan Negara untuk Desa Tak hanya Bersumber dari Dana Desa - InfoPublik",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGQ3bHNiSHVhZU1UOHViblRnLURSSHJwRENINTJBNFRKX3JnZ2xGLWVORGNXbngtUFhmOGFUZGxhYlZWWElPUGpqYTc4ZGpTVHVLOW9XSmlqVlBMVkc5T0YyNVdldE5MazA4ZXRXYTZyeDFBTmt1UzBmVTJiM2lPaDRmUzExdjZwYTBsRzVnX2VsSkZaNTlKdXNKdjNuR1VNZk11Nmt5RFlSRHR3R3hhQ2NNX1NPQ3NiRlNIdlpqV3JwMDBXZWdtTUc3STE4TkZGR2FB",
+    "source": "InfoPublik",
+    "pub_date": "2026-12-23T15:46:00+07:00",
+    "desc": "FODI Tegaskan Dukungan Negara untuk Desa Tak hanya Bersumber dari Dana Desa&nbsp;&nbsp;InfoPublik",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "9e68b198b9fb",
     "title": "Mendes PDT Gandeng Polri-BNN Perangi Narkoba hingga Pelosok Desa - iNews.ID",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUdxbjJuVFVXYVByT2x3TlRYRDNPY1NKSzRGY3NLRmdMZjVDWWF0SDA0ME1QdFZTR3I4MW1uMTBBUFd0aXFMUU9za2t3QjNVY1IxUXZHazVzU3VZTXM0bGh2a2FOTjR5UGowazNIZXJqSFc5cFAzUXA2cXdDMDNWMm5rcEp3RmZIV2tKbncwU0Y1MG51OWg1NGFGcnFlaVIz0gGmAUFVX3lxTE5vbWx2V0NfaTVtdEV3VXllMTdtR2tDTldUOTRTM21PRnpNSS0zZzdtSGdtSWlYdzlPcVlnbE90a3RWSW5ZcTVjc04ycnFVOUtCbGJHVGY5cUg5SklyZW42dVpOdE91OUJiZGM1WlNJTWlVRE9OLVctNy1xanVVVXBHREFtRXd0dHhxSFdCZGZxT3FiY3JDVjhncE1wME5PdFRDNWJBOWc",
@@ -112,6 +125,19 @@
     "desc": "UMKM Dan BUMDes Rantau Bakula-Rantau Nangka Terima Bantuan&nbsp;&nbsp;Headline9.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ab95a29f50d9",
+    "title": "Foto : Tembus Rp 535,5 Miliar untuk 1.842 Desa, Bagaimana Realisasi Dana Desa di Sulteng? Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenpCdjNseVVIT09ROVlLV0g2R0libUtmX3Qzd0tCM3hxb2gzdk1rQVpXaV9GZHRSTnY3VDdoVXBtdHp3aGRwVVBtR0pXRkMwdmh3dTl1NzIyb2FQcXJwMVhHSklfMk8zQWNRZGFKQWk2N3hyNW11aFlHSW1IekpmbnpiVS1CMDhTcTkwWi1PX1B5T0tQMmxGV0xHdGE2azRLd3VuTXU4X1VOYms0TjN5UGQwY0FuOTRaVU5KLTdLVzBvRW1vNTRpSS1HekU",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-23T11:38:34+07:00",
+    "desc": "Foto : Tembus Rp 535,5 Miliar untuk 1.842 Desa, Bagaimana Realisasi Dana Desa di Sulteng? Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -283,6 +309,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "530f1e3bd916",
+    "title": "10 Asosiasi Desa Komitmen Kawal Program Pemerintahan Prabowo",
+    "link": "https://www.beritasatu.com/nasional/3050773/10-asosiasi-desa-komitmen-kawal-program-pemerintahan-prabowo",
+    "source": "BeritaSatu",
+    "pub_date": "2026-12-23T00:39:00+07:00",
+    "desc": "FODI menilai perhatian pemerintahan Prabowo terhadap pembangunan desa tidak hanya tercermin dari dana desa, tetapi juga dari berbagai program sektoral.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -139743,6 +139782,19 @@
     "source": "Kompas.com",
     "pub_date": "2023-11-14T15:00:00+07:00",
     "desc": "Foto : Kejari Sumbawa Usut Dugaan Korupsi Dana Bumdes Tepal Rp 700 Juta&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "301fa6c8b7f2",
+    "title": "Kejari Sumbawa Usut Dugaan Korupsi Dana Bumdes Tepal Rp 700 Juta - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR01wN05oRXMzQWtHbzB0akNQYmQxbWxvZ25rbTZyM0wtVVNhVUZ3RWtIYnVodm1ETnBUNEViX2VLMVhiaTdMRElONldDMWhtUlJ6UlJtUmI3SFZWX21Vak9GLXdoV0ZkNUoyTUpkZ0h4cFVBZnFGX0k0SnB2NlF1cF9xQ0N6ekdTcXhhUmdXQ1JaRFR4SU1JYTRKaXRWWVRXLVE1NVJFX2lrdTJKZzNmM3J3ejFEdFplTWc",
+    "source": "Kompas.com",
+    "pub_date": "2023-11-14T15:00:00+07:00",
+    "desc": "Kejari Sumbawa Usut Dugaan Korupsi Dana Bumdes Tepal Rp 700 Juta&nbsp;&nbsp;Kompas.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "negatif",
