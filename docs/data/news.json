@@ -234,6 +234,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "d404d09d4090",
+    "title": "Akuntansi Bumdes (Badan Usaha Milik Desa)",
+    "link": "https://www.gramedia.com/products/akuntansi-bumdes-badan-usaha-milik-desa",
+    "source": "gramedia",
+    "pub_date": "2026-12-23T09:00:00+07:00",
+    "desc": "Buku berjudul Akuntansi Bumdes (Badan Usaha Milik Desa) merupakan salah satu buku karya V Wiratna Sujarweni. “Dalam peningkatan pendapatan masyarakat dan desa, Pemerintahan Desa dapat mendirikan Badan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "e1d0dd9a6bbf",
     "title": "Bupati Kendal Ajak Generasi Muda Kembangkan Potensi Desa Bareng BUMDes",
     "link": "https://lingkarjateng.id/bupati-kendal-ajak-generasi-muda-kembangkan-potensi-desa-bareng-bumdes",
@@ -323,6 +336,19 @@
     "sentiment": "positif",
     "sentiment_score": 5,
     "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
+    "id": "6ab5db2bf976",
+    "title": "BUMDes Surapekerjan Plumbon Bagikan Gratis Pemasangan WiFi kepada warga",
+    "link": "https://www.kompasiana.com/mangib0997/6b2ba45734777c737a766202/bumdes-surapekerjan-plumbon-bagikan-gratis-pemasangan-wifi-kepada-warga",
+    "source": "kompasiana",
+    "pub_date": "2026-12-23T02:48:00+07:00",
+    "desc": "CIREBON--- Perayaan Hajat Bumi Desa Plumbon, Kecamatan Plumbon, Kabupaten Cirebon, Jawa Barat, menjadi momentum bagi Badan Usaha Milik Desa (BUMDes) Surapekerjan untuk memperkenalkan unit usaha ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "2e68bf3e8191",
