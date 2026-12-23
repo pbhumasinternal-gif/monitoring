@@ -1,5 +1,18 @@
 [
   {
+    "id": "4c511f655d4e",
+    "title": "Menko PMK Pastikan Operasionalisasi SMA Unggul Garuda dan Akses Pendidikan Berkualitas di Wilayah 3T - Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOU5abmJkWU1UcjFQa255UV9IcnFaTU9XdFl4RVAxNzBLWlR6eHRlb2ptUUczV0RLeEo2M2wxaTJJcHZhd3NsYnNJaHU2d2FsbFNOSkpDdlA3cmRSYjl5aGt6b3J5ZW5lZDJVQV9hNzVvQ3NiUzhYdUNsVWM3d3dZY05fWVNKMC02amx4elU1WVRVbnNXcFh0LXkwVjhtdVYwUHRCb3NvZGtjcDNJTHJITm0tYlZOVUo0ai0yX2gxSThqRWRr",
+    "source": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+    "pub_date": "2026-12-23T08:18:15+07:00",
+    "desc": "Menko PMK Pastikan Operasionalisasi SMA Unggul Garuda dan Akses Pendidikan Berkualitas di Wilayah 3T&nbsp;&nbsp;Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "fa9c4c9ebdb3",
     "title": "Berita Terkini Harian Beban Dana Desa Terbaru Hari Ini - Kompas.com",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsZ09nbDhpRE9hTmRwbHMtbm03MThhUml5Nk82bmhnaGNSZUNMUFR0TDJfa1JOdlJBaDdJcUZSN3pKdC1wSE8wTURzcHJhSWp0YnNsOA",
@@ -23,6 +36,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2e68bf3e8191",
+    "title": "SEJUMLAH DAERAH POTENSIAL MASUK KATEGORI DAERAH TERTINGGAL - ANTARA News Banten",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWE5YzRUWm9zS19fMkdtZVBhZ05YV2QzbDN3R0kzcWRiSGRjUElteTBCU0FhdC15R2sySmt0TVhOZldJUnVyVXEwekkzVm5oNlpGMTZ0NU1ad25LaEpHRmV1MWk5c09pR1VNdU1ZUmozTXJPZmJwZ3VuV2gwTzF1Y2tQOGJENUpEM092TEI2ellZYzFBS3p3",
+    "source": "ANTARA News Banten",
+    "pub_date": "2026-12-23T01:33:04+07:00",
+    "desc": "SEJUMLAH DAERAH POTENSIAL MASUK KATEGORI DAERAH TERTINGGAL&nbsp;&nbsp;ANTARA News Banten",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
@@ -333,6 +359,19 @@
     "desc": "Bupati Minta Pengunaan Dana Desa Mengutamakan Kepentingan Masyarakat&nbsp;&nbsp;kalselpos",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "89e10bc06c47",
+    "title": "Contoh Soal Wawancara TPP Kemendes 2027 dan Jawabannya untuk PD, PLD, dan TAPM, Persiapan Matang Menuju Tahap Akhir",
+    "link": "https://lombokraya.com/contoh-soal-wawancara-tpp-kemendes-2027-dan-jawabannya-untuk-pd-pld-dan-tapm-persiapan-matang-menuju-tahap-akhir",
+    "source": "lombokraya",
+    "pub_date": "2026-12-22T16:53:00+07:00",
+    "desc": "LombokRaya.com – Seleksi Tenaga Pendamping Profesional (TPP) Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) tahun anggaran 2027 kini ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
