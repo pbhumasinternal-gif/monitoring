@@ -1,5 +1,18 @@
 [
   {
+    "id": "89377cda2354",
+    "title": "Program TEKAD Kemendesa PDT Sukses Mendongkrak Ekonomi Desa - JPNN.com",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM01GN2hTS1FZbXlEUFdsTkYxU2V3WkJ1d2ZOcEg5STJMY2lWWEZBVm5ubmZVU19oQS1SMmtJMm4tODdUOVRya3ZUYVpjTDFPaHByQWh6LTNMbnFQeWdCTkpmUk90N3U0SDQtQ0hnaXZkeVNMWFl4Wkg4TmxZU18zdXJQMGl3cWtCWUtoMXJn0gGQAUFVX3lxTE9OTlEzQThIYktkS1M5NmJCODFiQ2hkeU9HTVlUWE9fbnU2NlR2M3hhdW9nNkNIWExYWnFXc205QVI3Q2ZfWlNyei01WWpBVUFfZWg5TFVPTUJoMHl0dlQ4ZEVJamJrWTRZakZTV1o1ZHBNZlVKRTJmRS04cUE2WEpaaWozb3k2dG00akc2YVJLTQ",
+    "source": "JPNN.com",
+    "pub_date": "2026-12-24T16:25:00+07:00",
+    "desc": "Program TEKAD Kemendesa PDT Sukses Mendongkrak Ekonomi Desa&nbsp;&nbsp;JPNN.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
     "id": "06d67be3caa9",
     "title": "Terkait Pemberitaan Dana Desa Rp1,81 Miliar, Kades Wardoyo Berikan Klarifikasi » Aktual dan Terkini - ampar.id",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQlJiWDE4eEk3blVwQ3Myam1BN19wc2xhMDJwYmJkTGdaMC1nb3JkNy0xek44M2dpQkE3SnJoRThBQmNMdmd3UnJmbmR3VGtfVVl4eDJBeW5fT0RNM25rT3RnM0FSVER6V1lXdmwxQ3E0UzBmN21yTkRRTkh1U3RXeG1YQTNwUFptUHMxRnNxM2I1dlB6ZUxJcm1R",
@@ -58,6 +71,19 @@
     "source": "Harian Merdeka Post",
     "pub_date": "2026-12-24T15:04:56+07:00",
     "desc": "Pengembangan Ketahanan Pangan Desa Winong! BUMDES Tanam 1600 Bibit Melon&nbsp;&nbsp;Harian Merdeka Post",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
+    "id": "1df4b99594c8",
+    "title": "Pengembangan Ketahanan Pangan Desa Winong! BUMDES Tanam 16 Ribu Bibit Melon - Harian Merdeka Post",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0tNeVBXUS04ejFNRUxKa2U5N2lNbzFwakFpU1BRajliWXotQS03UmpNMTVpT0xCNmtEcHpNWkN6aUNrN2JPdW1lT0ZwU0IxRDhWaWk5cXVTUTNNRHJQdXpYdGM0TVNIdkFJRFJTQjczR0dodlhwX1NSUlR2dXU1alB0WUVCdmFoWjQyZVNkRmk3Tk5jaWNQQ1dMdG4ySlhDZzVWSVJyc3c",
+    "source": "Harian Merdeka Post",
+    "pub_date": "2026-12-24T15:04:56+07:00",
+    "desc": "Pengembangan Ketahanan Pangan Desa Winong! BUMDES Tanam 16 Ribu Bibit Melon&nbsp;&nbsp;Harian Merdeka Post",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "positif",
@@ -48186,6 +48212,19 @@
     "desc": "Pacu Pertumbuhan Ekonomi 5,92 Persen: DPMD Kabupaten Malang Perkuat BUMDes dan Kemitraan UMKM&nbsp;&nbsp;malang-post.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "013d06646f13",
+    "title": "Menteri Yandri Susanto Gandeng Penegak Hukum Awasi Dana Desa - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPck4wcTlhLWVOYnk2MDVlN1NaeHRtQ1M1NHE5Q2pMT3dmMThNaWFJMmhoMmxfQTVLd0kxR3hNSlNCemtUOUxUdXRPY1N1RktHc3FKZzNQWTlQcEFBNk5xNVFLM29fU0hHLTdNb01uWmZmZTRNRXNoSWxsZ3hpakloTHVueWFrYmNvNTltenMyd3BuNHpYRnNESEdHVV9ySldMRWNB",
+    "source": "Tribratanews",
+    "pub_date": "2026-11-06T17:06:02+07:00",
+    "desc": "Menteri Yandri Susanto Gandeng Penegak Hukum Awasi Dana Desa&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
