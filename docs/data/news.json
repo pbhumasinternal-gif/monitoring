@@ -1,5 +1,18 @@
 [
   {
+    "id": "4e77a6d513ef",
+    "title": "Wakil Ketua DPRD Jatim Deni Wicaksono Soroti Penurunan Dana Desa, Pembangunan di 7.721 Desa Terancam Terbatas - Bintang Tenggara - Bintang Tenggara",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUXBPRWliVlM4UEpYUXJvejJuSWItRmloNmxFbkhFWmIwOXpVVU5rM3FHN0xFenZpTjB6WklkZUNqbXM2Y2RKVzJUQkt3RENGZnhucFl0eV90UmlzdW1UdE9nS2w1MHNsd1pITGtlMG44X2FLRElrc1ZqSDh1YjItSU5Pc3BPQ2NtTmZuSmRuRWpCT1h3MEc3QnN4WXEtN0M3SG9UTzdLb3BEVl9SeUU1a3BfTE9ZV1llYzJCaDRETmR5QVI2UVV6V29OTmtKTzF2azZVTDFWMFl6V0dwSjloUjFXaHhmNXNyaVRkdDNqU3FPbTRXdk9tWVZRWmphUdIBgwJBVV95cUxNZjJnb2ZHb2Q2bTZwMjRqMHp5aHpuUkoxUjhpS3hrZzBBU3JzMUNxRXB4V1ZhOGpEeVIycEtqWEVOVm55SWxhX0g5N2JfckFiRGQyQ25lUXpYNERDbFZxUGUzX1hMa0FNOWdnanBmcnBxaUFCSVFha2pCM01FZ3R1QmkxRmc5TzRDU195cWtKU0VaZTRSazhiSUVNNDN5UlZvVmVpYWItLS1KWUpzZzE3SWZOZWdSQnVvTE9vVjcwWS1vWUhTbXpPbW91TXVQRWFXTC1PU3RYQkZabHpXcWRMRFpsNXpLdzFvcjJOak1VMlgtTkFHUE9UTGZGVjYxUWVVMzdz",
+    "source": "Bintang Tenggara",
+    "pub_date": "2026-12-24T07:15:00+07:00",
+    "desc": "Wakil Ketua DPRD Jatim Deni Wicaksono Soroti Penurunan Dana Desa, Pembangunan di 7.721 Desa Terancam Terbatas - Bintang Tenggara&nbsp;&nbsp;Bintang Tenggara",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "f486630cce2f",
     "title": "Bimtek Untuk Tingkatkan SDM Pengelola BumDes - Pemkab Bojonegoro",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNPdGx3U1V6ZkZ4eGdhTXAxdk5laFJzeTJSVldsMnhnbmlhdXlyNGhuMTluTk1qUHJVTWhHaHVUVGJSVjBCWjBVa1k0cHVNa3NoR3dXblB2eVh2MUZDSnRpVWNOSjhEWjNGbEdXdlRaOHZLWXZ0cDMxTXh0c1c5Z3NNczVZdw",
@@ -3245,6 +3258,19 @@
     "desc": "BPH Migas Siapkan Pasokan Energi Selama Nataru, Distribusi BBM Jangkau Wilayah 3T&nbsp;&nbsp;Liputan6.com",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c8b5a9b565bd",
+    "title": "Mendes PDT Ajak Semua Pihak Kompak Sukseskan Kopdes Merah Putih - Tribratanews",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2Zkam1pQTBOcjd4WHJ3dGNDV0Z3aDZXVkhHOWlDamRNZGk2N0hRZ0hNZGR2TEZyNEl6Tmp4czZQR3lPN1F4QzdTdGRLRFhNVVl1UUpSdlBCT2Z6TWJtMkh1TEF6Qmh2dFpUcGQxQnduUFhyZ3NSS2pTd3lxWWk2Y0tvcTEwU2FjSlFnRTQzdWpLdkpyQUs0QUdGdkdJYURqWTQ3dlFqaw",
+    "source": "Tribratanews",
+    "pub_date": "2026-12-20T09:36:36+07:00",
+    "desc": "Mendes PDT Ajak Semua Pihak Kompak Sukseskan Kopdes Merah Putih&nbsp;&nbsp;Tribratanews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -133154,6 +133180,19 @@
     "desc": "Mantan Kades di Kotawaringin Timur Ditahan, Korupsi Dana Desa Rp 387 Juta&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "bd8ff4c882f3",
+    "title": "Foto : Mendes Yandri Pastikan Tindak Tegas Kades yang Selewengkan Dana Desa Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNazd1WDJsRzlERmF2OVZWbnMzaWVQOUhfNVpNYU8ySWdHUUk5emQ3UUpxQ3BaV3pBSVQ0ZE53bGJYY1pUMF85V0hRc1VsaGpMMnlUX3hFSFI1cFNyVjFnay1EWXpjOGM0ZkprVVQwLTgxdUlIQkQwQlA0S3Y2WEdqLVJXeHlFZDduSnRSQXNOUzNJY1VBZTNDMWtxWlBQQjNqYUNXbDdQM0x3U1JZNEFGYW9GNHR6Wi1kWHZLYW5rUHpOYUdieVZaNg",
+    "source": "Kompas.com",
+    "pub_date": "2025-02-05T15:00:00+07:00",
+    "desc": "Foto : Mendes Yandri Pastikan Tindak Tegas Kades yang Selewengkan Dana Desa Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
