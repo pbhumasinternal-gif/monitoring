@@ -1,5 +1,18 @@
 [
   {
+    "id": "d8cd371e1ef0",
+    "title": "Bantah Keras Tuduhan Selewengkan Dana Desa, Kades Tirta Mulya Supriyanto: Dana Gak Cair, Saya Rogoh Uang Pribadi Demi Masyarakat - Newsikal",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMmUyUVpUNHJLOXhUem1JbXhlWWdxVG4tNWtDNnUwRm90RUJSYU9IeEJEU0tBWGNwbjdUMHU3UDA1dWlNYlJrUmRfTkxldVkwM2QwbTBqZ0I1R1A1QVJpREJxeTZkUURVQms2emRtdlZCR0tKSHo0M3p1eGFXWjV5Y1NENkpQcE1ZbnZ0RXUwdmlRYi05eDhMbEVac0E0SFgzQmpQVW4wSHp0di1qTWJxemYzVXdGVVBiTmpMbUJNNE1BR3lNNzNDNFNXNTR5c2tSQ3lndWZHNEdDdnJZNUo4cUozdjk",
+    "source": "Newsikal",
+    "pub_date": "2026-12-25T15:35:33+07:00",
+    "desc": "Bantah Keras Tuduhan Selewengkan Dana Desa, Kades Tirta Mulya Supriyanto: Dana Gak Cair, Saya Rogoh Uang Pribadi Demi Masyarakat&nbsp;&nbsp;Newsikal",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "d7f3446ff07b",
     "title": "Bunga Kopdes Merah Putih Rp13,4 Triliun Berisiko Preteli Dana Desa - kabarbisnis.com",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWJ0X0NRQzVyZEZEa0NkUFlDWDIwWkptcWlqSG9QdHdacXd2cUF2VXJtUDJxWU95czBFMXN3eVdrYS1rRTcyWmQ0TWNzTm4weHJrQ2plY2lVSGstY3pOcUlnb0hFa2NjSlZfUWZNcFZBMDdiajZ0cUVpYlA2aUxGQW83ckJRUDRHVHd2bkJKeVgyekRDdGdrQlpSczd2N3hfM1hCakc2aElXY09Q",
@@ -127,6 +140,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "6b610630e632",
+    "title": "Prabowo tetapkan dokter spesialis di daerah tertinggal dapat tunjangan Rp30 juta",
+    "link": "https://sumsel.antaranews.com/berita/795513/prabowo-tetapkan-dokter-spesialis-di-daerah-tertinggal-dapat-tunjangan-rp30-juta",
+    "source": "ANTARA News Sumatera Selatan",
+    "pub_date": "2026-12-25T07:41:00+07:00",
+    "desc": "Presiden Prabowo Subianto menerbitkan Peraturan Presiden (Perpres) Nomor 81 Tahun 2025 tentang Tunjangan Khusus bagi Dokter Spesialis, Dokter Subspesialis, Dokter Gigi Spesialis ANTARA News sumsel 5 .",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
