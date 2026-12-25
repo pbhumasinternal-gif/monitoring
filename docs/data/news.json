@@ -1,5 +1,31 @@
 [
   {
+    "id": "1d768c1976d1",
+    "title": "Gubernur Khofifah, Menaker, Mendes PDT, dan Kapolri Luncurkan Program Poliran, Serap 11.828 Tenaga Kerja di Jatim - Lentera Today",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaEpNVEdta2hZNVpFS09qdFNWM051TnhCM3djc2JRUVVoU2hGLThCZElrVTNxZHNka2ItNF9LcWlWeGtHVUJUXzA1UWIwclBtblhQTlBEbzNnOHlXQWQtMDNNN003c250X09PMFlzVDkyczJZUnVqMW5ycElMalRHa2ZpZ24wRW11S0FoUnVFNzZzUDhNQk5WQUV6QVZuRlp2LXhOc3RRMHNaMHJxV0xqLUxGM0FsOUJhMFFiWmYtWHQwODBJT1EzRGVkRFNtZmZqUDVlNld5d1p6MmtnWjVhZW9WbW0",
+    "source": "Lentera Today",
+    "pub_date": "2026-12-25T21:28:10+07:00",
+    "desc": "Gubernur Khofifah, Menaker, Mendes PDT, dan Kapolri Luncurkan Program Poliran, Serap 11.828 Tenaga Kerja di Jatim&nbsp;&nbsp;Lentera Today",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9fb7061bda4e",
+    "title": "Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana desa 2026 - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFAya2lEX0lUUDE0dzZXcmtITHgzNlZCZ191OTNhMUtENEFUaUlTQjlNQUI4ZG1EWm5SQzFWQ2x4R0U2YzFmcXZhWDVVcEQ0Y2dVQS10cFJiYVFHSzVqa1UtRGtmQTBId0hmSXVJNWhwMk5UNDhjNXZGSnhuVmFyMTZfVm9JNFF2dUZWMHh6YkRTVEJKUmpuR3VZM0R3bjVDb2NEOXd1VmhZQ2Vm",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-25T20:20:33+07:00",
+    "desc": "Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana desa 2026&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "c424e593cf9a",
     "title": "Khofifah Bersama Menaker, Mendes PDT, dan Kapolri Luncurkan Program Poliran Ketahanan Pangan, Dorong Penyerapan Tenaga Kerja - Kabar Nusantara",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWh4aHFXeXBhSUdKY0ZKRkZmekl4eFhnVE9TeG13TG9XQjR3bGJRTFJDclhycm1MbnNzWlZRNnhIR3FYM014YWRQNzJrTVVoeElTUHk3dXM3ZDNXVzlWcFVKcjlIUXZ6S0lFb3dqOTJ2bWlNNFFZNUpZSlR0Yjh4OWVfa3QzRGM2NUdTU0Nn",
@@ -144464,6 +144490,19 @@
     "desc": "Dana Desa Diduga Mengalir ke KKB, Rekening 3 Kampung di Papua Barat Diblokir&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c43bd79f0d07",
+    "title": "BUMDes Kudus Curhat Modal-Lahan, Menteri Teten: Ada KUR - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWhwcm4yVGRFUUpzTUNFUjdVVTF5NFRIS250Y3hxM29QQmVlOUZmUE1kU0xGeXlLTFljYXAxMzJWMkMzbW1KeGlVZmo5WG5vU08zcWNka0psMWxNdEYybWxydHdZQm8xUGRaVjFXYmhvWTU4Nm5DQUpZRENLRFdKTG8wdTZxV2kwWTNIT01jbkJwOC16cDduN3JqaVVQU3BS0gGmAUFVX3lxTFBGLW9OUmhDRzF1MlRUd0RlYXhtek5rem5US285ME81ZGlDYVBBSERhUU9QTU5vdTBxVHVQR1ZycEI0a0k2TTBySjl0alBHS2tnS193UlFJRW9NYmxxTjd2akpqYzQ5NHFGdEhaV0Iyc2Z1YnYwUXdVckxIUUphWmF0TFF2UTF5enRkT05CVTFfTDVCR19VV3JOYWpENUtpUmd1SVRQRGc",
+    "source": "detikcom",
+    "pub_date": "2022-11-04T14:00:00+07:00",
+    "desc": "BUMDes Kudus Curhat Modal-Lahan, Menteri Teten: Ada KUR&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
