@@ -1,5 +1,18 @@
 [
   {
+    "id": "16397d6c0fa5",
+    "title": "Pemdes Pingkuk Gelar Musyawarah Pembahasan RAPBDes Tahun Anggaran 2027 - Sekilas Media -",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlVscEg5WHhVVmxnd1FENFlDb3V1YmRqTTEyZmtWVkNzZDlVUl9WYnZxU19DZGtnSEQ2aWRvaTQwdThfWTM4NWhaZUd4R2R0ZDNpWVdGaXlYZzlSMVJjb2lqQ3U0QWRGOGxmMTNLZ0ZMNUZ5ZUd4SUxuZnRMVS1zTDRWQ25GT2tQTjVSaVg4UmNwaTVJR3Q0MFpZUkx2V1hzai1ZekxMaw",
+    "source": "Sekilas Media -",
+    "pub_date": "2026-12-25T10:37:14+07:00",
+    "desc": "Pemdes Pingkuk Gelar Musyawarah Pembahasan RAPBDes Tahun Anggaran 2027&nbsp;&nbsp;Sekilas Media -",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "646616f838b2",
     "title": "Perkuat Layanan Kesehatan Hingga Wilayah 3T, Gubernur Sulteng Serahkan 44 Ambulans dan Bansos - SultengTerkini",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWUJqckVlZGtEcDh4Vl9oSE5kZmVXMEpUUlhBSHdEYUM5RVNUTzFTU1FOMlVKaVBRVlBCRF9IWDRtUHVkQThqdHRQNml0YWlGN0l0bFp1XzJzQkpkdUc4Tk9Wbkg5R2g0b0w5RHJxbnZTVkYxSmhRNWw5T3pwNzA3bTdTVmwzWE5heTNtaGU1MVNGSmFsWGpJUEZBY3ltWXd6VjUxLVZnczBuN0p6dzAxV1FSalZhNUtITnlRYXBnNVQ0V2liSy0tU2tR",
@@ -141,6 +154,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8b086eea949c",
+    "title": "Tata Pelaporan Keuangan BUMDes Belum Optimal",
+    "link": "https://radarmadura.jawapos.com/sampang/2612250011/tata-pelaporan-keuangan-bumdes-belum-optimal",
+    "source": "Radar Madura",
+    "pub_date": "2026-12-24T19:51:00+07:00",
+    "desc": "Inspektur Inspektorat Ariwibowo Sulistyo menyatakan, inspektorat telah mengantongi data tentang pemerintah desa yang pelaporannya dinilai berpotensi bermasalah. Terutama dalam pengadaan hewan ternak.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -4,
+    "sentiment_tag": "Kendala Infrastruktur & Layanan"
   },
   {
     "id": "d38508e1a8b0",
