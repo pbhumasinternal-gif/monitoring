@@ -91,6 +91,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "d8368e6f40d3",
+    "title": "Dorong kemandirian pangan, BUMDes Tandang Jaya di Sumedang garap pertanian dan budidaya lele",
+    "link": "https://www.msn.com/id-id/ekonomi/umum/dorong-kemandirian-pangan-bumdes-tandang-jaya-di-sumedang-garap-pertanian-dan-budidaya-lele/ar-AA2kn6XI",
+    "source": "Kabar Priangan on MSN",
+    "pub_date": "2026-12-26T09:09:54+07:00",
+    "desc": "Salah satu BUMDes Tandang Jaya melakukan dengan menebar 10.000 benih ikan lele untuk meningkatkan potensi ekonomi desa.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "f7d07bcaf158",
     "title": "Gubernur Khofifah Menaker Mendes Pdt Dan Kapolri Luncurkan Program Poliran Ketahanan Pangan Dorong Penyerapan Tenaga Kerja - Detak.co",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYXhYY0NjcTR1dXVzVDFWRUxvUk4xNF90VFgxRVR6RkZuZWNqRGhqQXhUN0NvellKNGh5bGhQQlNnQTZpUFNWT1BhZl9lbGxaOUZJRXJaRDh1OTVCVnJSTjdBU3NjUC1kWUhfLVY3cExySzdRMGdxaEExNUFsd00xS3FJZEFfRHdGR2ZhbnZhSmZHOGkyRGtEeFNmNUJZdlRfTk9zdHdCcjdVRTFmZHBWd1hHRVpjUlVaclRSVjF6QmVsTkUzQmttU1U3b0pQVHhwbk5kcHFXNHBPN0Q1NGpTTDdzLVotWXdKYUlmT1dDVQ",
@@ -137611,6 +137624,19 @@
     "source": "Kompas.com",
     "pub_date": "2024-09-18T14:00:00+07:00",
     "desc": "Berita Terkini Harian Korupsi Dana Desa Di Tulungagung Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "566df1c6a4b3",
+    "title": "Berita Terkini Harian Kades Korupsi Dana Desa Di Tulungagung Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hSXo4ZFg5T2lnVl9IdjJSM0YtRTJzNmp0YkM5ZUwwUjFqQ0RvSHNtbW1KVEtfRDB1TWVXdTh4cDNyYjFwb3ZLQjBzZkZWeDNiUk1aNUFSZVlLVUN5NHo2c2hvU3FkWnJqcG5RNkJVWE8xMmc",
+    "source": "Kompas.com",
+    "pub_date": "2024-09-18T14:00:00+07:00",
+    "desc": "Berita Terkini Harian Kades Korupsi Dana Desa Di Tulungagung Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "negatif",
