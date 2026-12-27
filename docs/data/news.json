@@ -1,5 +1,18 @@
 [
   {
+    "id": "f1ae6e5a3d7e",
+    "title": "Kopdes Pakai Dana Desa, Waka Komisi VI DPR: KDMP Harus Berhasil - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNFVCV2VLbTBmSm5UWTZxeU8yd19WM09yWnJaVVFvOVlZOWhtZjVjRjRjbTNCMkdSSi04dU1YNkJuRktxN1FKQ3piOFZjSE95RDg2LVRncTV0QWtyWHJHUE5SMzJqMTNkbmM5LUVfZ2ZCd25Ea2V1YUtuNHVxY01sWmtRVDVTSEtSY0M1NkpmS3FoZG9lM094OEQwR1BEcVJpb0pDM1AzNW9VZTlKT21LUHVmeHFxcjNtUV9RYklWY0J1Z2JOQXRaZ1F5djBPa3NvNTJn",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-27T13:05:00+07:00",
+    "desc": "Kopdes Pakai Dana Desa, Waka Komisi VI DPR: KDMP Harus Berhasil&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
     "id": "0e8a1ecf5215",
     "title": "Bantuan Pemprov Banten Perkuat BUMDes dan Infrastruktur Desa Ciseuat Jaya - tangselpos.id",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcnNqSk1leDZPNDh2S2M3c0YzaWVFek9sWXNraUhJRWhCUzZMcGlPblFGQmZHa0syR1J1Z0J6Mks4NVozX3RSMU0wSWZONmlCVF9wd3VTU1dSazVLb0RnaUxYc2lsMGJ1akhpZVZhZno1SUR6WU9uNlFvUWRhS3BaRmhTNnlOZHJNT3pJektCNHd2UmItN0s4NC15ZkNQZ0FxTVEzczdwWlFTQzlD",
@@ -65,12 +78,38 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "b6936de7b317",
+    "title": "Mahasiswa KKN Untag Surabaya Susun Buku Profil Bumdes Desa Randuboto",
+    "link": "https://www.kompasiana.com/neyshaozora3902/6b30ab55ed64153a994bf4c1/mahasiswa-kkn-untag-surabaya-susun-buku-profil-bumdes-desa-randuboto",
+    "source": "Kompasiana",
+    "pub_date": "2026-12-26T22:09:00+07:00",
+    "desc": "Mahasiswa KKN Untag Surabaya hadirkan Buku Profil Desa Randuboto, mengangkat potensi BUMDes sebagai media informasi, dokumentasi, dan pengenalan poten ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "209fdac61050",
     "title": "BUMDes Tiron Madiun kembangkan wisata edukasi petik melon - Antara News jatim",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSDItLUNyYTRfNWZaU3hWVW1TTVd0R1RPMHBYcDYxc2ZWR0hyLU1PbE5WSEk3YnFkMW5MdVdsVE05Q0FicFh6Q1hHbG5ZX1I0MGNQT1VVTnFGdTBLRU5ETHlRRURDeEZhczVXVUV4NE03NW5DSGhjbzgxb05pNFBjQVVjUjR0MXhRWVZVU2NzYmtBZ1NRbF9JcmF5X3gxMktqWXRv0gGoAUFVX3lxTFBYWURYTk9kQkVZMFdlVW5QR1psblRma01odkNIbkJpa1J3aGV0N2pSYTA2eVR0SDdqUVNoSFVJRF8tWU14R1hfLUp1d2c0OE54VXlWQ0lXSml1cTNWN3VGSTcxR3lKc2QyX1p2Y0xEZnV3YXhMZ19oQV9PY2NWQ1NxSG8yWDNtTFBZcXBrQnBzODJGb0Q1eFlCRG84RWg3LUlJbFhFeFN6bw",
     "source": "Antara News jatim",
     "pub_date": "2026-12-26T21:59:49+07:00",
     "desc": "BUMDes Tiron Madiun kembangkan wisata edukasi petik melon&nbsp;&nbsp;Antara News jatim",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "85d657a4087f",
+    "title": "Cara Mahasiswa Untag Merangkum Wajah BUMDes Randuboto",
+    "link": "https://www.kompasiana.com/hizkyaintanlatupeirissa6232/6b30a66934777c1ca2176109/cara-mahasiswa-untag-merangkum-wajah-bumdes-randuboto",
+    "source": "Kompasiana",
+    "pub_date": "2026-12-26T21:47:00+07:00",
+    "desc": "Mengelola Badan Usaha Milik Desa (BUMDes) tidak cukup hanya dengan menjalankan operasional harian. Di era keterbukaan informasi dan kolaborasi lintas sektor, kejelasan identitas kelembagaan sering men ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
