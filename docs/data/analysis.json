@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27 13:34 WIB",
+  "last_updated": "2026-12-27 14:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2160,
-  "dominant_topic": "Dana Desa (1099 berita), BUM Desa (434 berita), Kemendesa PDT (373 berita), Daerah Tertinggal (254 berita)",
+  "total_checked": 2158,
+  "dominant_topic": "Dana Desa (1099 berita), BUM Desa (434 berita), Kemendesa PDT (373 berita), Daerah Tertinggal (252 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -22,13 +22,13 @@
         "title": "Kumpulan Berita Judol Dana Desa - ANTARA News Sultra",
         "source": "ANTARA News Sultra",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kumpulan Berita Judol Dana Desa&nbsp;&nbsp;ANTARA News Sultra..."
       },
       {
         "title": "Kumpulan Berita Dugaan Korupsi Dana Desa - ANTARA News Sulteng",
         "source": "ANTARA News Sulteng",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kumpulan Berita Dugaan Korupsi Dana Desa&nbsp;&nbsp;ANTARA News Sulteng..."
       },
       {
         "title": "Tata Pelaporan Keuangan BUMDes Belum Optimal",
@@ -46,19 +46,19 @@
         "title": "Dituding Korupsi Dana Desa, Dua Pj Kades Tirta Makmur dan Kades Tirta Mulya Buka Suara Bantah Tuduhan : Itu Tidak Benar Kami Siap Diklarifikasi Kejaksaan - reaksi media",
         "source": "reaksi media",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Dituding Korupsi Dana Desa, Dua Pj Kades Tirta Makmur dan Kades Tirta Mulya Buka Suara Bantah Tuduhan : Itu Tidak Benar Kami Siap Diklarifikasi Kejaksaan&nbsp;&nbsp;reaksi media..."
       },
       {
         "title": "Dana Desa Pekon Margakaya 2024–2026 Jadi Sorotan, Anggaran Pemeliharaan Balai Pekon dan Baliho Dipertanyakan - Detik Kasus",
         "source": "Detik Kasus",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Dana Desa Pekon Margakaya 2024–2026 Jadi Sorotan, Anggaran Pemeliharaan Balai Pekon dan Baliho Dipertanyakan&nbsp;&nbsp;Detik Kasus..."
       },
       {
         "title": "Sidang Vonis Arbain Ditunda Tiga Pekan, Perkara Korupsi Dana Desa Pulau Medang - Tribunbatam.id",
         "source": "Tribunbatam.id",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02207, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Sidang Vonis Arbain Ditunda Tiga Pekan, Perkara Korupsi Dana Desa Pulau Medang&nbsp;&nbsp;Tribunbatam.id..."
       }
     ]
   },
@@ -105,7 +105,7 @@
         "title": "Menkop Apresiasi KDMP Je'netallasa Jadi Contoh Koperasi Desa Mandiri",
         "source": "detikcom",
         "topic": "Kemendesa PDT",
-        "core_achieve": "Menkop Ferry Juliantono apresiasi Koperasi Desa Merah Putih Je'netallasa yang mandiri. Koperasi ini terus berkembang meski belum memiliki bangunan fisik...."
+        "core_achieve": "Menkop Puji KDMP Je'netallasa Jadi Contoh Koperasi Desa Mandiri di Gowa {\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[\n    {\n        \"@type\": \"ListItem\",\n        \"positi..."
       },
       {
         "title": "Gubernur Khofifah Menaker Mendes Pdt Dan Kapolri Luncurkan Program Poliran Ketahanan Pangan Dorong Penyerapan Tenaga Kerja - Detak.co",
