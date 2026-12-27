@@ -39,6 +39,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "e773efec2d78",
+    "title": "Kumpulan Berita Menteri Desa Pembangunan Dari Dana Desa Tak Boleh Dikontrakan - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMVkyZDN5WU1meE9XMW1JZzJEaEt1cnZTcGpTUlBRUHhocExGZ242LU9RS1UyLVBIcnNlb3N6TXJJWnVfNTJYVElRZHhjUFVJWk1ReFFvUFpmc1NITFN4WWpGMHpGb0pkb3N1ZUVOZ0JTNXF5VTdRMHhzZFB1MmZySlVlNHptSlZzZE8zWng2SmZwdzRUVVVaSnNVVU5IZw",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-27T09:22:20+07:00",
+    "desc": "Kumpulan Berita Menteri Desa Pembangunan Dari Dana Desa Tak Boleh Dikontrakan&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b41ded1f6473",
     "title": "Kepala BGN: 1.500 Dapur MBG Baru Beroperasi Awal 2027, Prioritas Wilayah 3T dan Pesantren - BULIR.ID",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzRRWU5KUjJPQVNHejlFX25ieGxFUl9tV01SbTFqam02M2FodnlSVFB3NGZmNVNhTjIwb1QyUDJ3Wk4wRjFCTW9YVVRuWUdJNDJNaElWT2I3Ny01TnJLQS1LR2pxVDNOLXlLcmV2VjUyR2NVZFZORUVYMGd2aFB0X010R2ZMOFZKS2JTRTBtQnJMT0FVcEVtdnBCVXptMW1OOVZkbG9VQ2U",
@@ -120960,6 +120973,19 @@
     "desc": "Menteri Desa luruskan isu pemotongan alokasi Dana Desa&nbsp;&nbsp;ANTARA News Yogyakarta",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f0de1031eebb",
+    "title": "Mendes minta kepala daerah identifikasi potensi desa",
+    "link": "https://sumbar.antaranews.com/berita/757881/mendes-minta-kepala-daerah-identifikasi-potensi-desa",
+    "source": "ANTARA Sumatera Barat",
+    "pub_date": "2026-04-16T15:20:00+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto meminta setiap kepala daerah agar cermat dalam mengidentifikasi potensi wilayahnya. Mendes Yandri, ANTARA News sumbar 21 ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
