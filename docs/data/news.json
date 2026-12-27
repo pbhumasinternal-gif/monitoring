@@ -1,5 +1,18 @@
 [
   {
+    "id": "e658c0cdfd0f",
+    "title": "Bantuan Keuangan Pemprov Banten Perkuat BUMDes dan Infrastruktur Desa Ciseuat Jaya Serang - Pemerintah Provinsi Banten",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0VJUUp5dVFMc1lsN2VFcG1oVVotZGM5ckhELTF3THgtWGR1a1lQb2JoT2h2WnRJclhQN2YtV3J1MWxPTEN1Zjh6OVBaY01wNFlESUNhSDhnYjVhbHpDamx2V192QnJ3aXhleGU4RDRyWU02aVBkSTFrellCM3B2OXlZUFR0VHhRS3ljYm1ra0hyX3Z5NlFWemdZNV82di1pUjNQcy1fSUJFdlFFckhGYUMzbk9GQ05jQjJvckNn",
+    "source": "Pemerintah Provinsi Banten",
+    "pub_date": "2026-12-27T11:39:38+07:00",
+    "desc": "Bantuan Keuangan Pemprov Banten Perkuat BUMDes dan Infrastruktur Desa Ciseuat Jaya Serang&nbsp;&nbsp;Pemerintah Provinsi Banten",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "122efadd4758",
     "title": "1.500 SPPG Baru Diaktifkan usai Libur Sekolah, BGN Prioritaskan Wilayah 3T - Espos.id",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXd6V1FBYjhyMEVnUURxUlZ1M1BGd0hWV3Z3QTVnZWZ4dXBOS1ZFSHdCNFBORTNEbXBlUG1YSHZ3VnA5VGRZeWc5TGtpTFUwMDc0cDlsRFJHVjVzQUVHZ1BOTlhtSlU2c2hnUnQwVzI0NFlUbHRmUGJzQ2lpTTZvNUZPRU9HTEp1VlJUczdudGZEaUN1QkF4NEdvZThRV2doLUtCWQ",
@@ -47,6 +60,19 @@
     "desc": "Awal 2027, 1.500 Dapur MBG Baru Beroperasi di Wilayah 3T dan Pesantren&nbsp;&nbsp;TIMES Indonesia",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b3842d8e589b",
+    "title": "Mengapa Dokumentasi dan Tata Kelola Jadi Kunci Hidup-Matinya BUMDes?",
+    "link": "https://www.kompasiana.com/hizkyaintanlatupeirissa6232/6b3093f2ed641571a14c34f1/mengapa-dokumentasi-dan-tata-kelola-jadi-kunci-hidup-matinya-bumdes",
+    "source": "Kompasiana",
+    "pub_date": "2026-12-26T20:28:00+07:00",
+    "desc": "Sering kali kita mendengar jargon bahwa masa depan ekonomi Indonesia berada di desa. Anggaran digelontorkan, potensi lokal dielu-elukan, dan Badan Usaha Milik Desa ( BUMDes) didirikan di berbagai penj ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -135419,6 +135445,19 @@
     "sentiment": "positif",
     "sentiment_score": 2,
     "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
+    "id": "6c0566e80931",
+    "title": "Cek Fakta Sepekan: Cara Deteksi Uang Palsu | Prabowo Miskinkan Koruptor Dana Desa - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdWbElHZ1dfX1hJVDRTVWl6RE5HQk9wRkoyc2NCOUluYlhINy1SY0Nub1VwcVhoMHN5NHpUd2ttRmJvejMzRkZwa3h5QkQyRTRWbk5zX21qVXBpOGJoLUNQejJCWFZMaEVqajVkVHlteWo0Mk1CRF96dWZCVGpMb01nWHRweDk3dDR2cTQ1OHNCdlhFWjRLUFNXV0o2WHY5NXlINnRheUpUb3Bud3hEUnplUS1CN3FwTmpuQmxRcXRJQVV0eXEwVTNLVl9Jano3aVE",
+    "source": "Kompas.com",
+    "pub_date": "2024-12-30T15:00:00+07:00",
+    "desc": "Cek Fakta Sepekan: Cara Deteksi Uang Palsu | Prabowo Miskinkan Koruptor Dana Desa&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "20f236d247cb",
