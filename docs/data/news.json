@@ -1,5 +1,18 @@
 [
   {
+    "id": "7fac786b21ef",
+    "title": "Polres Sigi tangani dugaan korupsi dana desa dengan kerugian Rp540 juta - ANTARA News Sulteng",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnZXdmhmRHpFYzJ4WVRUNnBLWFU3NlBvYmR1MS1Xd1dIV3JrbE9MOTA1N0sxUnI5ODlmUHdnTE5WWlBaUDJLMzNNdDRXbENPWXlCTTJQd1JBSi1URzI0czFmS2hsSjNlVU81T3BBOFNRdXZmbzJ1V1lsemFsVjAtYnJIUXJ1ZGV2aW42ZjF0S29oQmYwdXNsSkFOekF6SWNXRTNLc2VaZDZhSHpZcldPbmdIaV9CZk0",
+    "source": "ANTARA News Sulteng",
+    "pub_date": "2026-12-28T12:55:43+07:00",
+    "desc": "Polres Sigi tangani dugaan korupsi dana desa dengan kerugian Rp540 juta&nbsp;&nbsp;ANTARA News Sulteng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "04351031e144",
     "title": "Kejari Kabupaten Blitar Naikkan Kasus Dugaan Korupsi BUMDes Ngedirenggo ke Penyidikan - Serayu Nusantara",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXhqTEFMOGVIRF9Ja0VJUDBncldGQ21NTUF3NWlVcTNJcHhUc0paX3ZoZko0eEVGNzc4UFhMOGhLWm40VllnY2hPWEVOQWFyMFgwc3BxeUZ2OTF2N1JsckRTbEk4amVvTUU3MWE5RGJtOVBuMjE2RFJKMmVVakVfN24zT1ZiMkZWbjVtTkh6WHVBdHp2dG9ib0JvdjJUblp2Z2R5clljLUVpV1I0Tl9WS3ZZQm0",
@@ -310,6 +323,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "27de1b9a7f53",
+    "title": "Kejari Blitar Naikkan Status Dugaan Korupsi BUMDes Ngedirenggo ke Penyidikan",
+    "link": "https://beritajatim.com/kejari-blitar-naikkan-status-dugaan-korupsi-bumdes-ngedirenggo-ke-penyidikan",
+    "source": "beritajatim.com",
+    "pub_date": "2026-12-27T18:33:00+07:00",
+    "desc": "Kejari Blitar menaikkan dugaan korupsi BUMDes Ngedirenggo ke penyidikan karena meyakini ada unsur tindak pidana. Tersangka belum diumumkan.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "e17d987103fa",
@@ -128633,6 +128659,19 @@
     "sentiment": "negatif",
     "sentiment_score": -7,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "70e97eb7c525",
+    "title": "Purbaya Bakal Revisi PMK, Dana Desa Rp 40 Triliun untuk Kopdes Merah Putih - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU3dobHdxcXlVbWVpT09rbDJydG1HcXZqczA3S3FaQ3FDMENDNG1KWEFZcGNNUGcxYVlFU1lwc3Z2UGZCOWZSeDFtT1FBYmNqMURObmVOeEV3SmxEc01xalFPQWlPUWJ0VnFXZ3RVYUNKekdHdEg1cjNucDctb3d0TnJXQ2tYbW9Yc1VKWWkxcElNZVRPbS1KWTgyVXBRek9XQUo3cVlIVHBYS0ROa0tpbW5UX0w3alJWaUR4RGZNeVdwQQ",
+    "source": "Kompas.com",
+    "pub_date": "2025-11-15T15:00:00+07:00",
+    "desc": "Purbaya Bakal Revisi PMK, Dana Desa Rp 40 Triliun untuk Kopdes Merah Putih&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "88066531ac2d",
