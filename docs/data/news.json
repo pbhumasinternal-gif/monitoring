@@ -416,6 +416,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "aadf54391a8f",
+    "title": "Kumpulan Berita bpd diminta bantu percepatan pencairan dana desa - ANTARA News kalbar",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3prTmhyVEJSQzlrMWhHWEVKazNmREUyOHNYazlEMlRoN29Gbm1yRU1nMmp2UlhJMGZoSF9iODE1ZU5DcjNoVE5mLVBaY1BmaXdqZUF2SkU1RHFUUkNhRE9TNERRZU5DNWxmRWk3V1F0Vk9BTnpJQlplWlNweTFmaTlfY050Z0dwbWc",
+    "source": "ANTARA News kalbar",
+    "pub_date": "2026-12-28T13:20:15+07:00",
+    "desc": "Kumpulan Berita bpd diminta bantu percepatan pencairan dana desa&nbsp;&nbsp;ANTARA News kalbar",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "74afe8440f97",
     "title": "Kumpulan Berita Dana Desa Soulowe - ANTARA News Sulteng",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CU1JVVmxWbUVFOENtdVNIYVJHZDRqZ3Y5Y09YQTZHbUMtWTFKSU5YYkRNTXV4TUJkcVpUc2k0VHMyNWQ5QzNKYjljY0RmUWxIWGk3QkpCWllXY19zeWdJbXB3",
@@ -3646,6 +3659,19 @@
     "source": "kontan.co.id",
     "pub_date": "2026-12-22T11:40:15+07:00",
     "desc": "Dana Desa Naik Jadi Rp 77 Triliun pada 2027, Rp 51 Triliun untuk KDKMP&nbsp;&nbsp;kontan.co.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "bf84b61d379a",
+    "title": "Kumpulan Berita Penyalahgunaan Dana Desa - ANTARA News Sulteng",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42SHJDS01aUzBPVGYwWmctN18xR3htQ2ZJcXBialp6TjE4YTJhdzhhQ0FIZE1rZzAwX01xaEhqYmlXRkJ3WXNBenlEM0xsbkpPMTdrRlo1aUNBU05VSHVCRU1NLUhZRlpoNUtyQkdfaw",
+    "source": "ANTARA News Sulteng",
+    "pub_date": "2026-12-22T11:32:59+07:00",
+    "desc": "Kumpulan Berita Penyalahgunaan Dana Desa&nbsp;&nbsp;ANTARA News Sulteng",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -132585,6 +132611,19 @@
     "sentiment": "netral",
     "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2e1bdb072a20",
+    "title": "Kejari SBB ungkap indikasi korupsi dana desa Hatunuru 2023 - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeWszbjF5WlFsSEFZbnBMZE9pMEZMa2tzSG9LeWdKR1pTVWwzck5DS2NCMjJ6THRFaktiTWRfNDlHTDdITjhQbUFWZlJzelBtcjZpSzBoOFlHVEU0cHhvby1oRVhJclc5TnQwN3FySzE5aVJfanMxVjhoU3dtWEsyaXJvN3haS2g3eVF0Vi1fYnBPOEQ3aXNDbVY4TDNDOFBsa1hFeEJUd2dqVENzVy1j0gGoAUFVX3lxTFBCTExCYTczY2xhVWV0SmJhLXJpYjZQaG1zUUhrdnRqaV9CQjhOelIzWGJWeTltT1VNX0ZCaHBmSXBzSWtKMHluVEZVd2ZfekJ1aVk4TF9WOEMyNWdsdzZvSmk3Njd2cEhST3p6eUJnb1FHWEY2ZFBmb1NjSDZkcmFSVGZ6NlpDSDB2ZGoyVjdnODdRdXI2OF9mZlVTSWJHMTU0Z2JTdXpEUQ",
+    "source": "ANTARA News",
+    "pub_date": "2025-07-17T14:00:00+07:00",
+    "desc": "Kejari SBB ungkap indikasi korupsi dana desa Hatunuru 2023&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "a756ea59a5f9",
