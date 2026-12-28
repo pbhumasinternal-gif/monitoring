@@ -13,6 +13,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "718a2e52a871",
+    "title": "Kumpulan Berita kasus dana desa di nagan raya - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XUG9xOEZiYkhZZHZ4TmdWR2hwSG5BUDVuZXJUMEFhakIyUjQxZ1YxVHNCbWdfeGxsT21FSVJWeFVUN1ZmRmNjLVBwY2NPNG84SkpKZGhWTUZROFZDYU8yQUF2Q1ZSUm5HZWVJcWVqbjc",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-29T01:12:13+07:00",
+    "desc": "Kumpulan Berita kasus dana desa di nagan raya&nbsp;&nbsp;ANTARA News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4785f30f8c58",
     "title": "Wamendes Riza Patria Tekankan Peran Pendamping Desa Kawal Program Prabowo",
     "link": "https://news.detik.com/berita/d-8817610/wamendes-riza-patria-tekankan-peran-pendamping-desa-kawal-program-prabowo",
@@ -169,6 +182,19 @@
     "sentiment_tag": "Mitigasi & Pengawasan"
   },
   {
+    "id": "20a6104fba23",
+    "title": "Kumpulan Berita Dana Desa Di Kudus - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jRXhKdzNPeUhCcjhyeHhNYVY4ajFnRmxNUzJRcVJMQ0RxQm92bGRSUE1sU3ZOYzQxUEYzZlBHbFVFc25ZN3YwRnhxeE9xOTA0QjVIbWFyTHd4d3RnX2g2U3JIM0w",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-28T19:49:03+07:00",
+    "desc": "Kumpulan Berita Dana Desa Di Kudus&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "30458506afa1",
     "title": "BGN prioritaskan pemerataan MBG di wilayah 3T Sumatera Selatan - Elshinta",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV3YwVG1teGpMUDhITmJCZUl3WTE3NzVkWHl0Rm56TGJCUWg0d0tWQ2k4YmlBRFNlXy13NURteGphZy1VWmlCSi02Q3R4bW9hdFcyOXE4SWQyWnNaVlNZdWFjU1cxcFM0ZDF4MHRaZ2RjdmJSdlItek4weFczRFYwdnhiMGhvRVlHNHZTLWozY1VkREVTU0ZjN3EyYUdYLTVjUHA3YW9kMEhldlZJSzBuc1Nn",
@@ -310,6 +336,19 @@
     "sentiment": "netral",
     "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8c51dc68aacf",
+    "title": "Korupsi Dana Desa Kwadungan Ngawi, Kades dan Mantan Bendahara Ditetapkan Jadi Tersangka - JTV Bojonegoro",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMk54NS10MlE2RTVfYUZIU2pxaTlVWmMxS1RiUUQ1ZjBHeEhJWExkRWhrN3dqVXRFcUx5bTRrTVViUFlhOUFPVnpfeFJlSEcwYzF1XzFhbXpPVUd3VXljWW1DdmR1NlhTS0hsUDlsZTNXcG9jRzRSZ1pWcmRyMkJESkE3R25pRktITnc",
+    "source": "JTV Bojonegoro",
+    "pub_date": "2026-12-28T16:36:29+07:00",
+    "desc": "Korupsi Dana Desa Kwadungan Ngawi, Kades dan Mantan Bendahara Ditetapkan Jadi Tersangka&nbsp;&nbsp;JTV Bojonegoro",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -14,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "d736b5cfd3e6",
@@ -2920,6 +2959,19 @@
     "desc": "CIREBON--- Perayaan Hajat Bumi Desa Plumbon, Kecamatan Plumbon, Kabupaten Cirebon, Jawa Barat, menjadi momentum bagi Badan Usaha Milik Desa (BUMDes) Surapekerjan untuk memperkenalkan unit usaha ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "fe5220b5a071",
+    "title": "MBG Masuk Wilayah 3T, Zulhas Tegaskan Standar Gizi Tak Boleh Dikurangi - bataviapos.id",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnROUWdTVmcxdmlkcUN3Zzk3M0dpY1FHNTlnUmFmVTJ3eVVaeVdwMjUtSkN5c05RYmJ1WDM4NzJoRXlYYWhxUXBzTnRNa21PSXRJM3NxcEJNT3M2Z2hKdkpSWGIxX0xrUHdzWkJsdmlDMWtqMF91MUh6OTNkeENuOE1XTnRlUzQzME9ERXFVRTMzYy1CQThienQ1ZVNOT0s2c3dTYWhFa2J0cGRXZ2tr",
+    "source": "bataviapos.id",
+    "pub_date": "2026-12-23T01:45:23+07:00",
+    "desc": "MBG Masuk Wilayah 3T, Zulhas Tegaskan Standar Gizi Tak Boleh Dikurangi&nbsp;&nbsp;bataviapos.id",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
