@@ -1,5 +1,18 @@
 [
   {
+    "id": "6c2f0d3622aa",
+    "title": "Wamendes sebut pendamping desa berperan penting sukseskan program prioritas - ANTARA News Megapolitan",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3JUa1pXbEdpRG4zM0tqay02NzB3cGtYWHJ1R1NtRF9RMTQ4QV9CSHVQQS1jaEZUcHB6Vy10Yl9XWTNnWlZmUkEyYkVMVzUxYmdBVHl6LVBfcGkxdFJ0dnBTYnEwYjdfR0dmMGU5MHc5UTl6NDBjT3JQajNXX0kzX1ZVcG5qTkRQdU5lQ19nQWxpQ2hTRFZ3UjMyY2kwMDBkdzZRRWdNWVBzQVp0R1RTUmpjOVRWcjk0NnpwQjhhM25qd9IBxwFBVV95cUxQS05BbjBuek9wX1EtNzk4V0pib1dnWjZlSEE2bXVrQ21fVFllOEQ3aE9kS2wyemhPMVd0T2YyYWl4alhMSXJmc21SYVBrYXBJYU4yV0ZSNUNWNkdCODFYd2JSYVdRWGwxUGhyLUNBNTZCamEtQndFcmJZaEVyMElMd1ZlN3M2UXdCbFZaNU0xWEExSUZmUG1JZWQ4S3RtWlo0UjMxWDlINWxTZkdwU1gtTFFTaW9jM0RnQXAtc2pEZVBYSkpjaVFR",
+    "source": "ANTARA News Megapolitan",
+    "pub_date": "2026-12-28T22:13:23+07:00",
+    "desc": "Wamendes sebut pendamping desa berperan penting sukseskan program prioritas&nbsp;&nbsp;ANTARA News Megapolitan",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "30d84de0f319",
     "title": "Wamendes: Pendamping desa berperan penting sukseskan program prioritas",
     "link": "https://www.antaranews.com/berita/5940407/wamendes-pendamping-desa-berperan-penting-sukseskan-program-prioritas",
@@ -596,6 +609,19 @@
     "sentiment": "negatif",
     "sentiment_score": -2,
     "sentiment_tag": "Tekanan Anggaran"
+  },
+  {
+    "id": "64fb50e997bf",
+    "title": "Kejari Blitar Periksa Sejumlah Saksi Terkait Dugaan Korupsi BUMDes Ngadirenggo",
+    "link": "https://sidoarjo.inews.id/read/740205/kejari-blitar-periksa-sejumlah-saksi-terkait-dugaan-korupsi-bumdes-ngadirenggo",
+    "source": "iNews Sidoarjo",
+    "pub_date": "2026-12-28T03:13:00+07:00",
+    "desc": "Kejari Blitar, terus mendalami dugaan adanya tindak pidana korupsi yang terjadi di BUMDes Ngedirenggo, Kecamatan Wlingi, Kab. Blitar.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "0536e8852ee9",
