@@ -78,6 +78,19 @@
     "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
+    "id": "72d27776f3ff",
+    "title": "Kumpulan Berita bumdes tabalong - ANTARA News Kalsel",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWTDg3bHZmQ1ZscWZxWjBHNVJpajVWUVVhSkswN0xBenMzVjB6YXdhcWJvVGdQMXVLcTFpb0JvTUJSbFFzTFZZV3luUUVieEhXLU9IalktQWdHU0J5UXBfLVl3",
+    "source": "ANTARA News Kalsel",
+    "pub_date": "2026-12-28T12:33:50+07:00",
+    "desc": "Kumpulan Berita bumdes tabalong&nbsp;&nbsp;ANTARA News Kalsel",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "04351031e144",
     "title": "Kejari Kabupaten Blitar Naikkan Kasus Dugaan Korupsi BUMDes Ngedirenggo ke Penyidikan - Serayu Nusantara",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXhqTEFMOGVIRF9Ja0VJUDBncldGQ21NTUF3NWlVcTNJcHhUc0paX3ZoZko0eEVGNzc4UFhMOGhLWm40VllnY2hPWEVOQWFyMFgwc3BxeUZ2OTF2N1JsckRTbEk4amVvTUU3MWE5RGJtOVBuMjE2RFJKMmVVakVfN24zT1ZiMkZWbjVtTkh6WHVBdHp2dG9ib0JvdjJUblp2Z2R5clljLUVpV1I0Tl9WS3ZZQm0",
@@ -307,6 +320,19 @@
     "desc": "DOMPU, TOPIKBIDOM – Dinamika kelembagaan di Desa Baka Jaya, Kecamatan Woja, Kabupaten Dompu, kembali menjadi perhatian. Ahmad Maka, salah satu tokoh masyarakat yang selama ini dipercaya menduduki ...",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d8557a6cbc13",
+    "title": "Kemendes PDT Gandeng Alhasen Academy Tingkatkan Literasi AI Masyarakat Desa",
+    "link": "https://www.tribunnews.com/kilas-kementerian/7930267/kemendes-pdt-gandeng-alhasen-academy-tingkatkan-literasi-ai-masyarakat-desa",
+    "source": "TribunNews.com",
+    "pub_date": "2026-12-28T01:13:00+07:00",
+    "desc": "Kemendes PDT gandeng Alhasen Academy untuk digitalisasi desa dan pemanfaatan AI demi kesejahteraan masyarakat.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
