@@ -1,5 +1,18 @@
 [
   {
+    "id": "825afa1ae0d1",
+    "title": "Pertamina pastikan ketersediaan LPG 3 kg di KDKMP jelang Tahun Baru",
+    "link": "https://www.antaranews.com/berita/5939615/pertamina-pastikan-ketersediaan-lpg-3-kg-di-kdkmp-jelang-tahun-baru",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-28T14:15:43+07:00",
+    "desc": "PT Pertamina (Persero), melalui PT Pertamina Patra Niaga, memastikan ketersediaan LPG 3 kg di koperasi desa/kelurahan ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "df0f04b6729a",
     "title": "Desa Menanga Tengah Tetapkan RAPBDes 2027, di Tengah penyesuaian Porsi Dana Desa - detik suara rakyat",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUstYUp4ZzZpZTU5MDNVMXN6eTUyVVVpSkRURW1HZkhOMm01VTBjS2JDb2o2eFJwWkc0Y2pYMzVqb0piNkxDZ3lKb085UHp2WVNMcTg4UG1BanVYc0hVVFVjeDBsNmhVaDh0OUg4eHh0NVpVbFF6ajlBM0NlVURTZDRpSklDRlVFY19nVmd2dlQ3QkhzQUl0WF9QLVd3YzR1MWg3eDR3X2tHNkJ5dnF3OXNB",
@@ -152108,6 +152121,19 @@
     "desc": "Pemerintah Percepat Kepemilikan Akta Lahir Untuk Wilayah 3T dan Kelompok Marjinal&nbsp;&nbsp;Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan",
     "topic": "daerahtertinggal",
     "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "94f8e64d5533",
+    "title": "Menteri Desa dorong penguatan BUMDes Wonosalam jadi ikon wisata Jombang",
+    "link": "https://papua.antaranews.com/berita/529894/menteri-desa-dorong-penguatan-bumdes-wonosalam-jadi-ikon-wisata-jombang",
+    "source": "ANTARA Papua",
+    "pub_date": "2020-03-08T18:14:00+07:00",
+    "desc": "Menteri Desa, Pembangunan Daerah Tertinggal dan Transmigrasi Abdul Halim Iskandar mendorong penguatan Badan Usaha Milik Desa (BUMDes) Kecamatan Wonosalam agar bisa menjadi salah ANTARA News papua 3 ..",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
