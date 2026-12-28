@@ -1,5 +1,18 @@
 [
   {
+    "id": "c6c825894b2d",
+    "title": "Bantuan Pemprov Banten Bikin Jalan Desa Ciseuat Jaya Lebih Nyaman, BUMDes Produktifkan 1.000 Ayam Petelur - Radarbangsa.com",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcC1pZFpBMWpLZ0cxNXlOR3FZSHZTRGxFVUxDYjF4QTB0YWxYUjBpS2ZNc1VQbGJWNUdfM25PYVpmTHdkRzZxZXdJMnhmUFJSekhpQTV2U3BZaWdiZHlHV1RWVWl3N2poU0VZZ21GOVR6UTY5b3drVXVtSGg4QTdqUVhYRFA0cnlKWDZHaFR6MHF3OUNWclA1TmZhNF9OV3NpdEpYdWxPT2VWbzNwOVZLMWl0dzE1ZFdGczcwa1pVT3dxc2JMMjNzRGpsUUwyLTEwclN6LVA3ODdydw",
+    "source": "Radarbangsa.com",
+    "pub_date": "2026-12-28T19:02:00+07:00",
+    "desc": "Bantuan Pemprov Banten Bikin Jalan Desa Ciseuat Jaya Lebih Nyaman, BUMDes Produktifkan 1.000 Ayam Petelur&nbsp;&nbsp;Radarbangsa.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "190527090848",
     "title": "Mantan Kasat Reskrim Magetan Jadi Tersangka Kasus Korupsi Dana Desa di Ngawi, Kerugian Capai Rp 484 Juta - Terbitan.com",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamJEYl9Gd3JGS1VqRi1GRmJ0eFVZVzhnNUltVWhtR3dsTU9QaUlCeU9EVmV5dllKM0FJcDk1Wm5rOXlyMkpFekFQLXNyb0k3al9JZENwYTVneklxOUhqd2hOTkJrMVNiNS1wNVptVjRhWGhfMXZGZ2tiSUZUWnUyUlFHNklucEEweXNQTF8zbGVyVG9jQTBMdHN5ODRJU0pVNWdFeDJOZ3pIOGR6c0VoZzZia1A0NFdUMmhHZ3pjZzR4WU1WODEyYUJaUEo",
@@ -229,6 +242,19 @@
     "desc": "Pemdes Pesisir Timur Salurkan BLT Dana Desa kepada Empat KPM, Prioritaskan Lansia dan Disabilitas&nbsp;&nbsp;prokepri.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f4c41eec3bb8",
+    "title": "Kemendes PDT Dorong Desa Kuasai Teknologi AI, Gandeng Alhasen Academy Cetak SDM Digital",
+    "link": "https://suarapemerintah.id/2026/12/kemendes-pdt-dorong-desa-kuasai-teknologi-ai-gandeng-alhasen-academy-cetak-sdm-digital",
+    "source": "Suara Pemerintah",
+    "pub_date": "2026-12-28T11:05:00+07:00",
+    "desc": "SuaraPemerintah.Id adalah sebuah channel digital yang menyajikan berita-berita hangat dan positif pemerintah dari Sabang sampai Merauke.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -148232,6 +148258,19 @@
     "source": "Kompas.com",
     "pub_date": "2022-03-14T14:00:00+07:00",
     "desc": "BUMDes Binaan PGN Ini Berhasil Cuan Rp 250 Juta Selama Pandemi&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
+    "id": "597b25563a28",
+    "title": "Foto : BUMDes Binaan PGN Ini Berhasil Cuan Rp 250 Juta Selama Pandemi - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMW5uNHBvTzhTSkQtbl9tdnFOdVNjMVlhNldKazE4ZG9iTi1pdmVOZkZ3OG9KMkdUbEtSem9ENC14TklMNV9UeG13dWIwd2VqaTB4N0kwOVpZVDMtano4Q1lfOXMyQzJCZlp3R3BqQmJTcUhZV2Q3WkUxaUhFYmNqNVc0dXBtenhxUkdYZWltTkQ4LWszcld4SjdTUzhTSEJnakxLOWkydEVCeWliMm4ta2pxSQ",
+    "source": "Kompas.com",
+    "pub_date": "2022-03-14T14:00:00+07:00",
+    "desc": "Foto : BUMDes Binaan PGN Ini Berhasil Cuan Rp 250 Juta Selama Pandemi&nbsp;&nbsp;Kompas.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "positif",
