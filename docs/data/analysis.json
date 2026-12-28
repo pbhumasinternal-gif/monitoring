@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 05:59 WIB",
+  "last_updated": "2026-12-29 06:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2129,
-  "dominant_topic": "Dana Desa (1109 berita), BUM Desa (418 berita), Kemendesa PDT (365 berita), Daerah Tertinggal (237 berita)",
+  "total_checked": 2133,
+  "dominant_topic": "Dana Desa (1113 berita), BUM Desa (418 berita), Kemendesa PDT (365 berita), Daerah Tertinggal (237 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -34,7 +34,7 @@
         "title": "Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Ngawi - Kompas.com",
         "source": "Kompas.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Ngawi&nbsp;&nbsp;Kompas.com..."
       },
       {
         "title": "Korupsi Dana Desa Kwadungan Ngawi, Kades dan Mantan Bendahara Ditetapkan Jadi Tersangka - JTV Bojonegoro",
@@ -52,13 +52,13 @@
         "title": "Polres Sigi tangani dugaan korupsi dana desa dengan kerugian Rp540 juta - ANTARA News Sulteng",
         "source": "ANTARA News Sulteng",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Polres Sigi tangani dugaan korupsi dana desa dengan kerugian Rp540 juta&nbsp;&nbsp;ANTARA News Sulteng..."
       },
       {
         "title": "Kejari Kabupaten Blitar Naikkan Kasus Dugaan Korupsi BUMDes Ngedirenggo ke Penyidikan - Serayu Nusantara",
         "source": "Serayu Nusantara",
         "topic": "BUM Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kejari Kabupaten Blitar Naikkan Kasus Dugaan Korupsi BUMDes Ngedirenggo ke Penyidikan&nbsp;&nbsp;Serayu Nusantara..."
       }
     ]
   },
@@ -117,7 +117,7 @@
         "title": "Gubernur Khofifah Bersama Menaker, Mendes PDT dan Kapolri Luncurkan Program Poliran Ketahanan Pangan, Dorong Penyerapan Tenaga Kerja dan Kuatkan Kolaborasi Lintas Sektor - Beritalima.com",
         "source": "Beritalima.com",
         "topic": "Kemendesa PDT",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "Gubernur Khofifah Bersama Menaker, Mendes PDT dan Kapolri Luncurkan Program Poliran Ketahanan Pangan, Dorong Penyerapan Tenaga Kerja dan Kuatkan Kolaborasi Lintas Sektor&nbsp;&nbsp;Beritalima.com..."
       }
     ]
   }

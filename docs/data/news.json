@@ -26,6 +26,32 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "873d16084e25",
+    "title": "30 Kades di Blitar Dilantik, Bupati Ingatkan Dana Desa Berkurang - Bacaini.id",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GVThkTGtDbHdUZFhYZGs5MlFCSlVnOTdDaFpienBLNmd3OThJcEdRdkNULWlpVmU4OHQtWDBadWh3TVZYc3VPSklYQVdvV3VOdXdJQXdrOXFpUXljLTVHSl9OQlpHWk9VMVZ1eHhfWm8ydld5TGtVYmNtZw",
+    "source": "Bacaini.id",
+    "pub_date": "2026-12-29T00:16:00+07:00",
+    "desc": "30 Kades di Blitar Dilantik, Bupati Ingatkan Dana Desa Berkurang&nbsp;&nbsp;Bacaini.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "ef5de8e2426c",
+    "title": "Dana Desa Inhil Rp61,1 Miliar Cair, 10 Desa Belum Lengkapi Berkas - Inforiau",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHR1S3I0eTlvbUVkSVVzeC1PZHhFYWlxVmIyVmxCMWRQeUV2S3RNOHRMTXdaOXdQVUdUVUZsUVg0eUxNazdDYS1sQWpQMVpCSnpuajVucUU0RlJ1VG9zWkFqX29QZFFPdEpLWEFQSGw0QU8xZEdHdlc5Z3pfaUdsVk1IQW0ta1VaVlF3cjNrcVdBNnR1SkFSZg",
+    "source": "Inforiau",
+    "pub_date": "2026-12-28T22:57:27+07:00",
+    "desc": "Dana Desa Inhil Rp61,1 Miliar Cair, 10 Desa Belum Lengkapi Berkas&nbsp;&nbsp;Inforiau",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "4785f30f8c58",
     "title": "Wamendes Riza Patria Tekankan Peran Pendamping Desa Kawal Program Prabowo",
     "link": "https://news.detik.com/berita/d-8817610/wamendes-riza-patria-tekankan-peran-pendamping-desa-kawal-program-prabowo",
@@ -271,6 +297,19 @@
     "sentiment": "negatif",
     "sentiment_score": -14,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "7b20f0fabde9",
+    "title": "Siasat Desa di Kab. Bandung Kelola Dana Desa di Tengah Efisiensi: BLT Menyusut, Prioritas Digeser, di Desa - Radar Bandung",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOck1lQnY2VzhMaDZyXzM2S04wVENPN2o1OXgxM2U2UW9hTnktR2h0WmFPb3dtOGZ1VWVGN0hxMURKbXZDQkRDcmlsY0x5Q0M4RzV4X3gtcThTZjBuYnI2SWZpRWt0emF3TkM1anZLaUJEaC1jWWlrQk4xNVA1eTRpMEZJZWY5dkc4YW9VLTlsVjhpY0ZCZ1JOcVcyZVUydTl2OWhkWTQyemlVLUJZT1NPbzRzM0FHMzlyakpNZDhCamNTSTk3NUplNkRuaUJfeFNYT0EzWEY4ZjJ4Q2x2ZUVqMUxpUlJOTWZJZWxpYlEtbVNiTUd5R3lkemhuYU9MWTJVY180cDdyX0dZY2U4N0h6a3ByYzNpS0xuLWVURTZn0gGmAkFVX3lxTE1SU2lRN3hyektsSkJJZWtDWkdoakRJWnpCaUhkUEFFaTU1Y1BpTDcwNXh0cFpUdW4yX1ZxOWZVMUVONFpjV3RqSkQ0b2VwVndQdFZFTFpqVFdibFpIOTF5MWdZQnZlSGY3ZWlnMDhaY0RNQW5lVmVRQ21sa3VXVERpbS13cGJGQXpfUkI4UFpmNmNYVEs0a0VZQ0Rjcm5KM1NvV2dkaVNfSDFSQjRTSU5QTGo5bXJvOXhpYUhhSm54SWxQSGZUSGVua2V1U2F6NlJBUWN0bHBlUmdRR3o4VXBsR1VSanNQVVJVdU90bWZkOGd3dHJfWFBJZHFad0lTWE9TY1ZqRWFJZzhqc2xMVUhnUWh6bjA1eEo0WXA1aVl1YkVLU3BzZw",
+    "source": "Radar Bandung",
+    "pub_date": "2026-12-28T18:00:00+07:00",
+    "desc": "Siasat Desa di Kab. Bandung Kelola Dana Desa di Tengah Efisiensi: BLT Menyusut, Prioritas Digeser, di Desa&nbsp;&nbsp;Radar Bandung",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "8b3a21da20d0",
@@ -1020,6 +1059,19 @@
     "source": "Riauin.com",
     "pub_date": "2026-12-27T14:41:29+07:00",
     "desc": "Sudah Tepati Janji, Kuansing Mulai Cicil Tunggakan Alokasi Dana Desa Jelang Akhir Tahun&nbsp;&nbsp;Riauin.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "238cf2fd17d5",
+    "title": "Pemdes Hargo Mulyo Realisasikan Dana Desa 2026 untuk Pembangunan Rabat Beton di Dusun Punen - Putra Bhayangkara",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzlqQms0UlFodU95NEVxU1YzX2swZFhlYkR5RUtUSFlWdTVEUmNSa2NTTm1SSWdwTTVOV0poaWUwc2tvOWlWZUFudmNINzVxbUk5ZUZRcmtJak1tREJGRkZEX0R6LU5PTUVtZVZpWkM0RlcyUG9nM2VXemVtY2ZLVmg4cnJxSWxCMHl5U0x3a1NRSnQ2Mzg3U0VvZ19sTEhSMFlFcjdiSC1DakJ3SXE2QXdkaElVM1YzeUJlVQ",
+    "source": "Putra Bhayangkara",
+    "pub_date": "2026-12-27T14:36:08+07:00",
+    "desc": "Pemdes Hargo Mulyo Realisasikan Dana Desa 2026 untuk Pembangunan Rabat Beton di Dusun Punen&nbsp;&nbsp;Putra Bhayangkara",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
