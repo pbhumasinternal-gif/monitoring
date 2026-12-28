@@ -1,5 +1,44 @@
 [
   {
+    "id": "4785f30f8c58",
+    "title": "Wamendes Riza Patria Tekankan Peran Pendamping Desa Kawal Program Prabowo",
+    "link": "https://news.detik.com/berita/d-8817610/wamendes-riza-patria-tekankan-peran-pendamping-desa-kawal-program-prabowo",
+    "source": "detikcom",
+    "pub_date": "2026-12-28T22:43:18+07:00",
+    "desc": "Wamendes PDT Ahmad Riza Patria menekankan pentingnya Hari Desa Nasional untuk percepatan pembangunan desa, sejalan dengan komitmen Presiden Prabowo Subianto.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "49258a2d87e4",
+    "title": "APBDes 2027 Sah, Desa Pingkuk Siapkan Anggaran Pilkades E-Voting dan BKK Rp117 Juta - Media Berita Bangsa",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkRGZHYxbFllSlV2Q3JBZ2Vta19lXzVGMTFYUi05NXQ0Y2RUckFtekpxQzBaYUpPeVdyckFnQ0xmclBiN0JBWUZOTEhWZUZsWURJcWRDSThIei1hMUwyc2hHTG1aQ00zSXlHeDVmVlI0TFlSMU9ia1lNeW1kRzkteUZ6OFF3U3BMWWlmYlh2RXBLTTVjNEFlWDhJQklsMG1JM1NQaHRXRk80cHEyTGJCVHNzRnFyTk1nUGc",
+    "source": "Media Berita Bangsa",
+    "pub_date": "2026-12-28T22:41:26+07:00",
+    "desc": "APBDes 2027 Sah, Desa Pingkuk Siapkan Anggaran Pilkades E-Voting dan BKK Rp117 Juta&nbsp;&nbsp;Media Berita Bangsa",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "35ca18657f4e",
+    "title": "Bupati Blitar Lantik 30 Kades, Minta Dana Desa Dihemat - FaktualNews.co",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcnZtVURiRjd0SnhWNWxST29UcDE1aFZxeDVjSFBrdkczekVhTnFZZkNVMi0wNnJyNnQ2dVhGWlVrS0NrMWFoaGE5V2JHU25HZEZHSC1xNGtrYWpxYXd0c0YzZXdrbUYtRnlMbEJkX0YyUnBDaGpjcDBxQUNndzNRWUZxTEVldVpwVmQ5NkRWdw",
+    "source": "FaktualNews.co",
+    "pub_date": "2026-12-28T22:41:00+07:00",
+    "desc": "Bupati Blitar Lantik 30 Kades, Minta Dana Desa Dihemat&nbsp;&nbsp;FaktualNews.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "6c2f0d3622aa",
     "title": "Wamendes sebut pendamping desa berperan penting sukseskan program prioritas - ANTARA News Megapolitan",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3JUa1pXbEdpRG4zM0tqay02NzB3cGtYWHJ1R1NtRF9RMTQ4QV9CSHVQQS1jaEZUcHB6Vy10Yl9XWTNnWlZmUkEyYkVMVzUxYmdBVHl6LVBfcGkxdFJ0dnBTYnEwYjdfR0dmMGU5MHc5UTl6NDBjT3JQajNXX0kzX1ZVcG5qTkRQdU5lQ19nQWxpQ2hTRFZ3UjMyY2kwMDBkdzZRRWdNWVBzQVp0R1RTUmpjOVRWcjk0NnpwQjhhM25qd9IBxwFBVV95cUxQS05BbjBuek9wX1EtNzk4V0pib1dnWjZlSEE2bXVrQ21fVFllOEQ3aE9kS2wyemhPMVd0T2YyYWl4alhMSXJmc21SYVBrYXBJYU4yV0ZSNUNWNkdCODFYd2JSYVdRWGwxUGhyLUNBNTZCamEtQndFcmJZaEVyMElMd1ZlN3M2UXdCbFZaNU0xWEExSUZmUG1JZWQ4S3RtWlo0UjMxWDlINWxTZkdwU1gtTFFTaW9jM0RnQXAtc2pEZVBYSkpjaVFR",
@@ -37,6 +76,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a502450a22e0",
+    "title": "Foto : Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Ngawi Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU3BLbk1BQ3IzTUVOMlFXck9iWEhUY2JVcTJBaDV6WGY1ZjJGaV91ejNoeXlWVHdpbndMZUxBX0hMTkI2SUh6bTBnbzE2OF8tQW80M2pyTFFLbGRYa05WY3QwNFh1dkF4NkpmMGVDdFc2V0Rib09MVHVaOTZfLS1JLURITkZ5S2U2WlUxbkFISGRfTXVsZGNBSjl1YkthZWI4VVphWUpfY2Z1c21VM1JmaFpibldacjQxNHhheHUyVWhHblVfbDJ3M1BIQlo",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-28T21:05:49+07:00",
+    "desc": "Foto : Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Ngawi Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -14,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "69a2067b0fe8",
@@ -136,6 +188,19 @@
     "source": "Terbitan.com",
     "pub_date": "2026-12-28T18:39:09+07:00",
     "desc": "Mantan Kasat Reskrim Magetan Jadi Tersangka Kasus Korupsi Dana Desa di Ngawi, Kerugian Capai Rp 484 Juta&nbsp;&nbsp;Terbitan.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -14,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "8883f1d43cc4",
+    "title": "Mantan Kasat Reskrim Magetan Jadi Tersangka Dugaan Kasus Korupsi Dana Desa di Ngawi, Kerugian Capai Rp 484 Juta - Terbitan.com",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOV9hSXRyZmdjZHh4UDJ4ZTlmd1BtdWRVcnRmWC1WNFpIR2ZEbDJxeGFPLVRLM05ZdWZsczAwd0pOMFlFOEFHX0lCVlV6TlI0dDVZWnFjMlZybWFNMVg3RC1WT21RVHZBa1YzdVZBZ0tDQlozNm5OUmFZWHNhdE9FUGZuenRIQkJBdmx6bjdURVVpNVhQNncyVVJEMkZla0R6Wlg0N2xqNkVtSjBuR1JBNE9kSEpwSURqUXZ0Mjd1UHlCYWlKcndDUHhRUjhnazlEM19DcU5B",
+    "source": "Terbitan.com",
+    "pub_date": "2026-12-28T18:39:09+07:00",
+    "desc": "Mantan Kasat Reskrim Magetan Jadi Tersangka Dugaan Kasus Korupsi Dana Desa di Ngawi, Kerugian Capai Rp 484 Juta&nbsp;&nbsp;Terbitan.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "negatif",
@@ -570,6 +635,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "680f14d8bf0f",
+    "title": "Kemendes PDT Dorong UMKM Desa Naik Kelas Lewat Pemanfaatan Teknologi AI",
+    "link": "https://www.ntvnews.id/news/01132726/kemendes-pdt-dorong-umkm-desa-naik-kelas-lewat-pemanfaatan-teknologi-ai",
+    "source": "NTVNews",
+    "pub_date": "2026-12-28T07:04:00+07:00",
+    "desc": "Menteri Desa dan Pembangunan Daerah Tertinggal (Mendes PDT) Yandri Susanto mengatakan, perkembangan teknologi informasi harus menjadi peluang bagi desa untuk meningkatkan kesejahteraan masyarakat. Pot ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 3,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "c98c12cd550a",
