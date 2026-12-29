@@ -455,6 +455,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "dd5f9e985336",
+    "title": "Foto : Korupsi Dana Desa Soulowe Sigi, Kerugian Negara Capai Rp 540 Juta Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDhLS28ybE04dkFsNm9qX3ZxM3hyMGJiMlprZXdsUDlZbWJiOFJvRWtWU0ZOaU9yZjYweTlDQkdtTnRBUmdXbGdOOG5OOHVqUTlzWk91U1doTno2ZU5MMWVfX2R3X010Yy1JLXJGY25xaDRMV0M4ci1pLWFOemJPTENwMjBuNExrODV6dVRKSlV4amJlQmJqSTNub3IweEZKWkRpN21odXlCYzA4ekJBY2tuR0ZUYUhXTGVEeF8xT2t2eGZs",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-29T14:53:48+07:00",
+    "desc": "Foto : Korupsi Dana Desa Soulowe Sigi, Kerugian Negara Capai Rp 540 Juta Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -11,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "772ebd79056e",
     "title": "Sekdes di Pringsewu Ditahan, Dana Desa Rp282 Juta Terseret Judi Online - Wawai News",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakhmdXNiMWhQZkc0aXhBWVpGWHNCZXpwYkV5bnBzUjFEVmtoYXRNeVNDcFNieE9EYjA3a0NhWG9vWS1UdFl1RUF4QmYzRjExTXB5ZTZoQnQ0OWJwamZfSVFSVUZ4OGJoVG5VaU12bmtCblNOWW9XeGxCdG13WVVLRnB6dkRPUUhFWDNva1dwVDhSMW11REE",
@@ -156305,6 +156318,19 @@
     "source": "detikNews",
     "pub_date": "2019-03-19T14:00:00+07:00",
     "desc": "Kemendagri Jawab Tuduhan Kades Pakai Dana Desa untuk Beri Gelar Jokowi&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "22dccb77a230",
+    "title": "Ada Siskeudes, Pengelolaan Dana Desa Jadi Lebih Mudah - detikFinance",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnhHUjY1V0NhQ1JQRWRxOHJZSHN0Nmx2MDJ0Y2t3bmprRnd6amFNbUpjSXd1alZJOWRiRVVESTg2LTlLYUpCQUNJckpDUVFvdm9oOGtfMUxnRWZiTjZVQVFsSDVrMmMxRkEtTktNSFJ2TnRmLTVCNDhMZFVpWWg4bXlneE1ZQklDUkd3VzcwSl9KcVBfR1BPSmh1UnlZczhKNGdBRGtUcjl6ODduZzVN",
+    "source": "detikFinance",
+    "pub_date": "2019-03-19T14:00:00+07:00",
+    "desc": "Ada Siskeudes, Pengelolaan Dana Desa Jadi Lebih Mudah&nbsp;&nbsp;detikFinance",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
