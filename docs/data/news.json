@@ -832,6 +832,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "cb3add19723f",
+    "title": "Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Kwadungan, Kerugian Negara Ditaksir Rp 484 Juta - Radar Jatim",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUDlJNG1PT1hPamVQbjJ5RDNDQVRIQTBzVEp3bHFTWnZwTlZmSkZMaGg0bV9wMHJnLTg5ZGw5cVJUMXB3SGtSUE1aT0tLYmFPclZrMFVlbGRueHBxNE93YldsdU1tSFZZVXZjSUd4ZnlkZGNESFJaQ3A0WGtRcnJaS1FtWXVUSV9oeXlQX3pTNURpQ0xyZnloeDJZc3FTMUs4X1lqRUpzalZnQ1FyRkxSeUZUMTJvajlDbkw0bExMN2xKZlcxTU93MjRfZzg2bmFXUzFKY9IB2gFBVV95cUxPeE1JWTJlM3hpbVMxdlJVdUNkQTZhUmxMU0FUVEt1NzVIc2tOTVpTX2d1Zl9rVFpNVVJBSTJBR2JIV1ZiQWswdUJwMGx5T2VzMndPNDhuZTNCM1VYdjh1Nnk1SGF2ZkhIS2FtYmF2djJmRE54OXJkRkltaG9LRU1OYnVKZkpWQkstYlMwUEZUYU9LSTN5WV9JY2pEaW9WV19yT25RWGpDTEFBQjFDQjExN1FaWkVrM002UzhLb0dHelZMM1ROU1dxaUtzMXE1bGpRdmxndEFidGFzZw",
+    "source": "Radar Jatim",
+    "pub_date": "2026-12-29T05:25:47+07:00",
+    "desc": "Mantan Kasat Reskrim Magetan Jadi Tersangka Korupsi Dana Desa di Kwadungan, Kerugian Negara Ditaksir Rp 484 Juta&nbsp;&nbsp;Radar Jatim",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -18,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "56590789f4ca",
     "title": "Dana Desa Rp61,1 Miliar Sudah Cair! BKAD Inhil Ungkap 10 Desa Belum Serahkan Berkas ADD Tahap II - BUALBUAL.com",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWGtYdHgwRENiX1NOQlpZNHNSYVlNMzVCY1dZMnFZODlKMUhfdG9jbWtBcUQyNnI4MTBMdzVnOU9YcnBtYjhTS3dmM2NlUTJLTldYRTJKbXNEU2Q0RVZXWHkxTElpejBLM1NVQXFyTEJ5eU5uNVgzYWdRYk9iXzU3c09ZbGpkUW95NkdYWEZQckdaUHJVTkRjUFJMWGNNVGNKblVDVC1qbHpVNVpoejZrREloR1V4UFA1ZnY0THRqRWk0a2Y5NUlTdHJR",
@@ -152267,6 +152280,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "50cba80756bd",
+    "title": "Mendes Sebut BLT Dana Desa & Padat Karya Dongkrak Ekonomi Desa - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUdRU2R3T3lydEhIU2tIZXc0WloyUkg3a0xLeUdGVlo5NmNiVFh5LURxMjh5UzFna01TblRJV0VyaXd6dXcyakRMelVPTWJVZlRiTjRlWHJSWUFTeVJ6eHdzdmt0dmdFVmtSaEI4YWhTdkd2eVJDVmNVOTZyTjk4dzJlY2lFQm1MbE0yaDdTWGhjNVRzZG5ydUJuMTdZQTFjMXc",
+    "source": "detikNews",
+    "pub_date": "2021-03-09T15:00:00+07:00",
+    "desc": "Mendes Sebut BLT Dana Desa & Padat Karya Dongkrak Ekonomi Desa&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "e82f1e7bc852",
