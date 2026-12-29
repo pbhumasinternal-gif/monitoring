@@ -1,5 +1,31 @@
 [
   {
+    "id": "1dba39063ce7",
+    "title": "Pelni: Ambon jadi hub penghubung wilayah 3TP Indonesia timur",
+    "link": "https://www.antaranews.com/berita/5941367/pelni-ambon-jadi-hub-penghubung-wilayah-3tp-indonesia-timur",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-29T16:28:14+07:00",
+    "desc": "PT Pelayaran Nasional Indonesia (Pelni) menempatkan Kota Ambon, Maluku, sebagai salah satu hub utama pelayaran untuk ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "83687cee29bd",
+    "title": "Korupsi Dana Desa Rp282 Juta, Sekdes di Pringsewu Ditahan Polisi - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjhpQmtpQWtJazZRR2M1bjNpUHhoYmhBQzlDSjZ6UGZOX3NoTURXdUU1RFlQb1U1U2tINmpEOTctc2NPRTBaZFJ3NndicnhTWUZCRWxuLW0wbVEyUmVqQzlQQm9ZeDVKNlBieFBiZTNJUVJaUWtBSGhZZFkxR255dTc0YU9hNzB6elQ3NEZsclFkTUdzaWdhbDR1R0ZPOFktU2hReGlaQ2xGQUlaa3EtYTJhWGFoWGhFN3RZNjZleFRmUdIBxwFBVV95cUxQTV9yd3BRVXJNelNrM3JmeDZ4c1BJNURwNFNaZUJCLXRLdmdPLWo2ZDh3c3QycjRGdnhWYlpzckNiQ3dUNDA4Y2hFdWpKV0RzWGZURXZjakgyQXdyTEowU3NQcmJ2cGZFQVNlU2ZmbVJHTTJrYnVFZWdveWtta1hsMm1CMTIxeklwTFppVWhtZWFmZGMzQmNweC1nNld3LUFveHhmUTZoNzdxbmpMbXEwOHFOQ0lSUDBjRFJwY1lrTV9tU2Vjc3gw",
+    "source": "detikcom",
+    "pub_date": "2026-12-29T16:20:19+07:00",
+    "desc": "Korupsi Dana Desa Rp282 Juta, Sekdes di Pringsewu Ditahan Polisi&nbsp;&nbsp;detikcom",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "0de49fef0f5d",
     "title": "Rangkaian Hari Desa Nasional 2027, Ribuan Pegawai Kemendes Ikuti Medical Check Up - reaksi media",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFo5UTMzcGt5UXZjVW9JNUZkWEg4YjZkdTFDT1lLWVBWMzZobVJSMjlWQVZDQVlRZTBfbm5pTFdKWXJpaHc2X1BaNVVKS2Z0aWJZTExqa05pY24wRWc5eHZzRGg5LWFzTTZMb2dZR01zTE4tSmRXNFl5TzFPQ3BHWC1XRF9NZi12LXVveWxKM3RkZDI5eHVhT2ZSaTBjUDhzdEJvTVNJU2k",
@@ -152046,6 +152072,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "c8acdee680ae",
+    "title": "Hari Bakti Transmigrasi, Kemendes Dorong Ketahanan Pangan - detikNews",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTlyVy1qcEJVRGp0N1JNQmM5UXpIT3pSN0k1bE1mUHYtRXE4QWVYTVVQdnhnenNaTXg4bkE5OUk2eGtwX041QTUwNkJYX3l4bWo4aG92U0tHXzlZX0Utbkw3Ml9jZkIwWE5iV3gwMWF3SWx5RzYxbzVGQ2wyYldKUDNlQm1CbUd2SHAtTGJCcXFuY2xrUXZmeXZLdFg",
+    "source": "detikNews",
+    "pub_date": "2020-12-12T15:00:00+07:00",
+    "desc": "Hari Bakti Transmigrasi, Kemendes Dorong Ketahanan Pangan&nbsp;&nbsp;detikNews",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
   },
   {
     "id": "8b0bf2b82d92",
