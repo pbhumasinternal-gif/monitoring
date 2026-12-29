@@ -1,5 +1,31 @@
 [
   {
+    "id": "78b489206729",
+    "title": "Dana Desa yang Berujung Nestapa - TIMES Indonesia",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWXdPLWwwRG85UkI0ZUtOT29KbzhGbWRrSEQ5cV9nM0RlRHEtYTdVREdLajlHcXFiQ0lXMjMxZ3JHTnRQVEtrOFE0RExSTHA5SHd0eGd2MDBtODdtSnpjRWRWOW9zMzVzRk9IcENET2l6Z09nUjVyajZpUnV3M3lsNmtPWkZ3X0h3RS12T0tEeEQ4U1BF",
+    "source": "TIMES Indonesia",
+    "pub_date": "2026-12-29T08:46:00+07:00",
+    "desc": "Dana Desa yang Berujung Nestapa&nbsp;&nbsp;TIMES Indonesia",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "3383cc966988",
+    "title": "BLT Dana Desa Rp3 Juta Disalurkan kepada 10 Keluarga Penerima Manfaat di Desa Pedawa - Gentra News",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnk0VTRLMkhEaExKNjFtdmFEV0ktQkZpd1ZoemUtWEZSeTRzNFdqcTVPMnA4azI2aU85TzJhazVmRTI4bUhwdGQ2SWREVF81MnZuMVZEanJwRFhuZDZqdTNJLVFYenE2UHB3d3JwcWRpZElrZ282RjZZcHRDU1B1SnZYZzFfbVY0ZGhQN1I5Y1l3aklUTXpsSTNpb1FtZVZlQlhOdm5Hb2hZQzRHM2RHY09PYXU5Q1Yy",
+    "source": "Gentra News",
+    "pub_date": "2026-12-29T08:33:07+07:00",
+    "desc": "BLT Dana Desa Rp3 Juta Disalurkan kepada 10 Keluarga Penerima Manfaat di Desa Pedawa&nbsp;&nbsp;Gentra News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "d4115be22486",
     "title": "Apdesi Tanahlaut Sebut Pengalihan Dana Desa Buat Hasil Musdes Sulit Direalisasikan - Tribunnews.com",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFRwZmRHUmtjOV9naXowM0pjanFNaVJLTnlyOG1JVi0xQTFtbEtqb0hHQ1FsWjdwb3dGOHQ5anQ3SE02b21zcG90QmdjZWNyWFRMNjNZWjVsdGlSdXd3LXQwNDNPRTJfWmNGZ0ZjeTVMdHJMTVQtMEtiemZCYUxwX0xZa3FXek54ZFNpVWt0SGQ1d2pyWFk3VUNZZGV1U2RTSzh1dWhYRjVCZTN6VXFmZzkteW9WcWhuLTJZZ0J4bEQ0OHpNWkJLQmE3dUo",
@@ -333,6 +359,19 @@
     "desc": "Siasat Desa di Kab. Bandung Kelola Dana Desa di Tengah Efisiensi: BLT Menyusut, Prioritas Digeser, di Desa&nbsp;&nbsp;Radar Bandung",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "3fe49c6cb469",
+    "title": "Banyuraden Sarankan BUMDes Diperkuat untuk Dukung Desa Berdaya NTB",
+    "link": "https://lombokpost.jawapos.com/aneka/2612290010/banyuraden-sarankan-bumdes-diperkuat-untuk-dukung-desa-berdaya-ntb",
+    "source": "Lombok Post",
+    "pub_date": "2026-12-28T17:47:00+07:00",
+    "desc": "Banyuraden sarankan penguatan BUMDes dalam Program Desa Berdaya NTB agar pemberdayaan potensi lokal berdampak pada pengentasan kemiskinan.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
