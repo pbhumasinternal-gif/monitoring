@@ -1,5 +1,18 @@
 [
   {
+    "id": "333c9a07c622",
+    "title": "Kemendes Terjunkan 25.380 Pendamping Desa untuk Perlinsos Digital - Peradaban.id",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TeGVlYVJMbHBTZlFFQmVDRXh6SEJTZlhlaExPNTB3RV9Zc3lrOVlxNmRSNlVGT3RWTmhRWFZIUVpQSDRncUVFdFNCVG9lMElOc0pJb2VpdHF0TDMxY2txZ1VncUNwZzFxUURsZmltN0o",
+    "source": "Peradaban.id",
+    "pub_date": "2026-12-31T02:38:00+07:00",
+    "desc": "Kemendes Terjunkan 25.380 Pendamping Desa untuk Perlinsos Digital&nbsp;&nbsp;Peradaban.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "0a7f0c7dde38",
     "title": "Wujudkan Tata Kelola Dana Desa yang Baik, DPMPKB Aceh Jaya Bekali Keuchik di Setia Bakti - Jaringan Berita Aceh",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmI1TFl2RHNhUVplWlRGdzdzc1NNczU4VmVOb0VHdjVkUWxrWEljYWR4dUIxUUoxTGVNOXd3ZEJacldSREhxdTZaMFRKSU1Tdkh4V3lmZ0tzZ0lTVmRWVFFTSzN0R1k4bUNmUHNqV01VbUt3dlNiX3EyQkV4SFlSRGg3ZVhpM0VlYi1ybE03cklTVi1scUdUa1lrYjdFNWQwdnA4ZVpyM1dabUcxbTB0NWhRakkwbVFYYi14c1g3aXlGUQ",
@@ -229,6 +242,19 @@
     "desc": "Garap Lahan 1 Hektare, BUMDes Panggak Darat di Lingga Panen Jagung Manis&nbsp;&nbsp;Batamnews",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "da2d6a59fa58",
+    "title": "Dana desa turun, pasar desa Kramatmulya Kuningan jadi penyelamat kas 2027",
+    "link": "https://www.msn.com/id-id/berita/other/dana-desa-turun-pasar-desa-kramatmulya-kuningan-jadi-penyelamat-kas-2027/ar-AA2kDObC",
+    "source": "Kabar Kuningan on MSN",
+    "pub_date": "2026-12-30T18:45:59+07:00",
+    "desc": "Alokasi Dana Desa menyusut tak menyurutkan Desa Kramatmulya Kuningan. Lelang pasar 2027 hasilkan Rp299 juta untuk menopang PADes.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -959,6 +985,19 @@
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "4c0eefaedd75",
+    "title": "Kemendes Luruskan Dana Rp5 Miliar per Desa, Bukan Tunai Masuk Rekening",
+    "link": "https://journalarta.com/news/2026/12/31/kemendes-dana-5-miliar-per-desa",
+    "source": "Journalarta",
+    "pub_date": "2026-12-30T09:00:00+07:00",
+    "desc": "Kemendes meluruskan isu dana Rp4-5 miliar per desa. Angka itu gabungan program pemerintah, bukan tunai masuk rekening desa. Ini hitungannya.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
