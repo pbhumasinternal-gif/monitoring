@@ -1,5 +1,31 @@
 [
   {
+    "id": "c46501a2522d",
+    "title": "Pemkab Kudus minta semua desa selesaikan APBDes - ANTARA News Jateng",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWhEbE4wWlNmZmJrVHY1M1ZwRFFwZ2dEYzZLcmdSOUdJNU1OWE9fbHBuRnRoLUw5Qno3Vmk0d1pfUmhJUzh6X3FxYkVyWFVWbVpFWEhOeDZ2ZUdvRVhCRkF6VHAyZjlaMmNYRlpOeFZhRTlSc1cwR3BGb0FFaURfTnVNMjl1RWwxZDh0eTZrVlk2MXFwTHc",
+    "source": "ANTARA News Jateng",
+    "pub_date": "2026-12-30T15:51:11+07:00",
+    "desc": "Pemkab Kudus minta semua desa selesaikan APBDes&nbsp;&nbsp;ANTARA News Jateng",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9e2d610a4d39",
+    "title": "Diduga Korupsi Dana Desa Hingga Ratusan Juta, Polisi Tetapkan Kades dan Eks Bendahara Kwadungan Sebagai Tersangka - Grafika News",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM3RyMTRsRHNKNEVja0VTV2R6MkFrbHp2cWxObHV4WlRlbzM5ZUp5X2JBMFh3MHFnYnJxM1RJUjg1SERDNzhQSTRINDM3QkxkZmF3OUJ0S1pERGpMbjRWcmRXOEExck1PU0QxdVIzc1VRY21EdTRGVXV2ak50cHZ0N2pxUEhDVEY0U2k4eTl0cC0tbERxQkJYRWxEaUJWUzlzV2JBcUROUFo4eW9aY190dXFBODlpVHF3V0l4WlNORWR3aHBGODgyenJ6Y3N0RjUtWU9RckhmWDZtdmM0RFMxeWMwZFRzMXc",
+    "source": "Grafika News",
+    "pub_date": "2026-12-30T15:41:58+07:00",
+    "desc": "Diduga Korupsi Dana Desa Hingga Ratusan Juta, Polisi Tetapkan Kades dan Eks Bendahara Kwadungan Sebagai Tersangka&nbsp;&nbsp;Grafika News",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -10,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "23691b4cc2c1",
     "title": "Gelontoran Modal Rp230 Juta, BUMDes Karya Bersama Nambakan Baru Setor PAD Rp22 Juta, Transparansi Dipertanyakan - jatim expost",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVRBaXZuT3hBZ2c2WDBzbFNBSEJkc1otRjVJc3ZCVmZ5MVlzSmdlUG5zWnBER0d6eURraUN5ZFFvcVA3RVFtMkY5RVdMektFV3FVSmFiai1sWVhTTVBrV2xYcWpGR1liR2t2eG1paFQ2Z29tbi1lVXBoRzF6RkdwZGgtelV5M0tmdXduQnYtX2E2OE1uZm1lQlBmMzhWNUJ3bF9qQWY0QnhhRk13b3J0UEtBLVZRV0dULVp5alRiTTlYOHR4S1MyTTVfczJvQXNsTHNz",
@@ -137629,6 +137655,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b2f7157396fe",
+    "title": "Kemendes Ancam Tindak Kepala Desa yang Selewengkan Dana Desa untuk Judi Online",
+    "link": "https://www.tempo.co/politik/kemendes-ancam-tindak-kepala-desa-yang-selewengkan-dana-desa-untuk-judi-online-1205671",
+    "source": "Tempo.co",
+    "pub_date": "2025-02-11T15:52:00+07:00",
+    "desc": "TEMPO.CO, Jakarta - Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi mengancam bakal menindak secara hukum para kepala desa hingga jajarannya yang terbukti menyelewengkan dana desa un ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "negatif",
+    "sentiment_score": -11,
+    "sentiment_tag": "Penyalahgunaan Anggaran"
   },
   {
     "id": "f4cad6c6718d",
