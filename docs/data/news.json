@@ -1,5 +1,18 @@
 [
   {
+    "id": "3326b6cd82b9",
+    "title": "Kemendes Catat 23.409 Desa Mandiri pada 2026 - Peradaban.id",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vYWdSV2tOSXBtSFIxWmtzZ2NINGNaZkJnQVhuanNoRVJyM3pnaGYzanRVQ3dDdThseXVlSGRfUUZyc1FNNFowamFaa3VvUTNvVl81X2NZU3VacFhZ",
+    "source": "Peradaban.id",
+    "pub_date": "2026-12-31T02:55:00+07:00",
+    "desc": "Kemendes Catat 23.409 Desa Mandiri pada 2026&nbsp;&nbsp;Peradaban.id",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "333c9a07c622",
     "title": "Kemendes Terjunkan 25.380 Pendamping Desa untuk Perlinsos Digital - Peradaban.id",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TeGVlYVJMbHBTZlFFQmVDRXh6SEJTZlhlaExPNTB3RV9Zc3lrOVlxNmRSNlVGT3RWTmhRWFZIUVpQSDRncUVFdFNCVG9lMElOc0pJb2VpdHF0TDMxY2txZ1VncUNwZzFxUURsZmltN0o",
@@ -424,6 +437,19 @@
     "desc": "BLT Dana Desa 2027 Kembali Disalurkan, Ini Kriteria Penerima dan Besaran Bantuannya&nbsp;&nbsp;Bontang Post",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "079d6d835a56",
+    "title": "Kemendes PDT Catat 83.359 Koperasi Merah Putih Berbadan Hukum",
+    "link": "https://suaragarut.id/koperasi-merah-putih-lampaui-target",
+    "source": "suaragarut",
+    "pub_date": "2026-12-30T17:05:00+07:00",
+    "desc": "Kemendes PDT mencatat 83.359 Koperasi Merah Putih berbadan hukum hingga 21 Desember 2026, melampaui target 80.000 koperasi sebesar 104 persen.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
