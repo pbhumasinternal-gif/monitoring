@@ -299,6 +299,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "9f43b9366bb5",
+    "title": "Kemendes Kerahkan 25.380 Pendamping Desa Perluas Akses Bansos Digital",
+    "link": "https://suaragarut.id/kemendes-pengerahan-pendamping-desa-bansos",
+    "source": "suaragarut",
+    "pub_date": "2026-12-30T17:59:00+07:00",
+    "desc": "Kemendes PDT mengerahkan 25.380 pendamping desa di 37 provinsi untuk membantu pendataan, pemutakhiran data, dan perluasan akses bansos digital 2027.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "15bfbf23eea8",
     "title": "Pemdes Sukamaju Nyalindung Salurkan BLT Dana Desa Periode Desember - | Sukabumizone",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDJ2SFc0SVFrTFMzb1d1OXZVeHd1OXhjUUVSc3ZwZ1pkaDNTdFFBZFRnR0pjcDMtelU1TzQwdlg3RHdFNDNNUzFmOXZZcDVzWnc5OER3V3BNQ2NuZFVkdExmV0l5NDJvdTBlalNYeC1GUnhYLXA4TjJadWNjcVRXOG1kWU5XQ1NOaDZNbTZDUllEOXRjY2pQb0JfVHlXOEpIbVJIc1l3",
@@ -150784,6 +150797,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5710ea2c59a7",
+    "title": "Distribusikan Migor Curah, BUMDes di Tabanan Klaim Omzetnya Naik - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUtHT2ltTDA5YnRXek5JXzJiOVBPYW9oYWZCWFJZN1lQWDRROThjcEoxLXJhb19Lak1tOF8xZHNwMVNzUWtIaFJwdzlWR3BTM3VORnVRMlJvLXNWRXNzVnJVVGpDNE9oUHZGTzlYZlpzWUdtUkt0ejZWOHJDd2RPbHlwOEJQQWRFQ3JRLUV6bDcydHRZdlI0c09VXzlLVzdpeGhTVnMzdW94VmPSAbABQVVfeXFMT3pVOFpteF9JQm5wQzhVb2FCZEd3T3R1bU02Z3lKS25ueGNEZllKSElmc3FEcEtLNHhzQTItU1M1eWpmZVZJd3dVRmNLVktpcEcxVEN2Z3NHTlpJNXRyd29HaXJkRHZpWTd5SDJCeEluM0xtTmxPRmxxcUk1dW5fdEJBWXlmYUI2ZUV5MHBOdU12ZExld0VFTVlIWXVkQ3pMcjVPTmwyUi11SkZ6TDZ1MEg",
+    "source": "detikcom",
+    "pub_date": "2022-06-11T14:00:00+07:00",
+    "desc": "Distribusikan Migor Curah, BUMDes di Tabanan Klaim Omzetnya Naik&nbsp;&nbsp;detikcom",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
