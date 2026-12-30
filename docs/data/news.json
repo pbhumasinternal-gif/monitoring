@@ -429,6 +429,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "ca4216567e30",
+    "title": "Berita Terbaru Kemendes pdt",
+    "link": "https://www.viva.co.id/tag/kemendes-pdt",
+    "source": "Viva.co.id",
+    "pub_date": "2026-12-30T07:01:00+07:00",
+    "desc": "Berita kemendes pdt Terkini - Dari Desa Mandiri hingga Informasi Publik, Pemerintah Paparkan Capaian Dua Tahun Pemerintahan ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "b4f82484c62f",
     "title": "Cegah Penyimpangan Dana Desa, Kapolres Meranti Bekali 96 Kepala Desa Pemahaman Hukum - RanahRiau.com",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONkUya0s5YTJhZDFybGltMTNEVzE0dC1aVWlJLVRUa0p6TlFQM05iOTVHSUJfNWh0RDQ3Vjh5dURDN2ZiVExVUVRPV3d5S1ZiMG1PUnJObUFQUHVILTVEYjl2dHZfTnVYVDQ4LWZsanY4Z0xKU0FTdldRMHdMdDhxaGo1OGgySl8zem9Ka2trQkU3NXdxTUlkSi1xQWRxMjZrMHBId29ZdERCd1dmWWhOc1U2MEVtMlNZOHoxY25MN0FNNHFOMmc",
@@ -440,6 +453,19 @@
     "sentiment": "positif",
     "sentiment_score": 6,
     "sentiment_tag": "Mitigasi & Pengawasan"
+  },
+  {
+    "id": "6d3690b9433c",
+    "title": "Kemendes PDT Kerahkan 25 Ribu Pendamping Desa Dukung Perluasan Perlinsos Digital",
+    "link": "https://www.msn.com/id-id/berita/other/kemendes-pdt-kerahkan-25-ribu-pendamping-desa-dukung-perluasan-perlinsos-digital/ar-AA2kAbwb",
+    "source": "TribunNews.com on MSN",
+    "pub_date": "2026-12-30T06:31:26+07:00",
+    "desc": "Ringkasan Berita: Kementerian Desa dan Pembangunan Daerah Tertinggal mengerahkan 25.380 Tenaga Pendamping Profesional di 37 provinsi sebagai Agen Perlinsos untuk memperluas program Perlindungan Sosial ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "b011b2ce1101",
@@ -502,6 +528,19 @@
     "desc": "BUMDes Tarjun Raya Kotabaru, Kalsel Kembangkan Potensi Usaha Sasirangan Melalui Dukungan PT SMART Tbk&nbsp;&nbsp;EGINDO",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "d214d1cc90c3",
+    "title": "Kemendes kerahkan puluhan ribu pendamping desa jadi agen perlinsos",
+    "link": "https://www.antaranews.com/berita/5942660/kemendes-kerahkan-puluhan-ribu-pendamping-desa-jadi-agen-perlinsos",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-29T23:32:00+07:00",
+    "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) mengerahkan 25.380 tenaga pendamping profesional (TPP) atau pendamping desa yang tersebar di ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
