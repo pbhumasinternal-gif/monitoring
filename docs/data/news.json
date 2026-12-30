@@ -195,6 +195,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "7551efcfbd30",
+    "title": "Kumpulan Berita bumdes kalbar - ANTARA News",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlazNLUkdFcDcyaVpzeUdGZ3VUTzdLNFpiRDdDUDVXMWsySDNGZnlndnZGdXc0bkRCX3UwMmg1ZklOaEZrdkVaSTVjcXJmbnhtc3hnSUM5S2RodkU",
+    "source": "ANTARA News",
+    "pub_date": "2026-12-30T19:32:02+07:00",
+    "desc": "Kumpulan Berita bumdes kalbar&nbsp;&nbsp;ANTARA News",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "995215871a2c",
     "title": "Kaleidoskop 2026: Membangun dari pinggiran dengan KDKMP dan KNMP",
     "link": "https://www.antaranews.com/infografik/5943311/kaleidoskop-2026-membangun-dari-pinggiran-dengan-kdkmp-dan-knmp",
@@ -621,6 +634,19 @@
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f2ce0b88a730",
+    "title": "Kemendes: Jumlah Desa Mandiri Bertambah 6.206 dalam Dua Tahun - Media Center Riau",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHpnT09BbmlUemFXMXh1bXFWT05peTVuN0o0ZzlNUjZnMTFvZDdZSWxsMGpkVndVdEI3YzYyRHFBRWJGazFuZHoxSUpLR0k3Z1E0WmkyRUdNZUY3bThwSzUtbEVhOTVhUV9QYV9MUUVPaG1UTVdsZW1kWEdJUWFkWERGNzBuX0hXT1EtTnRoVzhSYlBTMmRjWjFPUQ",
+    "source": "Media Center Riau",
+    "pub_date": "2026-12-30T14:43:00+07:00",
+    "desc": "Kemendes: Jumlah Desa Mandiri Bertambah 6.206 dalam Dua Tahun&nbsp;&nbsp;Media Center Riau",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
