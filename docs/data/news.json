@@ -455,6 +455,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "682cd7160343",
+    "title": "Bhabinkamtibmas Desa Lubuk Ogong Cek Lahan Jagung Pipil Milik BUMDes, Dukung Program Ketahanan Pangan Nasional",
+    "link": "https://publikterkini.com/news/detail/9348/bhabinkamtibmas-desa-lubuk-ogong-cek-lahan-jagung-pipil-milik-bumdes-dukung-program-ketahanan-pangan-nasional",
+    "source": "publikterkini.com",
+    "pub_date": "2026-12-30T23:23:00+07:00",
+    "desc": "Adapun kendala yang dihadapi yaitu diperlukan perawatan dan pemantauan tanaman secara rutin, terutama dalam mengantisipasi serangan hama serta menjaga kondisi tanaman selama masa pertumbuhan. Kegiatan ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Inovasi & Ketahanan Pangan"
+  },
+  {
     "id": "ddf89ebc922a",
     "title": "Dana Desa Tetap Dianggarkan, Penggunaannya Diatur Pemerintah - Lombok Post",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODZrakI4cDBKOG5QNFczUXk4aDA3VGhRTGd3UXpjdEVUaWdJZTk0Y0ZSMnpBeFdnUzV6bW1NTDhoTTMwdzlzRGE0b0Q4UVZVR0oxTE5tQ1psMHpFWG5ydEpfb1dMSmgtTEh6dzdFRVhJVnRzVFczYlNFU25JbF9sLTkxeGs1WWFEVmpoM2tTYjVCc2c1OWlqNWs1NWZoai1oRjBjTkpCSEXSAa4BQVVfeXFMTk9HTkNLUFJhMkduc3hBZWtuRDVYN21WRVpCWWZMQXBxbm9EeWl3aVU5Y2R2bVJ1ZGwtSGtNWFp3OHpNb1NEYzZZaXRfZGU1ejVOYmdLZDgyTjRVN0hldkxlQmlGSGR1Z1B3QzNEQzhmUTNQbEJvbWdrX0d3ZUl0ak5GaEpUR0NJanUxNUhjQWhXZmdEU05fLW4xY1dwMGZVdDRLZ0xZVVU0U0FpN25B",
@@ -645,6 +658,19 @@
     "desc": "83.359 Koperasi Desa disebut telah berbadan hukum&nbsp;&nbsp;ANTARA News Banten",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "8e548e32f8a6",
+    "title": "BLT Dana Desa 2027 Maksimal Rp3,6 Juta Setahun, Siapa Saja yang Berhak Menerima?",
+    "link": "https://www.medcom.id/ekonomi/keuangan/3NOx8lyb-blt-dana-desa-2027-maksimal-rp3-6-juta-setahun-siapa-saja-yang-berhak-menerima",
+    "source": "Medcom.id",
+    "pub_date": "2026-12-30T18:11:00+07:00",
+    "desc": "BLT Dana Desa 2027 diberikan maksimal Rp300 ribu per bulan atau Rp3,6 juta setahun. Simak kriteria penerima, mekanisme pencairan, dan cara mengeceknya.",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
@@ -157867,6 +157893,19 @@
     "desc": "Berita Terkini Harian Yandri Susanto Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a01f9efd24ef",
+    "title": "Berita Terkini Harian Polisi Gelapkan Dana Bumdes Terbaru Hari Ini - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5va0ZENXNhRzFqWnlkSzVLTTNtRWhHN1lEdldTRThyUE1zVlk3c3N2NXZUSnZKWTdRaFZaTW9Hak1DR0lUekpCQ3UtMGY3VFVFRHpfa1RaejdlUkV0SW8tM1BiYVM",
+    "source": "Kompas.com",
+    "pub_date": "2019-08-09T02:08:18+07:00",
+    "desc": "Berita Terkini Harian Polisi Gelapkan Dana Bumdes Terbaru Hari Ini&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
