@@ -494,6 +494,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "604be3d3283a",
+    "title": "182 Desa Berhasil Ekspor ke 49 Negara, Kemendes PDT Ungkap Potensi Ekonomi Perdesaan",
+    "link": "https://tangerang.tribunnews.com/news/63670/182-desa-berhasil-ekspor-ke-49-negara-kemendes-pdt-ungkap-potensi-ekonomi-perdesaan",
+    "source": "Tribun Tangerang",
+    "pub_date": "2026-12-31T07:20:00+07:00",
+    "desc": "TRIBUNTANGERANG.COM – Sebanyak 182 desa telah mengekspor produknya ke 49 negara sepanjang 2025–2026 dengan total nilai transaksi mencapai lebih dari Rp225 miliar. Capaian tersebut menjadi salah satu ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
     "id": "91975ea73971",
     "title": "Kemendes: 5.758 Desa Belum Teraliri Listrik PLN, Akses Jalan dan Internet Masih Bermasalah - bataviapos.id",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlF3MTlNdHFabUdYRDFSN2djdXZta2hOX3Q4LXJ3a1ZFcnI1X3VEdE5XUm5ZYWhfTm41a1RIY005T2d6VFVHM1l2MlVRNnRJbTNBMmMybTU5SU1LVFVwQm5ENHlnaGRuS05RcElualBDcmpfLVQ5Y0VNS0xXWjc4RkhPVmx6NVIxNGQ4UGtmY1lpUGJiWTVUYW54N1B1ZHVpU0EyajNXaWdqZWMxRi1vWjJYb21jbUNFU2VUSWZsZy10NTQ",
@@ -160248,6 +160261,19 @@
     "topic_label": "Dana Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "eb7990979e02",
+    "title": "Kemendes Nyatakan Bondowoso Keluar dari Status Daerah Tertinggal - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTE5REhDZWQ3YThDZDVlWjR3c0UzTUJWcUlyTlZlTkIwbWM5SHplXzVPZUU3S3hiTnNsdkw2Y2c0djJxbFRxQ1F3TVFSOWc0UlNOOVE1bEYwdlJOaHJRVGNlOHptODVOWHJrQXhKZnRsckFJeEpxX2JjeGVheURKTmpVendWRlF5MFE2a1RYc3RjRUR2bXNXR09ieFNDTlZiWE9QUnRBZy1DdWpqY05ZVmdJc2haRE5Y",
+    "source": "Kompas.com",
+    "pub_date": "2018-05-06T14:00:00+07:00",
+    "desc": "Kemendes Nyatakan Bondowoso Keluar dari Status Daerah Tertinggal&nbsp;&nbsp;Kompas.com",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": -1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
