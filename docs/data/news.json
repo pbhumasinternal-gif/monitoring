@@ -1,5 +1,31 @@
 [
   {
+    "id": "424faa0c24b5",
+    "title": "DPRD Banjar Setujui Raperda BUM Desa, Perkuat Ekonomi Desa - Radio Suara Banjar",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGRlU3dVUzlQUjBhREhqNkhTUi04enAzMG1CMVZFOUFsZ2h3WWJHTC1ENGNkbk80aG9vNThhMjZrQkwzeHpfU2ZSTWc5Z0NrRTNqV2gxM1ZRSWhweGpYR2F4S1VwRlBxSndVRXEtOWNVZk9XRWVtcVdSclVhbWI4QlJldjZOX3l5SU42bXlrZw",
+    "source": "Radio Suara Banjar",
+    "pub_date": "2026-12-31T15:11:44+07:00",
+    "desc": "DPRD Banjar Setujui Raperda BUM Desa, Perkuat Ekonomi Desa&nbsp;&nbsp;Radio Suara Banjar",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
+  },
+  {
+    "id": "d82975bacdc8",
+    "title": "BLT Dana Desa 2027 Sasar Keluarga Miskin hingga Lansia - https://www.suaralandak.co.id/",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WSFp5TGxGM1JGSGQ1ZTBXSHpQQWZFaUwwLUlHSEQ3WjQybFpoeDU4bGQ2MFItdVBCNG1kd1BFVXpuMFlveG9CSHUyQ25RTmtGdlAwUWNqQU9mUzVyWW1wclNLbUxqVGhp",
+    "source": "https://www.suaralandak.co.id/",
+    "pub_date": "2026-12-31T15:03:41+07:00",
+    "desc": "BLT Dana Desa 2027 Sasar Keluarga Miskin hingga Lansia&nbsp;&nbsp;https://www.suaralandak.co.id/",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "cab7d051da5e",
     "title": "Bupati Siak Afni Zulkifli Kunjungi Wilayah 3T di Akhir Tahun 2026 Sambil Bawa Bantuan - Media Center Riau",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVG4yWlpfQmRkdFJVNlVidzRtZkRUZk5YS1hiZkFjeG93MnJSV3pEbnlNRHktZUI0QlZmeGJTZFRlZGdqRGVDZnlzYWh3akh5MVcwRmlYa2Y3R1kycFlnOC1nV09QQURINWVYWWpCOEVWWW5DZ1Nmamt2X3I2TmJOaDJaeTcybHNCcnZiX0hUV0pDcGl2UWdBWEx4SnJaeFlXWS1TUDVzU1ZLZWw5a0lQaDNsODRiXy1rZE5kbS1uUTdjT2gya1F0eGxGVQ",
@@ -155122,6 +155148,19 @@
     "source": "Kompas.com",
     "pub_date": "2020-11-12T15:00:00+07:00",
     "desc": "BUMDes Ini Tetap Kreatif Selama Pandemi, Buat Perabotan dari Bambu, Omzetnya Belasan Juta Rupiah&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "5909795cebfe",
+    "title": "Foto : BUMDes Ini Tetap Kreatif Selama Pandemi, Buat Perabotan dari Bambu, Omzetnya Belasan Juta Rupiah - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTldQMHNJVFdyYTdSSEhQdVQyWGVKMlhmd21HMjl3eEFBVG5sWlN0a2FaNzlEOU5JR0hkVFhtd1ZWRVlUZHlwd0M5NkY2X1kybGY4Nmdpekk0aFpPU3cxN1RPOTVWSmljV3VqLWtGOGotVEI3SUdqZUNlS0NuNnVuWU9UNTR1cFkxaWdraEVvZE1DbTRwcGJBUzlUZUFsQ1VXX0oxN1ZSdk5zQ3IyNnZDZ2wtYy1ibGJqVHI3YmcxX0tzVlBSY3BB",
+    "source": "Kompas.com",
+    "pub_date": "2020-11-12T15:00:00+07:00",
+    "desc": "Foto : BUMDes Ini Tetap Kreatif Selama Pandemi, Buat Perabotan dari Bambu, Omzetnya Belasan Juta Rupiah&nbsp;&nbsp;Kompas.com",
     "topic": "bumdesa",
     "topic_label": "BUM Desa",
     "sentiment": "netral",
