@@ -130,6 +130,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "d46bb4567991",
+    "title": "Dana Desa Terbatas, Pemkab Batang siapkan dukungan APBD untuk perkuat kemandirian desa",
+    "link": "https://www.msn.com/id-id/ekonomi/dukungan-kesejahteraan-dan-pemerintah/dana-desa-terbatas-pemkab-batang-siapkan-dukungan-apbd-untuk-perkuat-kemandirian-desa/ar-AA2kEbRY",
+    "source": "Tribunjateng.com on MSN",
+    "pub_date": "2026-12-30T23:33:15+07:00",
+    "desc": "TRIBUNJATENG.COM, BATANG – Keterbatasan anggaran desa akibat perubahan kebijakan Dana Desa menjadi perhatian DPRD Kabupaten Batang. Pemerintah daerah pun didorong menyiapkan skema dukungan agar pemban ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "ddf89ebc922a",
     "title": "Dana Desa Tetap Dianggarkan, Penggunaannya Diatur Pemerintah - Lombok Post",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODZrakI4cDBKOG5QNFczUXk4aDA3VGhRTGd3UXpjdEVUaWdJZTk0Y0ZSMnpBeFdnUzV6bW1NTDhoTTMwdzlzRGE0b0Q4UVZVR0oxTE5tQ1psMHpFWG5ydEpfb1dMSmgtTEh6dzdFRVhJVnRzVFczYlNFU25JbF9sLTkxeGs1WWFEVmpoM2tTYjVCc2c1OWlqNWs1NWZoai1oRjBjTkpCSEXSAa4BQVVfeXFMTk9HTkNLUFJhMkduc3hBZWtuRDVYN21WRVpCWWZMQXBxbm9EeWl3aVU5Y2R2bVJ1ZGwtSGtNWFp3OHpNb1NEYzZZaXRfZGU1ejVOYmdLZDgyTjRVN0hldkxlQmlGSGR1Z1B3QzNEQzhmUTNQbEJvbWdrX0d3ZUl0ak5GaEpUR0NJanUxNUhjQWhXZmdEU05fLW4xY1dwMGZVdDRLZ0xZVVU0U0FpN25B",
@@ -1410,6 +1423,19 @@
     "source": "ANTARA News",
     "pub_date": "2026-12-29T23:32:00+07:00",
     "desc": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) mengerahkan 25.380 tenaga pendamping profesional (TPP) atau pendamping desa yang tersebar di ...",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "fdb509cd31a4",
+    "title": "Dapat Akses Lebih Baik, Kemendes PDT Fokus Tingkatkan Pelayanan Dasar Masyarakat Desa",
+    "link": "https://kiblatriau.com/news/detail/34721/dapat-akses-lebih-baik-kemendes-pdt-fokus-tingkatkan-pelayanan-dasar-masyarakat-desa",
+    "source": "kiblatriau",
+    "pub_date": "2026-12-29T23:00:00+07:00",
+    "desc": "PEKANBARU-- (KIBLATRIAU.COM)-- Kementerian Desa dan Pembangunan Daerah Tertinggal (Kemendes PDT) menyiapkan arah kebijakan pembangunan desa pada 2027 dengan menitikberatkan pada peningkatan kesejahter ...",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
