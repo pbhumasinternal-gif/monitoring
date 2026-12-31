@@ -1,5 +1,18 @@
 [
   {
+    "id": "3b22ece54916",
+    "title": "Dana Desa Menyusut, Purwadana Evaluasi Pembangunan 2027 - Radar Karawang",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHdaS0t0MkxDWmtPYllyNnRDUWxXWW5xQ21FZW11Z1FRYl9OWmRTSkdYWVhVdnpTdkJObGVtblZWWnNMcFlPSEo5UjhZcmdrYW5ZVFdRTDFzN0F4UENBLUFHYmxPWGU3MXJFejhnWWZFY2MtR3Q4UVF5MXZ3LUg2ZHNwZ0xZczg",
+    "source": "Radar Karawang",
+    "pub_date": "2026-12-31T11:31:57+07:00",
+    "desc": "Dana Desa Menyusut, Purwadana Evaluasi Pembangunan 2027&nbsp;&nbsp;Radar Karawang",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "019c66de498d",
     "title": "Dana Desa 2027 Naik Jadi Rp77 Triliun, Namun 66 Persen Dikunci untuk Koperasi Merah Putih - VOI.ID",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjlXTEp1dTFheVBqS0EyN05ZQlRHU3pHczJSZ2VRME9zS3gzVDh2TTBuY0ViYXRibkoyazYtRmgwWTFGRzZLQW9OdjZFQU1Nd1dxNVNxU2VOVWJLa1Y0VUVpdUpabEczZFEwQkRuak1zSFlGNy1jeXVUaXhUdm1vZl9aa00xTkNLMDYzbWVrX1RlbGFHLTQ1QUFxWU9lLUFSQ0ZqeE5CRUUwQU5YczJHWTVaVEtNOUZ6",
@@ -11,6 +24,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "44ac58828f07",
+    "title": "Kemendes Pdt Catat Penambahan 6.206 Desa Mandiri, Perkuat Ekonomi Dan Kemandirian Desa - Pemerintah Kota Mojokerto",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXJtTmpxanJacTExbVVnbDBucDkxM2ZtOGdSdEdDT1JoYW43bW5faU5Ecm8waHpFS2JPeUZtTV9iRVRWUkp3SlhRbEZnZjhlT05BcGtxczItdWtGaEdJb1MtSkZ3QlR2WWFaSlhYODFTcG1jeVU5MkdoeHpoUGhWbjhBNHppSXA3SmZTeEhTMl9zdC1mbGVfZ2dnczZuWHBQeFU1YjdkT2NuUmZKbFNrY0o0c2lqYUM2MlYybTFNeVhGT3Jjb1hDLXNGODI5cVU",
+    "source": "Pemerintah Kota Mojokerto",
+    "pub_date": "2026-12-31T10:13:08+07:00",
+    "desc": "Kemendes Pdt Catat Penambahan 6.206 Desa Mandiri, Perkuat Ekonomi Dan Kemandirian Desa&nbsp;&nbsp;Pemerintah Kota Mojokerto",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "positif",
+    "sentiment_score": 3,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "e073ebf14fb0",
@@ -97,6 +123,32 @@
     "source": "detikcom",
     "pub_date": "2026-12-31T06:30:55+07:00",
     "desc": "5 Bansos Cair Januari 2027 Lengkap Cara Daftarnya, Ada BSU-BLT Dana Desa!&nbsp;&nbsp;detikcom",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a46a8997ab35",
+    "title": "Kemendes PDT Kerahkan 25.380 Pendamping Desa sebagai Agen Perlinsos",
+    "link": "https://www.idntimes.com/news/indonesia/kemendes-pdt-kerahkan-25-380-pendamping-desa-sebagai-agen-perlinsos-00-xvwcc-1wvb1n",
+    "source": "IDN Times",
+    "pub_date": "2026-12-31T04:01:00+07:00",
+    "desc": "Sebanyak 25.380 Pendamping Desa di 37 provinsi membantu warga mendaftar, memverifikasi, dan memperbaiki data bantuan sosial dalam perluasan Perlinsos Digital.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a8e17b9c9fe0",
+    "title": "Resmi! BLT Dana Desa 2027 maksimal Rp300 ribu per bulan, berikut syarat penerima dan cara mengeceknya",
+    "link": "https://www.msn.com/id-id/berita/other/resmi-blt-dana-desa-2027-maksimal-rp300-ribu-per-bulan-berikut-syarat-penerima-dan-cara-mengeceknya/ar-AA2kE6hf",
+    "source": "Media Temanggung Berjejaring on MSN",
+    "pub_date": "2026-12-31T03:36:45+07:00",
+    "desc": "BLT Dana Desa 2027 memberikan bantuan maksimal Rp300.000 per bulan selama 12 bulan. Simak syarat penerima, cara cek desil DTSEN, nominal ...",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
@@ -149183,6 +149235,19 @@
     "desc": "Fahri Hamzah Usul Dana Desa Ditambah, Tapi Masa Jabatan Kades 5 Tahun&nbsp;&nbsp;detikNews",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9f88f6b85198",
+    "title": "Mensos: Penanganan daerah 3T telah diatur dalam UU Fakir Miskin",
+    "link": "https://makassar.antaranews.com/berita/457977/mensos-penanganan-daerah-3t-telah-diatur-dalam-uu-fakir-miskin",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2023-01-26T06:24:00+07:00",
+    "desc": "Menteri Sosial Tri Rismaharini menegaskan penanganan masalah di daerah 3T (terdepan, terluar, tertinggal) yang dilakukan Kementerian Sosial telah diatur dalam Undang-Undang ANTARA News makassar 7 ...",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
