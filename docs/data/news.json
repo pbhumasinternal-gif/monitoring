@@ -117,6 +117,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "121295e5a405",
+    "title": "BLT Dana Desa 2027 Dipastikan Berlanjut, Bantuan Maksimal Rp3,6 Juta Setahun, Ini Kriteria Peneriman - Radar Kudus",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFhFbXE0cTJzaWlpY0Y5OUtwZmxnMmZtd1ZXVlZyaGcwSkxwMWU0Y1lWczVJb3FLb0lyNFEwb19NclNOX19IZUN1UVdjWDVwTG9JbnBSSmRwTmtLN2xWMndtSzhPYTVYYzFCMEtESW5Xb1BYR3pwa2JTN0pOS3JLVW1sZ3F6V2lvVTNsYldMXzhpc0FBRzVBNmpXQlE2dUs3a0RyXzNZRFlvR1B6R0c4cWRVNmxJZ2RKVE5jSTZtMnVCSGFUNWRfajM3VU1OeXVFN1VOZ2k5Q3B5Mk9DQkN3TWp30gHnAUFVX3lxTE03dnp3U2NfTmdaRWdjWWRzS2Q3TW9xTHc1bUpvcFdzZG5nbkgtbUVvNC1kdTdJY2liQ2dSYlVoX0RnNktUcG5nU1F5MW15amVyZ1FJOElGbXR3WkpuaTRWX1FmQ1ZXM3VaYlNBbmlEdFJ3N01SaWpxSTdUWDZvXzQzX0lzbGoxNm9TZUMzQlN3MGNoN2F6U19ET1J0ekpsNUdtUnM0b0JNU21XRVh5WTFGT2xNQnc3OTFMdVA2TjJMTVpfQnJTYnVYaWhKVUhWb0VlWExGMlhYYTQxejZxWEpDYm1lT2JScw",
+    "source": "Radar Kudus",
+    "pub_date": "2026-12-31T11:42:21+07:00",
+    "desc": "BLT Dana Desa 2027 Dipastikan Berlanjut, Bantuan Maksimal Rp3,6 Juta Setahun, Ini Kriteria Peneriman&nbsp;&nbsp;Radar Kudus",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "3b22ece54916",
     "title": "Dana Desa Menyusut, Purwadana Evaluasi Pembangunan 2027 - Radar Karawang",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHdaS0t0MkxDWmtPYllyNnRDUWxXWW5xQ21FZW11Z1FRYl9OWmRTSkdYWVhVdnpTdkJObGVtblZWWnNMcFlPSEo5UjhZcmdrYW5ZVFdRTDFzN0F4UENBLUFHYmxPWGU3MXJFejhnWWZFY2MtR3Q4UVF5MXZ3LUg2ZHNwZ0xZczg",
@@ -855,6 +868,19 @@
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
     "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "2d0145fcdba9",
+    "title": "Kemendes Catat 23.409 Desa Mandiri dan Soroti Ketimpangan Infrastruktur",
+    "link": "https://suaragarut.id/kemendes-capaian-desa-mandiri-2026",
+    "source": "suaragarut",
+    "pub_date": "2026-12-30T16:44:00+07:00",
+    "desc": "Kemendes PDT mencatat 23.409 desa mandiri pada 2026, tetapi 5.758 desa belum menikmati listrik PLN dan puluhan ribu desa kesulitan internet.",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 1,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
