@@ -1,5 +1,18 @@
 [
   {
+    "id": "3d08b53ae8b0",
+    "title": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan - medialampung.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmg3NFdZd0VUWFhnVnpKSVl3S2NBcVc3d1EyZlBKXzl0elRZRDl5b09INmFVQ1NpWWs5NDRSdVpXN2I0QVp6SjJ5a3hCWUN1c1lzU2dYbEJCdUgzUlBxSWR2c3hDVDl3aUpvOFZsNHFUT0E1WnNyeE01bTVBSWo3SkRNXzNBQzVJbkRDSlQ2cWlYeklrVXRIVVpVOVNZLVZ3OXVsQXFVaWVhLW9kM1dzVnFnRnJoOTZqaXNfdUg0YzJGbFRMaEtYOHFn",
+    "source": "medialampung.co.id",
+    "pub_date": "2027-01-01T12:08:15+07:00",
+    "desc": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan&nbsp;&nbsp;medialampung.co.id",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -11,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
     "id": "bed445dd1c65",
     "title": "Fakta di Balik Klaim Prabowo Terkait Jumlah Anggaran Desa - Tempo.co",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGR3end1OWdpaDk0RGd0bVdyNzgwdVAtZ01oSUZ0SlF1V1hSeXIwQVAzUWl4MTZVWG9CdTJ2OGN0R0VLMU1RMmlKakhGZ0VHQzR1UWx3WTR0SmhCaER1UzdxY0l1aEFOTUFCWU5BN2ZGR1U5LUxpdzVHdlU0N09PTnh5dmhNcjZiZUh4Vmp1VGNETU10aWxZLUdYeG9ETnBrX3Nz",
@@ -1022,6 +1035,19 @@
     "desc": "Dana Desa Tetap Dianggarkan, Penggunaannya Diatur Pemerintah&nbsp;&nbsp;Lombok Post",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "653acb594b7e",
+    "title": "Kandang Kambing BUMDes Cileuleuy Kuningan Ludes Terbakar pada Malam Tahun Baru",
+    "link": "https://cirebon.tribunnews.com/kuningan/189634/kandang-kambing-bumdes-cileuleuy-kuningan-ludes-terbakar-pada-malam-tahun-baru",
+    "source": "Tribuncirebon.com",
+    "pub_date": "2026-12-30T23:00:00+07:00",
+    "desc": "KANDANG KAMBING TERBAKAR - Sebuah kandang kambing milik BUMDes Desa Cileuleuy di RT 12 RW 04 Blok Wage ludes terbakar saat pergantian tahun di Desa Cileuleuy, Kecamatan Cigugur, Kabupaten Kuningan, Ja ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"

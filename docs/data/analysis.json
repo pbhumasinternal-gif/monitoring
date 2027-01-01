@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-01 12:31 WIB",
+  "last_updated": "2027-01-01 13:01 WIB",
   "days_analyzed": 30,
-  "total_checked": 2161,
-  "dominant_topic": "Dana Desa (1159 berita), Kemendesa PDT (410 berita), BUM Desa (402 berita), Daerah Tertinggal (190 berita)",
+  "total_checked": 2159,
+  "dominant_topic": "Dana Desa (1159 berita), Kemendesa PDT (410 berita), BUM Desa (400 berita), Daerah Tertinggal (190 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -13,52 +13,52 @@
     ],
     "cases": [
       {
+        "title": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan - medialampung.co.id",
+        "source": "medialampung.co.id",
+        "topic": "Dana Desa",
+        "core_issue": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan&nbsp;&nbsp;medialampung.co.id..."
+      },
+      {
         "title": "Prabowo Klaim Dana Desa Rp5 Miliar, Faktanya Dipangkas 58 Persen? - TribunWow.com",
         "source": "TribunWow.com",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Prabowo Klaim Dana Desa Rp5 Miliar, Faktanya Dipangkas 58 Persen?&nbsp;&nbsp;TribunWow.com..."
       },
       {
         "title": "Dana Desa Rp282 Juta Digunakan Bayar Utang dan Judi Online, Sekdes Pekon Siliwangi Pringsewu Ditahan - Lampung Monitor",
         "source": "Lampung Monitor",
         "topic": "Dana Desa",
-        "core_issue": "Dana Desa Rp282 Juta Digunakan Bayar Utang dan Judi Online, Sekdes Pekon Siliwangi Pringsewu Ditahan&nbsp;&nbsp;Lampung Monitor..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Kasus Dana Desa Diuji Tenggat 30 Hari, Polres Padangsidimpuan Kantongi Puluhan Aduan Korupsi - Start News",
         "source": "Start News",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kasus Dana Desa Diuji Tenggat 30 Hari, Polres Padangsidimpuan Kantongi Puluhan Aduan Korupsi&nbsp;&nbsp;Start News..."
       },
       {
         "title": "Gudang BUMDes, Kantor Desa hingga Ruang Kelas SMPN 4 Karau Kuala Dibakar, Tersangka Pelaku Diamankan Polres Barsel - kaltengdaily",
         "source": "kaltengdaily",
         "topic": "BUM Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Gudang BUMDes, Kantor Desa hingga Ruang Kelas SMPN 4 Karau Kuala Dibakar, Tersangka Pelaku Diamankan Polres Barsel&nbsp;&nbsp;kaltengdaily..."
       },
       {
         "title": "Diduga Korupsi Dana Desa Hingga Ratusan Juta, Polisi Tetapkan Kades dan Eks Bendahara Kwadungan Sebagai Tersangka - Grafika News",
         "source": "Grafika News",
         "topic": "Dana Desa",
-        "core_issue": "Diduga Korupsi Dana Desa Hingga Ratusan Juta, Polisi Tetapkan Kades dan Eks Bendahara Kwadungan Sebagai Tersangka&nbsp;&nbsp;Grafika News..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Gelontoran Modal Rp230 Juta, BUMDes Karya Bersama Nambakan Baru Setor PAD Rp22 Juta, Transparansi Dipertanyakan - jatim expost",
         "source": "jatim expost",
         "topic": "BUM Desa",
-        "core_issue": "Gelontoran Modal Rp230 Juta, BUMDes Karya Bersama Nambakan Baru Setor PAD Rp22 Juta, Transparansi Dipertanyakan&nbsp;&nbsp;jatim expost..."
+        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Unit Tipikor Polres Seluma Catat Pengungkapan Kasus Korupsi Dana Desa Lubuk Betung pada 2026 - Kilas.co.id",
         "source": "Kilas.co.id",
         "topic": "Dana Desa",
         "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
-      },
-      {
-        "title": "Polres Ponorogo Usut Dugaan Korupsi Dana Desa Temon 2020-2024, Dokumen dan Laptop Disita - Tribunjatim.com",
-        "source": "Tribunjatim.com",
-        "topic": "Dana Desa",
-        "core_issue": "Polres Ponorogo Usut Dugaan Korupsi Dana Desa Temon 2020-2024, Dokumen dan Laptop Disita&nbsp;&nbsp;Tribunjatim.com..."
       }
     ]
   },
@@ -75,7 +75,7 @@
         "title": "Strategi Dinpermades Brebes 2027: Dongkrak Ekonomi BUMDes hingga Sukseskan Pilkades Serentak",
         "source": "hariandaerah.com",
         "topic": "BUM Desa",
-        "core_achieve": "@font-face {font-family:'Quicksand';font-style:normal;font-weight:600;src:url(/cf-fonts/s/quicksand/5.2.10/vietnamese/600/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+..."
+        "core_achieve": "@font-face {font-family:'Quicksand';font-style:normal;font-weight:600;src:url(/cf-fonts/s/quicksand/5.2.10/latin-ext/600/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+0..."
       },
       {
         "title": "BUMDes Tandang Jaya Sumedang Tebar 10.000 Benih Lele, Perkuat Ketahanan Pangan dan Ekonomi Desa Gudang - Sumedang Bagus",
@@ -93,7 +93,7 @@
         "title": "182 Desa Tembus Pasar Global, BUM Desa Jadi Penggerak Ekonomi Indonesia - detikNews",
         "source": "detikNews",
         "topic": "BUM Desa",
-        "core_achieve": "182 Desa Tembus Pasar Global, BUM Desa Jadi Penggerak Ekonomi Indonesia&nbsp;&nbsp;detikNews..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       },
       {
         "title": "Kemendes Pdt Catat Penambahan 6.206 Desa Mandiri, Perkuat Ekonomi Dan Kemandirian Desa - Pemerintah Kota Mojokerto",
@@ -117,7 +117,7 @@
         "title": "Cegah Penyimpangan Dana Desa, Kapolres Meranti Bekali 96 Kepala Desa Pemahaman Hukum - RanahRiau.com",
         "source": "RanahRiau.com",
         "topic": "Dana Desa",
-        "core_achieve": "Cegah Penyimpangan Dana Desa, Kapolres Meranti Bekali 96 Kepala Desa Pemahaman Hukum&nbsp;&nbsp;RanahRiau.com..."
+        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
       }
     ]
   }
