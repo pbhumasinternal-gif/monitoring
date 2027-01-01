@@ -1,5 +1,18 @@
 [
   {
+    "id": "bed445dd1c65",
+    "title": "Fakta di Balik Klaim Prabowo Terkait Jumlah Anggaran Desa - Tempo.co",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGR3end1OWdpaDk0RGd0bVdyNzgwdVAtZ01oSUZ0SlF1V1hSeXIwQVAzUWl4MTZVWG9CdTJ2OGN0R0VLMU1RMmlKakhGZ0VHQzR1UWx3WTR0SmhCaER1UzdxY0l1aEFOTUFCWU5BN2ZGR1U5LUxpdzVHdlU0N09PTnh5dmhNcjZiZUh4Vmp1VGNETU10aWxZLUdYeG9ETnBrX3Nz",
+    "source": "Tempo.co",
+    "pub_date": "2027-01-01T11:19:00+07:00",
+    "desc": "Fakta di Balik Klaim Prabowo Terkait Jumlah Anggaran Desa&nbsp;&nbsp;Tempo.co",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "931e83cfeb64",
     "title": "Kendala Akses dan Sumber Air, Inilah Perjuangan Petugas Damkar Padamkan Kebakaran Kandang BUMDes Cileley - Bingkai Warta",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0E3aXdLMU5OUm9LWGNTN3RTMFVQRVpBSlZQUmtBU0p2dGVYb0hSN21rc2ZLMjhqMXV4UFBNRmNkc2diUXRlaWhmWTJSWHJMOUZaZFNLNnB0WFVRSmNmU00xb1pCRnctSUhwaERGSmhjWlM3bkdmSzZfbzRCYXVSTTgxM1UxdVlfSnhyXzNIYzNtV19HcDd1VlY2b0JwaG45VmtuZFJfWkw4ODE4T3FnbGxjbG56bF9vT213M29qa0NRRlVKSjBabEE4QQ",
@@ -63,6 +76,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "03ffea0c4d56",
+    "title": "Strategi Dinpermades Brebes 2027: Dongkrak Ekonomi BUMDes hingga Sukseskan Pilkades Serentak",
+    "link": "https://hariandaerah.com/strategi-dinpermades-brebes-2027-dongkrak-ekonomi-bumdes-hingga-sukseskan-pilkades-serentak",
+    "source": "hariandaerah.com",
+    "pub_date": "2027-01-01T04:00:00+07:00",
+    "desc": "BREBES — Memasuki Tahun Anggaran 2027, Dinas Pemberdayaan Masyarakat dan Desa (Dinpermades) Kabupaten Brebes memprioritaskan sejumlah langkah strategis untuk ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Penguatan Ekonomi"
   },
   {
     "id": "60a7ccb83ca1",
@@ -114616,6 +114642,19 @@
     "desc": "Kemendes PDTT dukung penerapan energi terbarukan budidaya tambak udang&nbsp;&nbsp;ANTARA News",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a242d927f64d",
+    "title": "Tujuh Bulan Kantongi Rp4 Miliar, BUMDes Sriwulan Jadi Motor Penggerak Ekonomi Desa",
+    "link": "https://pantura.inews.id/read/706560/tujuh-bulan-kantongi-rp4-miliar-bumdes-sriwulan-jadi-motor-penggerak-ekonomi-desa",
+    "source": "pantura.inews",
+    "pub_date": "2026-07-31T17:17:00+07:00",
+    "desc": "KENDAL,iNewsPantura.id - BUMDes Sriwulan Sukses menjadi salah satu Badan Usaha Milik Desa (BUMDes) dengan capaian kinerja yang membanggakan di Kabupaten Kendal. Melalui pengelolaan sejumlah unit usaha ...",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
