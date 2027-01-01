@@ -26,6 +26,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "9696a0419f93",
+    "title": "Berita dan Informasi Dana desa 2027 Terkini dan Terbaru Hari ini - detikcom",
+    "link": "https://www.detik.com/tag/dana-desa-2027",
+    "source": "detikcom",
+    "pub_date": "2026-12-31T23:30:00+07:00",
+    "desc": "BLT Dana Desa 2027 hadir dengan ketentuan baru. Program ini memberikan bantuan tunai hingga Rp300.000 per bulan untuk keluarga miskin. Simak detailnya!",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "8cc9aff9d69e",
     "title": "Pemdes Sayutan Tetapkan APBDes Tahun Anggaran 2027 - mediaseputarkita",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFFwX3FjLXBiRXplV1hYOUNaSzNnYVhkb3BySXJhYnR4TTl6cjNnc01FSTlzbjhQWDQtZGgzUnpFYTREck1Zd2RTNmpLejVYWnZlYVRkVTlhSWd0VF9KNWxUVVVHZDFpa0hhaTVTUDdPZWJOcEVwclM1Z094TDhGS200UWNWV28",
@@ -307,6 +320,19 @@
     "desc": "Polsek Kembang Janggut Monitoring Penyaluran Blt Dana Desa, 40 Warga Terima Bantuan&nbsp;&nbsp;Halo Terkini",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "9aace8717195",
+    "title": "Foto : 182 Desa Tembus Pasar 49 Negara, Bumdes Jadi Penggerak Ekonomi Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ3ZPVmZFanR1YmlXTVNjRGhha2dERGhaVW9XMFhmclF3UmtjTEpmSEpranhDVk9aNFZ3TDMyaktycTBGZFg4SjNDVV9LRGpxbndlM0hPNnZ0dXdWdGlJa0ZMZWRMVVRVSHE0OVI5VnBLaDBHSmNVbmhVdHZISU5LOGNoMnhiOGY2T2FqTUpIclVuWmMwemJwTHZ2d3NDY2xUOTluZzdYZ3hIYVIwVjRuazVBV0cweEZVaVRVR1E1MA",
+    "source": "Kompas.com",
+    "pub_date": "2026-12-31T13:52:39+07:00",
+    "desc": "Foto : 182 Desa Tembus Pasar 49 Negara, Bumdes Jadi Penggerak Ekonomi Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
