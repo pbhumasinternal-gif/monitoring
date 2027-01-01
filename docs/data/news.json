@@ -39,6 +39,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "1b7a3fe528e5",
+    "title": "BUMDes Tirta Abadi Sukses Kembangkan Usaha dan Tingkatkan PAD Desa Ngringinrejo - Pemerintah Kabupaten Bojonegoro",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjk3WWZXN2JHM1NUbVNsWWxKZE9UMnM0Zldnazg1bjA4R0FTWXRHSEQwRmlPN1ZRb3BwdXRzODQzVDc3Tjh0SlNQMXYxUFF3MUxZN05FbTdvaG90YUJFS2hCbzhWMXpSZDlJX2pzRE1kZFlveHVMVXJza2JOOFYzX3BldnhtQUhfbkQ1MzVidEs4Wl81Zy1taDVWSE9EaXZRY3k5NGMyZEgxVldMR251RzZBN3c",
+    "source": "Pemerintah Kabupaten Bojonegoro",
+    "pub_date": "2027-01-01T20:48:49+07:00",
+    "desc": "BUMDes Tirta Abadi Sukses Kembangkan Usaha dan Tingkatkan PAD Desa Ngringinrejo&nbsp;&nbsp;Pemerintah Kabupaten Bojonegoro",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Capaian & Pemberdayaan"
+  },
+  {
     "id": "90810776f547",
     "title": "Pasca Raibnya Dana BUMDes Balung 68 Juta, Masyarakat Balung Desak Inspektorat Kampar Audit Terbuka - Transparansi Indonesia",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemFFSjR1bUFhNzNsWUdaY19aeUlqTXRERDRfWXpkdHlad2tjZHFpdEk4VE43Yi1rWFU5YmFxRnZmWU5LY09Lam9LbzNWN3U1U3FROWZhX18zVUIxQkNXWG9KUGQ1a1U0blBHTC1iZ2ppWnJQZUJ4SENhUzYycTRUeVJ5ZDNPSDV2UUtFUEtnWWlrR0xVaTV0VlJhYXNOQ050Mlh2QV92OXl0NVJTRmRkajNzeW5mMkVWNEtYckhESV9IcnBQRlFkUWFzRDZiWHktLTVTODNjSXFzd2pfazhWMHV2bw",
@@ -102,6 +115,19 @@
     "sentiment": "negatif",
     "sentiment_score": -11,
     "sentiment_tag": "Kasus Hukum & Korupsi"
+  },
+  {
+    "id": "c8ab99ac1059",
+    "title": "Diduga Akibat Korsleting Listrik, Gedung BUMDes Bogo Kidul Plemahan Terbakar",
+    "link": "https://lingkarwilis.com/diduga-akibat-korsleting-listrik-gedung-bumdes-bogo-kidul-plemahan-terbakar",
+    "source": "lingkarwilis.com",
+    "pub_date": "2027-01-01T12:06:00+07:00",
+    "desc": "Insiden tersebut diduga dipicu korsleting listrik yang berasal dari ruang administrasi gedung. Tidak ada korban jiwa dalam kejadian ini, namun kerugian material diperkirakan mencapai Rp150 juta.",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
   },
   {
     "id": "7b513d09c187",
@@ -23068,6 +23094,19 @@
     "source": "ANTARA News Jambi",
     "pub_date": "2026-12-08T15:31:22+07:00",
     "desc": "Kumpulan Berita menteri desa mendes pdt yandri susanto&nbsp;&nbsp;ANTARA News Jambi",
+    "topic": "kemendesa",
+    "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "f75d374bf75a",
+    "title": "Kemendes PDT tegaskan program beasiswa ke Jepang bebas pungutan biaya - Berita Terkini Yogyakarta - ANTARA News Yogyakarta",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSFpITXdfazRyYXlnY0ozRjdMVWNfM0hsMjdPUnI5dlJiTzJLeDdwRmVQM1NscU5Kc3g4aHlhcnpCbFczbHlPTjhvTlcxYzV0aml2ZnkyWGhMbHBNakFEVUMwd2hvWUl0TWRhSnNiNHRzY2FpMmIycU56c0NIWWdpUmNLejVnblVZRmNZekU2cm9BUEFqLUR2X21qNVpZZXZWMkdoQkpYbnI1eVJ3UFpKbDl3",
+    "source": "ANTARA News Yogyakarta",
+    "pub_date": "2026-12-08T15:00:00+07:00",
+    "desc": "Kemendes PDT tegaskan program beasiswa ke Jepang bebas pungutan biaya - Berita Terkini Yogyakarta&nbsp;&nbsp;ANTARA News Yogyakarta",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
     "sentiment": "netral",
@@ -153514,6 +153553,19 @@
     "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": -1,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "b0243e627c13",
+    "title": "Telkom Bakal Sediakan Akses Internet di Pos TNI Wilayah 3T - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnllUlpRTXZCMEhvZXFoQ2Jrb2hMQ3BDZVF2bEN0dFFIY0lFYVpmYmQyVDBVOFdDU3VpTnQxek90Z1FRWmZfenNRdjRvdnZWY1h4TEpBc2pLWTB2UlFLNHRVYVk5bXRET205Z0ZmQXJ6THRLaDFiNmFwZjFCNlkwUVZtNktkX05KaTRldkdRZ3YwU2R3NjFtS3laanoxWDNGdmxaNXBKYkphZXllZ1E",
+    "source": "Kompas.com",
+    "pub_date": "2021-12-30T15:00:00+07:00",
+    "desc": "Telkom Bakal Sediakan Akses Internet di Pos TNI Wilayah 3T&nbsp;&nbsp;Kompas.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
+    "sentiment": "netral",
+    "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
