@@ -39,6 +39,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "c03f46959168",
+    "title": "BLT dana desa 2027 segera disalurkan, ini kriteria penerima dan cara mengeceknya",
+    "link": "https://www.msn.com/id-id/berita/other/blt-dana-desa-2027-segera-disalurkan-ini-kriteria-penerima-dan-cara-mengeceknya/ar-AA2kMGqx",
+    "source": "Media Temanggung Berjejaring on MSN",
+    "pub_date": "2027-01-02T02:43:33+07:00",
+    "desc": "BLT Dana Desa 2027 maksimal Rp300.000 per bulan. Simak kriteria penerima, tahapan penetapan, jadwal pencairan, dan cara mengecek status ...",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "d4f08796650e",
     "title": "Hari Desa Nasional - ANTARA News Makassar",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hVldNZTRPUjQ4cC1WWl90a1d1N004akdqWDFBd25mR2dONHBoV05YbXI3ZHFHTGZ1cjhsRUxNbk91d1dfWF9xbEdGVDJ5TzZNT3ktOUlZeGMyNVRaOC1jQzN1TGItd3hz",
@@ -7130,6 +7143,19 @@
     "source": "detikcom",
     "pub_date": "2026-12-22T20:24:26+07:00",
     "desc": "Berita dan Informasi Pengurangan dana desa Terkini dan Terbaru Hari ini&nbsp;&nbsp;detikcom",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "476518c61bfb",
+    "title": "Berita dan Informasi Penyalahgunaan dana desa Terkini dan Terbaru Hari ini - detikcom",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DR0VBQlQ0YThTRVZoSVpJb29NV29vWGM1OU5ZV0tpV2ZmRVZNSGRLVDBkdnlvV1BpQWVvZEIwbzZENjlyd211RkE4V1BBYlZxQWktQ1FvS0wwbjRFVUgw",
+    "source": "detikcom",
+    "pub_date": "2026-12-22T20:22:57+07:00",
+    "desc": "Berita dan Informasi Penyalahgunaan dana desa Terkini dan Terbaru Hari ini&nbsp;&nbsp;detikcom",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
