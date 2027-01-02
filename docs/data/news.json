@@ -91,6 +91,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "3d7b68232440",
+    "title": "Bumdes Mitra Jaya - ANTARA News Makassar",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZdUhqRzhJVTJXcU95b3pXRE1qU1kxbTNHR1J5Uk1nTGVfYjFJbENxYkNKSGFieGdfeGdPRWxvSThubjNBLW4xUEVTbW1fSzM2d0pDelNMUGhWbmhWSXplRzNRY1FybEE",
+    "source": "ANTARA News Makassar",
+    "pub_date": "2027-01-02T07:55:47+07:00",
+    "desc": "Bumdes Mitra Jaya&nbsp;&nbsp;ANTARA News Makassar",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "80490df0977d",
     "title": "Ijazah Saja Menyisakan Teka-teki, Bagaimana dengan Dana Desa Pengalangan? - Media Pojok Nasional",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0pFbHRlS2FHRUFRbnNFRnhVaG1oUy1hVGZmSFRQWldqeWxEVWt5elV0dDBnbF9tNU16cEtjWUU0YWpYbjE1aC1ZZF9XdUhBSEl4YURwSGFZbzVhblN1dXJKRjZ4RXpHWnkxU0ZIOXNROWR5cXVkSXFReE5Ra0F3UnE1dm1ZRzZLaG1ZUTV1TVdXdVNGTlZJVzNsNUcwVHNzMVE",
@@ -895,6 +908,19 @@
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "a5e60cce6dda",
+    "title": "Empat Kasus Korupsi di Garut Masuk Radar Polisi, Perbankan BUMN hingga Dana Desa Dibidik - Gosip Garut",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUnVCQ3NnSjFDelFjU3R3b1JiSTVHQ2tLQ0YtaW9hQUx5YTFuRHEyYVdlaG43Z0NCT21pLU45cVFPREU0MG5BLTB5T1NDRkczVzdZcS1jYnRQT3I3QjNFSlFlNjdHZHRsaEtfaVBzTXNHalFGZEpyMi1DOWw0MVRsakNDWUJLLTQ1UHdzbXh5RTdHb2lnMjRGcGhLdmI2N19pOEpzNFItSW1kODgwZHFrUXJjdEliX1FCRmw1S2d6Ml9GcGlYNGZPeklwRWVVVGM",
+    "source": "Gosip Garut",
+    "pub_date": "2026-12-31T15:00:00+07:00",
+    "desc": "Empat Kasus Korupsi di Garut Masuk Radar Polisi, Perbankan BUMN hingga Dana Desa Dibidik&nbsp;&nbsp;Gosip Garut",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "negatif",
+    "sentiment_score": -7,
+    "sentiment_tag": "Kasus Hukum & Korupsi"
   },
   {
     "id": "d21d601e1c00",
@@ -145340,6 +145366,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "99532d385fab",
+    "title": "Foto : Atasi Stunting, Dana Desa Perlu Dioptimalkan Pelatihan Kader Posyandu Halaman 1 - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTElCWnFGRkxyX0ZEY0p5eHo5bTRqdVNadlZtWG9lenY5WTBjOURPTGV2SnZVZzFjd3plaS1zWG1tMkdLbHVHVko3OU5SWjgtbS1tQzBVQnU4bDIxTkhZNFhyVUNTZjlJc3Z3bnNSVUFkcUVMMGJ5ajNQaTBPOUhEamw3bFJiV2NKcldId1NfbEY5WExIOUlmYmZUWEZzenByYTMyNlV4bWt4d1BWUU1TaUFMeEc3OEZxWlhNamFPRlJTWHBOaVNUcA",
+    "source": "Kompas.com",
+    "pub_date": "2024-06-06T14:00:00+07:00",
+    "desc": "Foto : Atasi Stunting, Dana Desa Perlu Dioptimalkan Pelatihan Kader Posyandu Halaman 1&nbsp;&nbsp;Kompas.com",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "positif",
+    "sentiment_score": 2,
+    "sentiment_tag": "Pemberdayaan Masyarakat"
+  },
+  {
     "id": "fc89337ed0b4",
     "title": "Apa Itu SDGs dari Kemendesa? Ketahui 18 Tujuannya - detikFinance",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0VMb0NkLVhyQUtkVEdzaFVUeDNhQUxVZDZZODBpTkFrUVFiSl84ZjRkYWNkYi1leGp3LTZFelBDYVN1ZFM2SE4wMkNidktRS1d6NExMNi1fbl9tTDRlMkJIc3RIbDZZY2RmcjhTNFVKQVUxZFdhTjF2VmVha2VvMUpkSVlKMVVwRmZ1bGtSX2FjdlRURTJKbW92Zkg5S0tnT29yQlVRZkF4d9IBrwFBVV95cUxOaVVvbncxa2VVbU1tMTZfQlFHTW15REoxamFSSmpsU0lNXzlXS09FQ1B4Z2QweDJXUGdjVFA3a0NGRmhaZ19MSFpJWWdOTE00OENDYmdxSXJHQ2oteG5PTEk1TGR3QW9Ia2NzQWx3NmJHYmtXa1JQRk5LVkxVbDhNYnRmYWZoRG8zQTgxR19wb1M0bzdVRDdNcEw0eW1GT3hMVjYyZlpQSDNGVGgzMU5Z",
@@ -163429,6 +163468,19 @@
     "source": "detikNews",
     "pub_date": "2016-03-17T14:00:00+07:00",
     "desc": "Testimoni Peserta Seleksi Pendamping Dana Desa Menuntut Keadilan&nbsp;&nbsp;detikNews",
+    "topic": "danadesa",
+    "topic_label": "Dana Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "40277e7eeba9",
+    "title": "Foto : Bareskrim Ikut Awasi Aliran Dana Desa - Kompas.com",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYXdFaVRLZmRUYWhhMmM3WmdxbG4xMUx5NzluZ1BZZEZuSXdRMDVjWWZtY1JHeTFrLUtqbS1wYnRGX1JoWVdobTdVWHhoaUhBMkRyTGNMc0xDWXhseTI1SXlJWDl6NVB6RE0yNnBSSTZ2dGtsNjZyMHRFX3BFZzZTRDdHTGxTVjZJbVU5QVUxOUVDTG1uTHc",
+    "source": "Kompas.com",
+    "pub_date": "2016-03-17T14:00:00+07:00",
+    "desc": "Foto : Bareskrim Ikut Awasi Aliran Dana Desa&nbsp;&nbsp;Kompas.com",
     "topic": "danadesa",
     "topic_label": "Dana Desa",
     "sentiment": "netral",
