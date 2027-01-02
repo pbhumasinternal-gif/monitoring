@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-02 15:31 WIB",
+  "last_updated": "2027-01-02 16:05 WIB",
   "days_analyzed": 30,
   "total_checked": 2103,
-  "dominant_topic": "Dana Desa (1139 berita), Kemendesa PDT (403 berita), BUM Desa (374 berita), Daerah Tertinggal (187 berita)",
+  "dominant_topic": "Dana Desa (1138 berita), Kemendesa PDT (404 berita), BUM Desa (374 berita), Daerah Tertinggal (187 berita)",
   "crisis_mitigation": {
     "headline_strategy": "Intensifikasi Narasi Pencegahan & Pembinaan Preventif",
     "narrative_counter": "Menekankan bahwa temuan atau audit pengawasan oleh aparat penegak hukum/APIP merupakan instrumen pembinaan preventif untuk menjamin akuntabilitas penyaluran Dana Desa dan BUMDes, bukan bentuk kegagalan sistemik.",
@@ -22,7 +22,7 @@
         "title": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan - medialampung.co.id",
         "source": "medialampung.co.id",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kerugian Negara Kasus Korupsi Dana Desa Tembelang Capai Rp311,7 Juta, Rp100 Juta Diamankan&nbsp;&nbsp;medialampung.co.id..."
       },
       {
         "title": "Prabowo Klaim Dana Desa Rp5 Miliar, Faktanya Dipangkas 58 Persen? - TribunWow.com",
@@ -46,19 +46,19 @@
         "title": "Dana Desa Rp282 Juta Digunakan Bayar Utang dan Judi Online, Sekdes Pekon Siliwangi Pringsewu Ditahan - Lampung Monitor",
         "source": "Lampung Monitor",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Dana Desa Rp282 Juta Digunakan Bayar Utang dan Judi Online, Sekdes Pekon Siliwangi Pringsewu Ditahan&nbsp;&nbsp;Lampung Monitor..."
       },
       {
         "title": "Kasus Dana Desa Diuji Tenggat 30 Hari, Polres Padangsidimpuan Kantongi Puluhan Aduan Korupsi - Start News",
         "source": "Start News",
         "topic": "Dana Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Kasus Dana Desa Diuji Tenggat 30 Hari, Polres Padangsidimpuan Kantongi Puluhan Aduan Korupsi&nbsp;&nbsp;Start News..."
       },
       {
         "title": "Gudang BUMDes, Kantor Desa hingga Ruang Kelas SMPN 4 Karau Kuala Dibakar, Tersangka Pelaku Diamankan Polres Barsel - kaltengdaily",
         "source": "kaltengdaily",
         "topic": "BUM Desa",
-        "core_issue": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_issue": "Gudang BUMDes, Kantor Desa hingga Ruang Kelas SMPN 4 Karau Kuala Dibakar, Tersangka Pelaku Diamankan Polres Barsel&nbsp;&nbsp;kaltengdaily..."
       }
     ]
   },
@@ -72,6 +72,12 @@
     ],
     "cases": [
       {
+        "title": "Ketua DPRD Banjar Harapkan Raperda BUMDes Perkuat Ekonomi Masyarakat Desa",
+        "source": "Teras7.com",
+        "topic": "BUM Desa",
+        "core_achieve": "TERAS7.COM – Penguatan Badan Usaha Milik Desa (BUMDes) di Kabupaten Banjar diharapkan semakin optimal melalui regulasi yang lebih jelas setelah Rancangan ......"
+      },
+      {
         "title": "BUMDes Tirta Abadi Sukses Kembangkan Usaha dan Tingkatkan PAD Desa Ngringinrejo - Pemerintah Kabupaten Bojonegoro",
         "source": "Pemerintah Kabupaten Bojonegoro",
         "topic": "BUM Desa",
@@ -81,43 +87,37 @@
         "title": "BUMDes Gambiran Makmur Jombang Masuk 50 Besar Desa BRILiaN Terbaik se-Indonesia, Raih Apresiasi Rp10 Juta",
         "source": "beritajatim.com",
         "topic": "BUM Desa",
-        "core_achieve": "if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf(\"?\")==-1)..."
+        "core_achieve": "BUMDes Gambiran Makmur Jombang masuk 50 besar Desa BRILiaN terbaik se-Indonesia dan meraih apresiasi Rp10 juta dari BRI ......"
       },
       {
         "title": "Strategi Dinpermades Brebes 2027: Dongkrak Ekonomi BUMDes hingga Sukseskan Pilkades Serentak",
         "source": "hariandaerah.com",
         "topic": "BUM Desa",
-        "core_achieve": "@font-face {font-family:'Quicksand';font-style:normal;font-weight:600;src:url(/cf-fonts/s/quicksand/5.2.10/vietnamese/600/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+..."
+        "core_achieve": ".spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n       ..."
       },
       {
         "title": "BUMDes Tandang Jaya Sumedang Tebar 10.000 Benih Lele, Perkuat Ketahanan Pangan dan Ekonomi Desa Gudang - Sumedang Bagus",
         "source": "Sumedang Bagus",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "BUMDes Tandang Jaya Sumedang Tebar 10.000 Benih Lele, Perkuat Ketahanan Pangan dan Ekonomi Desa Gudang&nbsp;&nbsp;Sumedang Bagus..."
       },
       {
         "title": "DPRD Banjar Setujui Raperda BUM Desa, Perkuat Ekonomi Desa - Radio Suara Banjar",
         "source": "Radio Suara Banjar",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "DPRD Banjar Setujui Raperda BUM Desa, Perkuat Ekonomi Desa&nbsp;&nbsp;Radio Suara Banjar..."
       },
       {
         "title": "182 Desa Tembus Pasar Global, BUM Desa Jadi Penggerak Ekonomi Indonesia - detikNews",
         "source": "detikNews",
         "topic": "BUM Desa",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
+        "core_achieve": "182 Desa Tembus Pasar Global, BUM Desa Jadi Penggerak Ekonomi Indonesia&nbsp;&nbsp;detikNews..."
       },
       {
         "title": "Kemendes Pdt Catat Penambahan 6.206 Desa Mandiri, Perkuat Ekonomi Dan Kemandirian Desa - Pemerintah Kota Mojokerto",
         "source": "Pemerintah Kota Mojokerto",
         "topic": "Kemendesa PDT",
-        "core_achieve": "window[\"_F_toggles_default_DotsSplashUi_desktop_ms\"] = [0x20050218, 0x40, 0x4d0180, 0xc02206, ]; @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-stretch:normal;src:url(https://f..."
-      },
-      {
-        "title": "182 Desa Berhasil Ekspor ke 49 Negara, Kemendes PDT Ungkap Potensi Ekonomi Perdesaan",
-        "source": "Tribun Tangerang",
-        "topic": "Kemendesa PDT",
-        "core_achieve": "TRIBUNTANGERANG.COM – Sebanyak 182 desa telah mengekspor produknya ke 49 negara sepanjang 2025–2026 dengan total nilai transaksi mencapai lebih dari Rp225 miliar. Capaian tersebut menjadi salah satu ...."
+        "core_achieve": "Kemendes Pdt Catat Penambahan 6.206 Desa Mandiri, Perkuat Ekonomi Dan Kemandirian Desa&nbsp;&nbsp;Pemerintah Kota Mojokerto..."
       }
     ]
   }
