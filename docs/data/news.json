@@ -117,6 +117,19 @@
     "sentiment_tag": "Informatif & Regulasi"
   },
   {
+    "id": "0dc57cd95738",
+    "title": "Kebakaran Gedung BUMDes di Plemahan, Kerugian Ditaksir Rp 150 Juta",
+    "link": "https://radarkediri.jawapos.com/peristiwa/2701020012/kebakaran-gedung-bumdes-di-plemahan-kerugian-ditaksir-rp-150-juta",
+    "source": "Radar Kediri",
+    "pub_date": "2027-01-01T19:25:00+07:00",
+    "desc": "Gedung Badan Usaha Milik Desa (BUMDes) di Dusun Sumber Mulyo, Desa Bogokidul, Kecamatan Plemahan, Kabupaten Kediri, terbakar pada Jumat (1/1).",
+    "topic": "bumdesa",
+    "topic_label": "BUM Desa",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
     "id": "13661c8a4a67",
     "title": "Pemdes Tulakan Anggarkan Dana Desa Rp82 Juta untuk Pembangunan Talud Penahan Tanah Desa Tulakan Tahun 2026 - Jawapes Indonesia",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzVyaXhBZjZnTzBuMmt4anNjcE9CV2Z1ZXJ1OUZrZFVxOUhLQTJfTXVyR2xRWFUwb05ZQkt1Nkp0a1dIei0tRnE5S29TVENnQmlKZ1RqaG1IMjBEa3h6TGI2ZWU5eG9ma2NVd3MtM1RnRlVKM1RsOTBpWnY0QV9sdEpZaGk",
@@ -996,6 +1009,19 @@
     "desc": "Mendes Yandri Dorong Teknologi Pengolahan Sampah Modern hingga ke Desa&nbsp;&nbsp;SINDOnews Ekbis",
     "topic": "kemendesa",
     "topic_label": "Kemendesa PDT",
+    "sentiment": "netral",
+    "sentiment_score": 0,
+    "sentiment_tag": "Informatif & Regulasi"
+  },
+  {
+    "id": "96ad2bfe2edb",
+    "title": "PGRI Maluku Desak Presiden Prabowo Perhatikan Pendidikan Wilayah 3T - Sentraltimur.com",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUhUb0w1QVR1N2N6b1lBWmkxTE1sYjh3ZnlnbUwwai1zMUlqeURETmNyMUdpWS13ZWZDTDVYeDNya1dydmlWa2J1M0tyRnFlcFRzdmh0eGVjeWg3a0RoTzZuTmJNU0hqTmI0TWM3RklKTUlPSWlDaWVhaS15cEhGOTQ1OW5pNDBKaGF3dG15Vm4zR0paeWpUeQ",
+    "source": "Sentraltimur.com",
+    "pub_date": "2026-12-31T10:31:04+07:00",
+    "desc": "PGRI Maluku Desak Presiden Prabowo Perhatikan Pendidikan Wilayah 3T&nbsp;&nbsp;Sentraltimur.com",
+    "topic": "daerahtertinggal",
+    "topic_label": "Daerah Tertinggal",
     "sentiment": "netral",
     "sentiment_score": 0,
     "sentiment_tag": "Informatif & Regulasi"
